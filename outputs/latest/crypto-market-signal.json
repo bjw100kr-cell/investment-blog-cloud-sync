@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:49:10+00:00",
+  "generated_at": "2026-11-29T20:20:54+00:00",
   "status": "ok",
   "providers": {
     "binance_plugin": false,
@@ -9,8 +9,8 @@
   },
   "market": {
     "sentiment": "extreme_fear",
-    "average_change_percent_24h": -0.66,
-    "tracked_quote_volume_24h": 22549499774.0,
+    "average_change_percent_24h": 1.6,
+    "tracked_quote_volume_24h": 29298601411.0,
     "signal_strength": 4
   },
   "fear_greed": {
@@ -23,54 +23,54 @@
     {
       "symbol": "BTCUSDT",
       "keyword": "bitcoin",
-      "last_price": 59486.0,
-      "price_change_percent_24h": -0.53186,
-      "quote_volume_24h": 13598450687.0,
+      "last_price": 60292.0,
+      "price_change_percent_24h": 1.63695,
+      "quote_volume_24h": 18748351316.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "ETHUSDT",
       "keyword": "ethereum",
-      "last_price": 1650.15,
-      "price_change_percent_24h": -0.51814,
-      "quote_volume_24h": 6192821349.0,
+      "last_price": 1665.22,
+      "price_change_percent_24h": 1.16333,
+      "quote_volume_24h": 6774749312.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "SOLUSDT",
       "keyword": "crypto_etf",
-      "last_price": 70.87,
-      "price_change_percent_24h": -0.72604,
-      "quote_volume_24h": 1338711712.0,
+      "last_price": 72.09,
+      "price_change_percent_24h": 2.26263,
+      "quote_volume_24h": 1919253394.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "XRPUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.934724,
-      "price_change_percent_24h": -1.29678,
-      "quote_volume_24h": 808916690.0,
+      "last_price": 0.945115,
+      "price_change_percent_24h": 0.72597,
+      "quote_volume_24h": 1075237408.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "BNBUSDT",
       "keyword": "crypto_etf",
-      "last_price": 551.89,
-      "price_change_percent_24h": -0.10192,
-      "quote_volume_24h": 383009445.0,
+      "last_price": 556.99,
+      "price_change_percent_24h": 1.21201,
+      "quote_volume_24h": 474439017.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "DOGEUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.056523,
-      "price_change_percent_24h": -0.79234,
-      "quote_volume_24h": 227589891.0,
+      "last_price": 0.057928,
+      "price_change_percent_24h": 2.60839,
+      "quote_volume_24h": 306570964.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     }
@@ -109,8 +109,10 @@
       "market_sentiment": "extreme_fear"
     },
     "crypto_etf": {
-      "signal_score_bonus": 6,
+      "signal_score_bonus": 8,
       "market_signal_notes": [
+        "SOLUSDT 24h change 2.26%",
+        "DOGEUSDT 24h change 2.61%",
         "Fear/Greed 11: Extreme Fear zone"
       ],
       "tracked_symbols": [
