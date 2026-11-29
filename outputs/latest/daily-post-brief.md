@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-11-28T19:53:22.700750+00:00`
+- 생성 시각: `2026-11-29T06:49:10.013848+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -32,11 +32,11 @@
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `87.0`
-- 점수 구성: 검색성 29 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 3 / 코인시장신호 3
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: Fear/Greed 10: Extreme Fear zone
-- 소스: CoinDesk RSS, Cointelegraph, Financial Times Home, Investing.com Crypto News
+- 총점: `89.0`
+- 점수 구성: 검색성 30 / 시의성 21 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 4 / 코인시장신호 3
+- 추천 이유: 복수 소스 교차 확인 가능 (6개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 코인 시장 신호: Fear/Greed 11: Extreme Fear zone
+- 소스: CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times Home, Investing.com Crypto News, Reuters Markets via Google News RSS
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유
@@ -58,10 +58,10 @@
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `70.0`
-- 점수 구성: 검색성 14 / 시의성 18 / 설명가치 18 / 수익성 15 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
-- 소스: Cointelegraph, MarketWatch Breaking News, NYT Business
+- 총점: `56.0`
+- 점수 구성: 검색성 8 / 시의성 10 / 설명가치 18 / 수익성 15 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Cointelegraph, MarketWatch Breaking News
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -75,17 +75,15 @@
 - 참고 헤드라인:
   - Bitcoin price drops below $59K as Anthropic joins tech stock rebound
   - We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance
-  - I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?
-  - How to Live Calmly, Despite Stock Market Whiplash
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `74.0`
-- 점수 구성: 검색성 19 / 시의성 17 / 설명가치 19 / 수익성 14 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: Cointelegraph, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
+- 총점: `80.0`
+- 점수 구성: 검색성 21 / 시의성 21 / 설명가치 19 / 수익성 14 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Cointelegraph, Financial Times Home, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -98,23 +96,23 @@
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
   - China sets March 2027 rollout for blockchain identity regulations
+  - China’s green energy trading revolution
   - PODCAST: China boost lifts tech - Reuters
   - Island Nation Ditches China Security Pact for Australia
   - Taiwan Election Interference: Is China Aiming for Division?
-  - China-friendly candidate clings on to power in Taipei mayoral race
 
-## 5. dollar
+## 5. cpi
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `63.0`
-- 점수 구성: 검색성 12 / 시의성 15 / 설명가치 17 / 수익성 13 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: Cointelegraph, NYT Business, Reuters Markets via Google News RSS
+- 총점: `58.0`
+- 점수 구성: 검색성 8 / 시의성 10 / 설명가치 18 / 수익성 14 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 소스: CNBC Top News, Reuters Markets via Google News RSS
 - 제목 후보:
-  - 달러 강세가 주식과 비트코인에 주는 영향: 환율부터 보는 법
-  - 달러 강세가 주식과 비트코인에 주는 영향: 환율부터 보는 법: 지금 시장이 반응하는 이유
-  - 달러 강세가 주식과 비트코인에 주는 영향: 환율부터 보는 법
+  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유
+  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유: 지금 시장이 반응하는 이유
+  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유: 주식·코인 흐름 함께 보기
 - 글 구조:
   - 왜 지금 이 이슈가 중요한가
   - 실제로 발표되거나 벌어진 일
@@ -122,6 +120,5 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - Bitcoin price drops below $59K as Anthropic joins tech stock rebound
-  - US stock selloffs trigger a new kind of dollar bounce - Reuters
-  - Black Friday Deals and Holiday Sales Are Big Money for Influencers
+  - Inflation has shoppers hunting for value. That bodes well for Black Friday
+  - Weather, supply uncertainties may accelerate India inflation, report says - Reuters

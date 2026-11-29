@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:53:22.700750+00:00",
+  "generated_at": "2026-11-29T06:49:10.013848+00:00",
   "summary": {
     "ok_sources": 14,
     "item_count": 112
@@ -153,13 +153,15 @@
   "ranked_keywords": [
     {
       "keyword": "bitcoin",
-      "score": 56,
-      "source_count": 4,
+      "score": 65,
+      "source_count": 6,
       "sources": [
+        "CNBC Top News",
         "CoinDesk RSS",
         "Cointelegraph",
         "Financial Times Home",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -184,51 +186,21 @@
     },
     {
       "keyword": "china",
-      "score": 15,
-      "source_count": 4,
+      "score": 18,
+      "source_count": 5,
       "sources": [
         "Cointelegraph",
+        "Financial Times Home",
         "Financial Times World",
         "Reuters Markets via Google News RSS",
         "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
         "China sets March 2027 rollout for blockchain identity regulations",
+        "China’s green energy trading revolution",
         "PODCAST: China boost lifts tech - Reuters",
         "Island Nation Ditches China Security Pact for Australia",
-        "Taiwan Election Interference: Is China Aiming for Division?",
-        "China-friendly candidate clings on to power in Taipei mayoral race"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "score": 9,
-      "source_count": 3,
-      "sources": [
-        "Cointelegraph",
-        "MarketWatch Breaking News",
-        "NYT Business"
-      ],
-      "sample_titles": [
-        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-        "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-        "How to Live Calmly, Despite Stock Market Whiplash"
-      ]
-    },
-    {
-      "keyword": "dollar",
-      "score": 8,
-      "source_count": 3,
-      "sources": [
-        "Cointelegraph",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "US stock selloffs trigger a new kind of dollar bounce - Reuters",
-        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+        "Taiwan Election Interference: Is China Aiming for Division?"
       ]
     },
     {
@@ -245,16 +217,42 @@
       ]
     },
     {
-      "keyword": "us_index_flow",
-      "score": 5,
+      "keyword": "cpi",
+      "score": 6,
       "source_count": 2,
       "sources": [
         "CNBC Top News",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+        "Weather, supply uncertainties may accelerate India inflation, report says - Reuters"
+      ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 5,
+      "source_count": 2,
+      "sources": [
+        "Cointelegraph",
         "NYT Business"
       ],
       "sample_titles": [
-        "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "How to Live Calmly, Despite Stock Market Whiplash"
+        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
+        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "score": 5,
+      "source_count": 2,
+      "sources": [
+        "Cointelegraph",
+        "MarketWatch Breaking News"
+      ],
+      "sample_titles": [
+        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
+        "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
       ]
     },
     {
@@ -266,17 +264,6 @@
       ],
       "sample_titles": [
         "The Iran war could shatter rising expectations of surplus oil supply in coming months"
-      ]
-    },
-    {
-      "keyword": "cpi",
-      "score": 3,
-      "source_count": 1,
-      "sources": [
-        "CNBC Top News"
-      ],
-      "sample_titles": [
-        "Inflation has shoppers hunting for value. That bodes well for Black Friday"
       ]
     },
     {
@@ -294,8 +281,8 @@
   "topic_candidates": [
     {
       "keyword": "bitcoin",
-      "score": 56,
-      "headline_count": 17,
+      "score": 65,
+      "headline_count": 20,
       "sample_titles": [
         "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -314,32 +301,21 @@
     },
     {
       "keyword": "china",
-      "score": 15,
-      "headline_count": 5,
+      "score": 18,
+      "headline_count": 6,
       "sample_titles": [
         "China sets March 2027 rollout for blockchain identity regulations",
-        "PODCAST: China boost lifts tech - Reuters",
-        "Island Nation Ditches China Security Pact for Australia"
+        "China’s green energy trading revolution",
+        "PODCAST: China boost lifts tech - Reuters"
       ]
     },
     {
-      "keyword": "ai_semiconductors",
-      "score": 9,
-      "headline_count": 4,
+      "keyword": "cpi",
+      "score": 6,
+      "headline_count": 2,
       "sample_titles": [
-        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-        "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
-      ]
-    },
-    {
-      "keyword": "dollar",
-      "score": 8,
-      "headline_count": 3,
-      "sample_titles": [
-        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "US stock selloffs trigger a new kind of dollar bounce - Reuters",
-        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+        "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+        "Weather, supply uncertainties may accelerate India inflation, report says - Reuters"
       ]
     },
     {
@@ -352,20 +328,21 @@
       ]
     },
     {
-      "keyword": "us_index_flow",
+      "keyword": "ai_semiconductors",
       "score": 5,
       "headline_count": 2,
       "sample_titles": [
-        "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "How to Live Calmly, Despite Stock Market Whiplash"
+        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
+        "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
       ]
     },
     {
-      "keyword": "cpi",
-      "score": 3,
-      "headline_count": 1,
+      "keyword": "dollar",
+      "score": 5,
+      "headline_count": 2,
       "sample_titles": [
-        "Inflation has shoppers hunting for value. That bodes well for Black Friday"
+        "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
+        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
       ]
     },
     {
@@ -388,9 +365,9 @@
   "naver_datalab": null,
   "items": [
     {
-      "title": "플레이스테이션",
+      "title": "경남 대 서울e",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 09:50:00 -0800",
+      "published": "Sat, 28 Nov 2026 21:40:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_kr",
@@ -400,9 +377,21 @@
       "source_weight": 5
     },
     {
-      "title": "입스위치 대 애스턴 빌라",
+      "title": "박재현",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 08:50:00 -0800",
+      "published": "Sat, 28 Nov 2026 21:40:00 -0800",
+      "description": "",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "건강",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sat, 28 Nov 2026 21:30:00 -0800",
       "description": "",
       "approx_traffic": "1000+",
       "source_id": "google_trends_kr",
@@ -412,11 +401,11 @@
       "source_weight": 5
     },
     {
-      "title": "맨체스터 유나이티드 fc",
+      "title": "수원fc 대 충북청주",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 08:50:00 -0800",
+      "published": "Sat, 28 Nov 2026 21:00:00 -0800",
       "description": "",
-      "approx_traffic": "100+",
+      "approx_traffic": "1000+",
       "source_id": "google_trends_kr",
       "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
@@ -424,57 +413,9 @@
       "source_weight": 5
     },
     {
-      "title": "프리미어리그 경기",
+      "title": "오윤아",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 08:50:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "엘체 대 아틀레티코",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 08:40:00 -0800",
-      "description": "",
-      "approx_traffic": "10000+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "비정규직",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 07:40:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "hamburg vs bayern",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 07:30:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "맨유 경기",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sat, 28 Nov 2026 07:20:00 -0800",
+      "published": "Sat, 28 Nov 2026 20:50:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_kr",
@@ -484,81 +425,45 @@
       "source_weight": 5
     },
     {
-      "title": "smu vs stanford",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
+      "title": "김용범",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sat, 28 Nov 2026 20:50:00 -0800",
       "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "tn state vs south carolina",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "tulane vs south florida",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
+      "title": "박치국",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sat, 28 Nov 2026 20:40:00 -0800",
       "description": "",
       "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "utep vs northern il",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
+      "title": "hardik pandya",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sat, 28 Nov 2026 20:30:00 -0800",
       "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "fcs playoff bracket",
+      "title": "arsenal vs man city",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "jax state vs delaware",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "umass vs bowling green",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:40:00 -0800",
+      "published": "Sat, 28 Nov 2026 22:30:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_us",
@@ -568,11 +473,83 @@
       "source_weight": 5
     },
     {
-      "title": "georgia tech vs georgia",
+      "title": "symbols",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sat, 28 Nov 2026 11:30:00 -0800",
+      "published": "Sat, 28 Nov 2026 22:30:00 -0800",
       "description": "",
-      "approx_traffic": "10000+",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "powerball lottery",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sat, 28 Nov 2026 22:20:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "elon musk starlink iran",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sat, 28 Nov 2026 22:20:00 -0800",
+      "description": "",
+      "approx_traffic": "5000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "chadwick boseman",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sat, 28 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "ticket",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sat, 28 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "train",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sat, 28 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "antonio brown",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sat, 28 Nov 2026 22:00:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
       "source_id": "google_trends_us",
       "source_name": "Google Trends US",
       "source_category": "keyword_trends",
@@ -868,6 +845,18 @@
       "source_weight": 3
     },
     {
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "published": "Sat, 28 Nov 2026 14:00:01 GMT",
+      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
       "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
       "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
       "published": "Sat, 28 Nov 2026 14:34:51 GMT",
@@ -892,6 +881,42 @@
       "source_weight": 3
     },
     {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "published": "Sat, 28 Nov 2026 21:25:53 GMT",
+      "description": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "published": "Sat, 28 Nov 2026 14:06:43 GMT",
+      "description": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+      "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+      "published": "Sat, 28 Nov 2026 13:00:02 GMT",
+      "description": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
       "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
       "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
       "published": "Fri, 27 Nov 2026 16:43:14 GMT",
@@ -904,10 +929,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "published": "Sat, 28 Nov 2026 14:00:01 GMT",
-      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+      "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+      "published": "Sat, 28 Nov 2026 14:34:57 GMT",
+      "description": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -916,49 +941,13 @@
       "source_weight": 3
     },
     {
-      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "published": "Sat, 28 Nov 2026 13:46:46 GMT",
-      "description": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
+      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+      "published": "2026-11-29 06:15:29",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "published": "Fri, 27 Nov 2026 13:21:56 GMT",
-      "description": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "published": "Fri, 27 Nov 2026 15:52:00 GMT",
-      "description": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "published": "Sat, 28 Nov 2026 06:00:01 GMT",
-      "description": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
@@ -1048,18 +1037,6 @@
       "source_weight": 3
     },
     {
-      "title": "Bitrue Research Institute Publishes Review of Five AI Trading Bot Platforms in 2026",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-publishes-review-of-five-ai-trading-bot-platforms-in-2026-5052486",
-      "published": "2026-11-26 12:35:04",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
       "title": "The Russian billionaire with a secret stake in Tether",
       "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
       "published": "Sat, 28 Nov 2026 17:00:05 GMT",
@@ -1072,10 +1049,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI agents are coming for big business",
-      "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 05:00:14 GMT",
-      "description": "The technology could unleash much greater competition. But users are wary of giving away too much",
+      "title": "Back when Big Tech was good",
+      "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "description": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1084,10 +1061,10 @@
       "source_weight": 3
     },
     {
-      "title": "The little court that’s never been busier. Or under more pressure",
-      "link": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe",
-      "published": "Sat, 28 Nov 2026 05:00:25 GMT",
-      "description": "Critics are determined to dismantle it but the ICC’s trial of former Philippines president Rodrigo Duterte is the biggest in its history",
+      "title": "China’s green energy trading revolution",
+      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 01:16:40 GMT",
+      "description": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1096,10 +1073,10 @@
       "source_weight": 3
     },
     {
-      "title": "‘Only in America’ and other good lies",
-      "link": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 05:00:32 GMT",
-      "description": "Diverse societies need noble myths to keep them whole",
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "description": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1108,10 +1085,10 @@
       "source_weight": 3
     },
     {
-      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-      "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "description": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "description": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1120,10 +1097,10 @@
       "source_weight": 3
     },
     {
-      "title": "US military repelled drones at RAF base",
-      "link": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "description": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:01:08 GMT",
+      "description": "Investors seek assurance that firms will adapt to the technology with new billing practices",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1132,10 +1109,10 @@
       "source_weight": 3
     },
     {
-      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 18:05:51 GMT",
-      "description": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+      "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
+      "link": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:18 GMT",
+      "description": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1144,10 +1121,10 @@
       "source_weight": 3
     },
     {
-      "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
-      "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 10:14:12 GMT",
-      "description": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
+      "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+      "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "description": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1156,22 +1133,10 @@
       "source_weight": 3
     },
     {
-      "title": "US stock selloffs trigger a new kind of dollar bounce - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGRGWE5fV3A5Um9RYUlPZ1ZTRjlHMzBHckV2bmhVbkFTX0xqZEJ0dldFMkN0NFNlYUNOLXpLR25YNU1fdzNyajYyV0JHcUFELUtLU3FMN3E5MWlCS0dqLVIybTF3bXpRMU5CeHhxbXFpeHNhNzVMZ2RnREdUaXZCbGdCQXh1YUxKRXhuUVpUb3k3SDl4ZGt5ZQ?oc=5",
-      "published": "Fri, 27 Nov 2026 13:17:43 GMT",
-      "description": "US stock selloffs trigger a new kind of dollar bounce &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
-      "published": "Fri, 27 Nov 2026 07:34:00 GMT",
-      "description": "Wall Street ends higher as battered AI stocks gain in volatile week &nbsp;&nbsp; Reuters",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+      "published": "Sat, 28 Nov 2026 16:46:13 GMT",
+      "description": "Trump-backed World Liberty crypto token falls around 50% overnight &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1204,10 +1169,10 @@
       "source_weight": 3
     },
     {
-      "title": "Global markets rally as end of bruising month approaches - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDB1T1E2SVA0LVpuZFR6d2d5dWFobkEwdkN5aFVmZUZKN1pSVWExbEJzWlZhV0tKcklRQ09yZlFTZklkLTBNSGFwbHBfbHR2SWZoQTdXcWtFdEViWGdQamN2a0JjWjZ4M0Mydmlpc1lrQUdYaFBNVkFBdTQ4djVpbjZrRQ?oc=5",
-      "published": "Fri, 27 Nov 2026 02:01:00 GMT",
-      "description": "Global markets rally as end of bruising month approaches &nbsp;&nbsp; Reuters",
+      "title": "Turkey's capital markets catch cold from funds crisis - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3lROFVRYjM4YU8zM0VfZjVwMEVLZC1oNWtyUmRzZThnYkNwa28yZlNMRDhBaHAwMkdfQ0lObE1ZSjZEb1dMNzdORFdBSEI3aXZpRl9Rb2xOTEI2SklOellmVHVlVG1qT1BMM0JKdWhpX2NyRWowOVoxTnA4TnVOSDJuTURmd0xHR3VKakhHblU0M3NwVGpZQ0JZU0swbmZtcUxR?oc=5",
+      "published": "Thu, 26 Nov 2026 18:50:00 GMT",
+      "description": "Turkey's capital markets catch cold from funds crisis &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1216,10 +1181,10 @@
       "source_weight": 3
     },
     {
-      "title": "Binance gets preliminary approval to establish Asia hub in Bhutan - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWZxQTQ5dlVzQ3VsckhtaVRSSnlKNHgtYl9Ha0F3N2pLNUNwaV82QzBGdjNHY0dMeEV4UnJUNFUzbGdpaDJvVGFYckw3SnpUZ291VEpCN1FybkFTSDFjNUdNVEozMFFZOWcwQzM1N3VKR0VVaHZHeGtuaGVzMHA0UV9YZ2d3SnlyanlZVk5aaDhFYlk3dzFUTXZ3T0k3UzllQ3YxdkZZOFhNbkhYM2s5Q25xMUU?oc=5",
-      "published": "Sat, 28 Nov 2026 07:18:00 GMT",
-      "description": "Binance gets preliminary approval to establish Asia hub in Bhutan &nbsp;&nbsp; Reuters",
+      "title": "Indonesia considers subsidised fuel price hike as fiscal pressure mounts, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3FHY0lKeGNiU2dYNEtfT1JlNFBqZDZVUFMwNHJ0WUI2MllTNF84dFprX1hYcG1oZThOeVoya0VXcnZWS2E0MnBXdUtqaXUzRGg2RGw2RHVmeG42VERkUkl5Y2dIRkF3VjUyeHI2XzlxclN1Nmc2ZjBEZUU5SFNId0FCVEdYVmxPWHBzNlVqeWZsQm9SRHE0eU5TSjNyMll1ZTJzSEp5NUtHMHhJWmg3N1pKTl9fdlBQcEtlRUYzcEpTUmZRbjRMSw?oc=5",
+      "published": "Fri, 27 Nov 2026 05:48:00 GMT",
+      "description": "Indonesia considers subsidised fuel price hike as fiscal pressure mounts, sources say &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1240,10 +1205,10 @@
       "source_weight": 3
     },
     {
-      "title": "Buy the stock dip? Options market signals say wait - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0dOWTF0OFdPY3R6M1VaWklxVjlwaGkzcDk3d1U4WXp2Q1dNX3FfYW5qYmMzZG1MbDUtRGg5elI1RUEwZzBVaGVZZnV1LUptczdWQU1teXhlVkN5cWVXNjZneXcxMkxPcEJtbVltV3VjWkVrN2pWTmNhTC1zby1sNWdDbGtCOVEyMEdXemdLNXRydHVv?oc=5",
-      "published": "Wed, 25 Nov 2026 10:25:50 GMT",
-      "description": "Buy the stock dip? Options market signals say wait &nbsp;&nbsp; Reuters",
+      "title": "India markets regulator considering platform for trading pre-IPO shares - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5",
+      "published": "Sat, 28 Nov 2026 15:22:08 GMT",
+      "description": "India markets regulator considering platform for trading pre-IPO shares &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1252,14 +1217,47 @@
       "source_weight": 3
     },
     {
+      "title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+      "published": "Sat, 28 Nov 2026 09:05:43 GMT",
+      "description": "Weather, supply uncertainties may accelerate India inflation, report says &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Island Nation Ditches China Security Pact for Australia",
+      "link": "https://www.youtube.com/watch?v=hSHpw1jruO0",
+      "published": "6.9K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "hSHpw1jruO0",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=hSHpw1jruO0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
+      "source_weight": 3
+    },
+    {
       "title": "Are Exams Over Once AI Lenses Arrive? The Answer is Explanation",
       "link": "https://www.youtube.com/watch?v=MhMZLQxEnF8",
-      "published": "8.7K",
+      "published": "9.8K",
       "description": "",
       "approx_traffic": "",
       "video_id": "MhMZLQxEnF8",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=MhMZLQxEnF8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=MhMZLQxEnF8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1280,7 +1278,7 @@
       "approx_traffic": "",
       "video_id": "NGRjh6we67Q",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=NGRjh6we67Q! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=NGRjh6we67Q! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1296,33 +1294,12 @@
     {
       "title": "5. The Mark of the Beast 666, Has It Already Begun? (Sunday School: Antichrist)",
       "link": "https://www.youtube.com/watch?v=A9r9nygsbWU",
-      "published": "80K",
+      "published": "92K",
       "description": "",
       "approx_traffic": "",
       "video_id": "A9r9nygsbWU",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=A9r9nygsbWU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
-    },
-    {
-      "title": "Island Nation Ditches China Security Pact for Australia",
-      "link": "https://www.youtube.com/watch?v=hSHpw1jruO0",
-      "published": "1d ago",
-      "description": "",
-      "approx_traffic": "",
-      "video_id": "hSHpw1jruO0",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=hSHpw1jruO0! This is most likely caused by:\n\nThe video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=A9r9nygsbWU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1338,12 +1315,12 @@
     {
       "title": "North Korea expels Swiss diplomat within 48 hours… The reason is absurd",
       "link": "https://www.youtube.com/watch?v=gckekwTmvZM",
-      "published": "31K",
+      "published": "32K",
       "description": "",
       "approx_traffic": "",
       "video_id": "gckekwTmvZM",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=gckekwTmvZM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=gckekwTmvZM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1364,7 +1341,7 @@
       "approx_traffic": "",
       "video_id": "qyPSig9OC7I",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=qyPSig9OC7I! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=qyPSig9OC7I! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1385,7 +1362,7 @@
       "approx_traffic": "",
       "video_id": "93A3eBWsTZI",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=93A3eBWsTZI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=93A3eBWsTZI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1401,12 +1378,12 @@
     {
       "title": "Taiwan Election Interference: Is China Aiming for Division?",
       "link": "https://www.youtube.com/watch?v=-2IAOkxSfb0",
-      "published": "42K",
+      "published": "43K",
       "description": "",
       "approx_traffic": "",
       "video_id": "-2IAOkxSfb0",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=-2IAOkxSfb0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=-2IAOkxSfb0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1418,6 +1395,30 @@
       "source_category": "youtube_macro",
       "source_type": "youtube_channel",
       "source_weight": 3
+    },
+    {
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 22:30:00 GMT",
+      "description": "“Our financial and healthcare situation has become increasingly concerning.”",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 22:15:00 GMT",
+      "description": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
     },
     {
       "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
@@ -1492,38 +1493,14 @@
       "source_weight": 2
     },
     {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "published": "Sat, 28 Nov 2026 14:01:00 GMT",
-      "description": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "published": "Sat, 28 Nov 2026 13:30:00 GMT",
-      "description": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
       "title": "Down but not out: why ESG investing isn’t going away | FT Rethink",
       "link": "https://www.youtube.com/watch?v=fE49-DYK0r8",
-      "published": "5.2K",
+      "published": "5.5K",
       "description": "",
       "approx_traffic": "",
       "video_id": "fE49-DYK0r8",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fE49-DYK0r8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fE49-DYK0r8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1544,7 +1521,7 @@
       "approx_traffic": "",
       "video_id": "U959KG-3QTU",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=U959KG-3QTU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=U959KG-3QTU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1560,12 +1537,12 @@
     {
       "title": "Could history help predict the next two years of US politics? | Martin Wolf on the US midterms",
       "link": "https://www.youtube.com/watch?v=XI5HoAj7ELM",
-      "published": "539K",
+      "published": "571K",
       "description": "",
       "approx_traffic": "",
       "video_id": "XI5HoAj7ELM",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=XI5HoAj7ELM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=XI5HoAj7ELM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1581,12 +1558,12 @@
     {
       "title": "UK industry's power problem | FT Film",
       "link": "https://www.youtube.com/watch?v=IhadoD7FkJQ",
-      "published": "274K",
+      "published": "275K",
       "description": "",
       "approx_traffic": "",
       "video_id": "IhadoD7FkJQ",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=IhadoD7FkJQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=IhadoD7FkJQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1607,7 +1584,7 @@
       "approx_traffic": "",
       "video_id": "koWN6Ki0Bvk",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=koWN6Ki0Bvk! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=koWN6Ki0Bvk! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1628,7 +1605,7 @@
       "approx_traffic": "",
       "video_id": "ssbDT3eb-Pc",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ssbDT3eb-Pc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ssbDT3eb-Pc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1649,7 +1626,7 @@
       "approx_traffic": "",
       "video_id": "gOccCAk2BN8",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=gOccCAk2BN8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=gOccCAk2BN8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1665,12 +1642,12 @@
     {
       "title": "Inside Ken Griffin's Miami",
       "link": "https://www.youtube.com/watch?v=VP7i4BLrrrg",
-      "published": "672K",
+      "published": "676K",
       "description": "",
       "approx_traffic": "",
       "video_id": "VP7i4BLrrrg",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=VP7i4BLrrrg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=VP7i4BLrrrg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1684,10 +1661,10 @@
       "source_weight": 2
     },
     {
-      "title": "Police target Le Pen aide in probe over judicial leaks",
-      "link": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 19:01:25 GMT",
-      "description": "French far-right leader has denied involvement in allegations that her party received confidential government information",
+      "title": "Albanese under pressure after Labor wiped out in Australian state election",
+      "link": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 06:23:41 GMT",
+      "description": "Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1696,10 +1673,10 @@
       "source_weight": 3
     },
     {
-      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 18:05:51 GMT",
-      "description": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:01:08 GMT",
+      "description": "Investors seek assurance that firms will adapt to the technology with new billing practices",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1708,10 +1685,10 @@
       "source_weight": 3
     },
     {
-      "title": "UK Department for Work and Pensions hit by cyber attack",
-      "link": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 17:33:49 GMT",
-      "description": "Agency says it has taken most of its online services down while it investigates",
+      "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
+      "link": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:18 GMT",
+      "description": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1720,10 +1697,58 @@
       "source_weight": 3
     },
     {
-      "title": "China-friendly candidate clings on to power in Taipei mayoral race",
+      "title": "Spain’s far right edges towards power as voters go to the polls",
+      "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:18 GMT",
+      "description": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Geely aims to more than double UK sales despite trade barrier threat",
+      "link": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:18 GMT",
+      "description": "Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
+      "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "description": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "description": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "China warns Taiwan over ‘secessionist’ forces after local elections",
       "link": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 14:50:41 GMT",
-      "description": "The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election hopes",
+      "published": "Sun, 29 Nov 2026 04:34:43 GMT",
+      "description": "Ruling Democratic Progressive Party failed to oust Taipei mayor in blow to Taiwanese president’s re-election bid",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1732,57 +1757,21 @@
       "source_weight": 3
     },
     {
-      "title": "The outsider from Cannes shaking up France’s presidential race",
-      "link": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 12:00:03 GMT",
-      "description": "Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts",
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+      "published": "Sat, 28 Nov 2026 22:43:59 +0000",
+      "description": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
       "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "El Guapo’s last gasp?",
-      "link": "https://www.ft.com/content/19dd970c-6258-49ad-8f2d-df90bff90ef2?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 11:00:02 GMT",
-      "description": "The polls look grim for Pedro Sánchez — but a rightwing coalition won’t be smooth sailing if his opponents triumph",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
-      "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 10:14:12 GMT",
-      "description": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-      "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-      "published": "Sat, 28 Nov 2026 05:00:41 GMT",
-      "description": "At least six vessels have been victims of ‘double tapping’ in the past two months",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
+      "source_weight": 2
     },
     {
       "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
       "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "published": "Sat, 28 Nov 2026 15:43:34 +0000",
+      "published": "Sun, 29 Nov 2026 03:06:38 +0000",
       "description": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
@@ -1856,18 +1845,6 @@
       "link": "https://www.nytimes.com/2026/11/27/business/holiday-shopping-deals-spending.html",
       "published": "Fri, 27 Nov 2026 15:29:56 +0000",
       "description": "Some deals are too good to be true. Experts suggest doing the math, making lists and avoiding using “buy now, pay later” platforms to make purchases.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "How to Live Calmly, Despite Stock Market Whiplash",
-      "link": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
-      "published": "Fri, 27 Nov 2026 22:16:28 +0000",
-      "description": "Nvidia has been down, up, and down again, and the market has followed. But there’s no need for long-term, diversified investors to alter their course, our columnist says.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
