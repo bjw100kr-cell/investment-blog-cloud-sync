@@ -108,17 +108,17 @@
   "disclaimer": "이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.",
   "cta": "비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.",
   "source_names": [
+    "CNBC Top News",
     "CoinDesk RSS",
     "Cointelegraph",
-    "Investing.com Crypto News",
-    "Reuters Markets via Google News RSS"
+    "Investing.com Crypto News"
   ],
   "reference_headlines": [
+    "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+    "Prediction market court moves will take some time: State of Crypto",
     "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-    "Trump-linked crypto token WLFI plunges 50% to record lows",
-    "Here’s what happened in crypto today"
+    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [

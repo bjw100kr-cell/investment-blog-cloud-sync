@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T20:20:53.967946+00:00",
+  "generated_at": "2026-11-30T07:32:53.207833+00:00",
   "summary": {
-    "ok_sources": 14,
-    "item_count": 112
+    "ok_sources": 13,
+    "item_count": 104
   },
   "source_status": [
     {
@@ -109,9 +109,9 @@
       "name": "MarketWatch Breaking News",
       "type": "rss",
       "enabled": true,
-      "ok": true,
-      "count": 8,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories"
     },
     {
       "id": "financial_times_youtube",
@@ -153,75 +153,117 @@
   "ranked_keywords": [
     {
       "keyword": "bitcoin",
-      "score": 49,
+      "score": 53,
       "source_count": 4,
       "sources": [
+        "CNBC Top News",
         "CoinDesk RSS",
         "Cointelegraph",
-        "Investing.com Crypto News",
-        "Reuters Markets via Google News RSS"
+        "Investing.com Crypto News"
       ],
       "sample_titles": [
+        "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+        "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+        "Prediction market court moves will take some time: State of Crypto",
         "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-        "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-        "Trump-linked crypto token WLFI plunges 50% to record lows",
-        "Here’s what happened in crypto today"
+        "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization"
       ]
     },
     {
       "keyword": "fomc",
-      "score": 22,
-      "source_count": 2,
+      "score": 26,
+      "source_count": 3,
       "sources": [
         "Federal Reserve Monetary Policy Press",
-        "MarketWatch Breaking News"
+        "Financial Times Home",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-        "A stock-market bottom could be forming — but the Fed remains a wild card"
+        "Time for Warsh to be himself",
+        "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "score": 12,
+      "source_count": 3,
+      "sources": [
+        "CNBC Top News",
+        "Cointelegraph",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+        "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+        "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "Asia shares bounce, Nvidia under the microscope - Reuters"
       ]
     },
     {
       "keyword": "china",
       "score": 12,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
-        "Financial Times Home",
+        "CNBC Top News",
         "Financial Times World",
-        "Reuters Markets via Google News RSS",
         "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
-        "Europe needs to learn to choose greed over fear",
-        "PODCAST: China boost lifts tech - Reuters",
-        "Island Nation Ditches China Security Pact for Australia"
+        "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+        "Island Nation Ditches China Security Pact for Australia",
+        "FTAV’s further reading"
       ]
     },
     {
-      "keyword": "ai_semiconductors",
+      "keyword": "oil",
+      "score": 6,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Financial Times Home"
+      ],
+      "sample_titles": [
+        "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+        "European petrol prices near Iran war lows as refineries crank up production"
+      ]
+    },
+    {
+      "keyword": "dollar",
       "score": 5,
       "source_count": 2,
       "sources": [
-        "Financial Times World",
-        "MarketWatch Breaking News"
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-        "Nvidia’s governance back in spotlight as Huang heads to Washington"
+        "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters",
+        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
       ]
     },
     {
-      "keyword": "cpi",
+      "keyword": "us_big_tech",
       "score": 3,
       "source_count": 1,
       "sources": [
-        "CNBC Top News"
+        "Cointelegraph"
       ],
       "sample_titles": [
-        "Inflation has shoppers hunting for value. That bodes well for Black Friday"
+        "SpaceX, Tesla merger could come as early as year-end: WSJ"
+      ]
+    },
+    {
+      "keyword": "ethereum",
+      "score": 3,
+      "source_count": 1,
+      "sources": [
+        "Cointelegraph"
+      ],
+      "sample_titles": [
+        "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest"
       ]
     },
     {
@@ -236,43 +278,43 @@
       ]
     },
     {
-      "keyword": "oil",
+      "keyword": "us_index_flow",
       "score": 3,
       "source_count": 1,
       "sources": [
-        "Financial Times World"
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners"
+        "Giant AI stock listings undercut key source of support for US stocks - Reuters"
       ]
     },
     {
-      "keyword": "dollar",
-      "score": 2,
+      "keyword": "ai_growth_stocks",
+      "score": 3,
       "source_count": 1,
       "sources": [
-        "NYT Business"
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+        "Giant AI stock listings undercut key source of support for US stocks - Reuters"
       ]
     }
   ],
   "topic_candidates": [
     {
       "keyword": "bitcoin",
-      "score": 49,
-      "headline_count": 15,
+      "score": 53,
+      "headline_count": 16,
       "sample_titles": [
-        "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-        "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value"
+        "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+        "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+        "Prediction market court moves will take some time: State of Crypto"
       ]
     },
     {
       "keyword": "fomc",
-      "score": 22,
-      "headline_count": 5,
+      "score": 26,
+      "headline_count": 6,
       "sample_titles": [
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
         "Federal Reserve issues FOMC statement",
@@ -280,30 +322,49 @@
       ]
     },
     {
+      "keyword": "ai_semiconductors",
+      "score": 12,
+      "headline_count": 4,
+      "sample_titles": [
+        "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+        "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+        "China-U.S. AI gap could widen as Washington cracks down on chip access"
+      ]
+    },
+    {
       "keyword": "china",
       "score": 12,
       "headline_count": 4,
       "sample_titles": [
-        "Europe needs to learn to choose greed over fear",
-        "PODCAST: China boost lifts tech - Reuters",
+        "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
         "Island Nation Ditches China Security Pact for Australia"
       ]
     },
     {
-      "keyword": "ai_semiconductors",
-      "score": 5,
+      "keyword": "oil",
+      "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-        "Nvidia’s governance back in spotlight as Huang heads to Washington"
+        "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+        "European petrol prices near Iran war lows as refineries crank up production"
       ]
     },
     {
-      "keyword": "cpi",
+      "keyword": "dollar",
+      "score": 5,
+      "headline_count": 2,
+      "sample_titles": [
+        "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters",
+        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+      ]
+    },
+    {
+      "keyword": "ai_growth_stocks",
       "score": 3,
       "headline_count": 1,
       "sample_titles": [
-        "Inflation has shoppers hunting for value. That bodes well for Black Friday"
+        "Giant AI stock listings undercut key source of support for US stocks - Reuters"
       ]
     },
     {
@@ -315,210 +376,218 @@
       ]
     },
     {
-      "keyword": "oil",
+      "keyword": "ethereum",
       "score": 3,
       "headline_count": 1,
       "sample_titles": [
-        "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners"
+        "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest"
       ]
     },
     {
-      "keyword": "dollar",
-      "score": 2,
+      "keyword": "us_big_tech",
+      "score": 3,
       "headline_count": 1,
       "sample_titles": [
-        "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+        "SpaceX, Tesla merger could come as early as year-end: WSJ"
+      ]
+    },
+    {
+      "keyword": "us_index_flow",
+      "score": 3,
+      "headline_count": 1,
+      "sample_titles": [
+        "Giant AI stock listings undercut key source of support for US stocks - Reuters"
       ]
     }
   ],
   "naver_datalab": null,
   "items": [
     {
-      "title": "바둑",
+      "title": "엔화",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 11:10:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "폐암",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 11:00:00 -0800",
-      "description": "",
-      "approx_traffic": "2000+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "엘니뇨",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "อาร์เซนอล พบ แมนซิตี",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "자산",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 10:40:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "이용철",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 10:30:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "탈원전 정책",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 10:10:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "arsenal đấu với man city",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 29 Nov 2026 10:10:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "lakers vs grizzlies",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 12:00:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "celtics vs spurs",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 12:00:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "doctor doom",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 12:00:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "mike furrey",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 11:50:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "el pais",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 11:50:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "porto vs sporting",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 11:40:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "sport huancayo - universitario",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 11:40:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "drew brees",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 29 Nov 2026 11:40:00 -0800",
+      "published": "Sun, 29 Nov 2026 22:20:00 -0800",
       "description": "",
       "approx_traffic": "500+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "증시안정펀드 납입에 따른 코스피 5,000선 돌파와 향후 전망 알려줘",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "수학자",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "삼성중공업",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "스카이라이프",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "포스코",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 21:50:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "우승",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "공중화장실",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "delimitation bill",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 22:50:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "paul walker",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "sunday post thanksgiving flight status",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 22:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "iran news",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 21:40:00 -0800",
+      "description": "",
+      "approx_traffic": "5000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "kenley jansen",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "description": "",
+      "approx_traffic": "2000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "russia news",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "christchurch weather",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "aftershock",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Sun, 29 Nov 2026 21:20:00 -0800",
+      "description": "",
+      "approx_traffic": "10000+",
       "source_id": "google_trends_us",
       "source_name": "Google Trends US",
       "source_category": "keyword_trends",
@@ -622,6 +691,54 @@
       "source_weight": 5
     },
     {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "published": "Mon, 30 Nov 2026 05:13:26 +0000",
+      "description": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+      "approx_traffic": "",
+      "source_id": "coindesk_rss",
+      "source_name": "CoinDesk RSS",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 4
+    },
+    {
+      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "published": "Mon, 30 Nov 2026 04:15:23 +0000",
+      "description": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+      "approx_traffic": "",
+      "source_id": "coindesk_rss",
+      "source_name": "CoinDesk RSS",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 4
+    },
+    {
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "published": "Sun, 29 Nov 2026 22:37:00 +0000",
+      "description": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+      "approx_traffic": "",
+      "source_id": "coindesk_rss",
+      "source_name": "CoinDesk RSS",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 4
+    },
+    {
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "published": "Sun, 29 Nov 2026 22:22:44 +0000",
+      "description": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+      "approx_traffic": "",
+      "source_id": "coindesk_rss",
+      "source_name": "CoinDesk RSS",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 4
+    },
+    {
       "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
       "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
       "published": "Sun, 29 Nov 2026 18:27:05 +0000",
@@ -670,58 +787,46 @@
       "source_weight": 4
     },
     {
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "description": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-      "approx_traffic": "",
-      "source_id": "coindesk_rss",
-      "source_name": "CoinDesk RSS",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 4
-    },
-    {
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "published": "Sat, 28 Nov 2026 13:02:18 +0000",
-      "description": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-      "approx_traffic": "",
-      "source_id": "coindesk_rss",
-      "source_name": "CoinDesk RSS",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 4
-    },
-    {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "published": "Sat, 28 Nov 2026 09:32:51 +0000",
-      "description": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-      "approx_traffic": "",
-      "source_id": "coindesk_rss",
-      "source_name": "CoinDesk RSS",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 4
-    },
-    {
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-      "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-      "published": "Fri, 27 Nov 2026 13:19:10 +0000",
-      "description": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
-      "approx_traffic": "",
-      "source_id": "coindesk_rss",
-      "source_name": "CoinDesk RSS",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 4
-    },
-    {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 13:22:00 +0000",
+      "published": "Mon, 30 Nov 2026 06:00:00 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 04:44:54 +0000",
+      "description": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 03:00:46 +0000",
+      "description": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 23:10:47 +0000",
+      "description": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -778,46 +883,10 @@
       "source_weight": 3
     },
     {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 13:28:00 +0000",
-      "description": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 10:31:00 +0000",
-      "description": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-      "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 07:43:00 +0000",
-      "description": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-      "published": "Sun, 29 Nov 2026 20:10:34 GMT",
-      "description": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "published": "Mon, 30 Nov 2026 02:34:00 GMT",
+      "description": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -826,10 +895,10 @@
       "source_weight": 3
     },
     {
-      "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "published": "Sun, 29 Nov 2026 20:05:52 GMT",
-      "description": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+      "published": "Mon, 30 Nov 2026 07:27:33 GMT",
+      "description": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -838,10 +907,10 @@
       "source_weight": 3
     },
     {
-      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-      "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-      "published": "Sun, 29 Nov 2026 19:55:37 GMT",
-      "description": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "published": "Mon, 30 Nov 2026 07:20:26 GMT",
+      "description": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -850,10 +919,10 @@
       "source_weight": 3
     },
     {
-      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-      "published": "Sun, 29 Nov 2026 13:00:01 GMT",
-      "description": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "published": "Mon, 30 Nov 2026 04:12:00 GMT",
+      "description": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -862,10 +931,10 @@
       "source_weight": 3
     },
     {
-      "title": "K-beauty’s global boom draws investors — but can the growth last?",
-      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-      "published": "Sun, 29 Nov 2026 06:00:02 GMT",
-      "description": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+      "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+      "published": "Mon, 30 Nov 2026 05:11:28 GMT",
+      "description": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -874,10 +943,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "published": "Sat, 28 Nov 2026 14:00:01 GMT",
-      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "published": "Sun, 29 Nov 2026 23:03:44 GMT",
+      "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -886,10 +955,10 @@
       "source_weight": 3
     },
     {
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "published": "Fri, 27 Nov 2026 22:00:57 GMT",
-      "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "published": "Mon, 30 Nov 2026 05:28:42 GMT",
+      "description": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -910,9 +979,21 @@
       "source_weight": 3
     },
     {
+      "title": "Bitcoin steadies above $60k but set for deep November losses",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
+      "published": "2026-11-30 06:33:45",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
       "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "published": "2026-11-29 06:15:29",
+      "published": "2026-11-29 21:12:09",
       "description": "",
       "approx_traffic": "",
       "source_id": "investing_news",
@@ -994,22 +1075,10 @@
       "source_weight": 3
     },
     {
-      "title": "PrimeXBT Celebrates 8 Years of Redefining Crypto Trading with 50% Deposit Bonus",
-      "link": "https://www.investing.com/news/cryptocurrency-news/primexbt-celebrates-8-years-of-redefining-crypto-trading-with-50-deposit-bonus-5052556",
-      "published": "2026-11-26 14:45:36",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Democrats to target tax loophole beloved by US tech billionaires",
-      "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 12:01:40 GMT",
-      "description": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
+      "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 00:47:39 GMT",
+      "description": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1018,10 +1087,10 @@
       "source_weight": 3
     },
     {
-      "title": "Back when Big Tech was good",
-      "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
-      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
-      "description": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
+      "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
+      "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 00:14:52 GMT",
+      "description": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1030,10 +1099,10 @@
       "source_weight": 3
     },
     {
-      "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
-      "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 15:52:17 GMT",
-      "description": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+      "title": "Spain’s triumphant far-right ‘man of action’",
+      "link": "https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 04:23:56 GMT",
+      "description": "Santiago Abascal tapped into public anger over immigration to bring the Vox party within reach of government",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1042,10 +1111,10 @@
       "source_weight": 3
     },
     {
-      "title": "Europe needs to learn to choose greed over fear",
-      "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 13:00:00 GMT",
-      "description": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+      "title": "Saudi Arabia at war",
+      "link": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 05:00:18 GMT",
+      "description": "Strikes by Yemen’s Houthis have shaken Mohammed bin Salman’s plans",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1054,10 +1123,10 @@
       "source_weight": 3
     },
     {
-      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
-      "description": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+      "title": "Time for Warsh to be himself",
+      "link": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 05:00:17 GMT",
+      "description": "And end the Fed’s habit of favouring Wall Street over Main Street",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1066,10 +1135,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI disruption prompts US law firms to delay private equity deals",
-      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 05:01:08 GMT",
-      "description": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+      "title": "Why spend retirement worrying about tax?",
+      "link": "https://www.ft.com/content/9aeea83c-afe4-4073-b233-81b2b0a52da3",
+      "published": "Mon, 30 Nov 2026 04:00:05 GMT",
+      "description": "Relocating to minimise death duties comes with big trade-offs",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1078,10 +1147,10 @@
       "source_weight": 3
     },
     {
-      "title": "Switzerland votes to ease strict arms export laws",
-      "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 14:57:07 GMT",
-      "description": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 07:09:58 GMT",
+      "description": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1090,13 +1159,85 @@
       "source_weight": 3
     },
     {
-      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-      "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
-      "description": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+      "title": "European petrol prices near Iran war lows as refineries crank up production",
+      "link": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 05:00:18 GMT",
+      "description": "Refiners are now well stocked with crude, while overall margins remain attractive",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Indian shares advance as markets head for best month in six years - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
+      "published": "Mon, 30 Nov 2026 02:25:00 GMT",
+      "description": "Indian shares advance as markets head for best month in six years &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Asia shares bounce, Nvidia under the microscope - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
+      "published": "Mon, 30 Nov 2026 00:59:00 GMT",
+      "description": "Asia shares bounce, Nvidia under the microscope &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Morning Bid: Mr Huang goes to Washington - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 05:31:00 GMT",
+      "description": "Morning Bid: Mr Huang goes to Washington &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Giant AI stock listings undercut key source of support for US stocks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
+      "published": "Mon, 30 Nov 2026 06:02:00 GMT",
+      "description": "Giant AI stock listings undercut key source of support for US stocks &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "South Korea to increase size of stock stabilisation fund after market slump - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
+      "published": "Mon, 30 Nov 2026 02:37:00 GMT",
+      "description": "South Korea to increase size of stock stabilisation fund after market slump &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5",
+      "published": "Mon, 30 Nov 2026 01:44:00 GMT",
+      "description": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
@@ -1104,7 +1245,7 @@
     {
       "title": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
-      "published": "Sun, 29 Nov 2026 15:04:12 GMT",
+      "published": "Sun, 29 Nov 2026 15:03:00 GMT",
       "description": "Emerging markets will overtake developed economies by 2034, report says &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
@@ -1114,10 +1255,10 @@
       "source_weight": 3
     },
     {
-      "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-      "published": "Sat, 28 Nov 2026 23:27:00 GMT",
-      "description": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false' &nbsp;&nbsp; Reuters",
+      "title": "Gold poised for third monthly decline; US jobs data in focus - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
+      "published": "Mon, 30 Nov 2026 03:50:00 GMT",
+      "description": "Gold poised for third monthly decline; US jobs data in focus &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1126,81 +1267,9 @@
       "source_weight": 3
     },
     {
-      "title": "Trump-backed World Liberty crypto token falls around 50% overnight - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
-      "published": "Sat, 28 Nov 2026 16:46:13 GMT",
-      "description": "Trump-backed World Liberty crypto token falls around 50% overnight &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "France in technical recession after quarterly revisions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTER0b3otWTRCSmNQXzlVUXVMamtxeGxHV3BMQkVoRnBLTkhsYnFIdXdySXRYNUR4RWxBVU82Mk5oVDl1U2lNaTJ3U3FaVnpLUFM2UDZvSU92VERNcVBaOUtpVVpkek9vTFhZWG52TUQxUDNFVWs1UVZJQVpuM05SOGFQN29nblhlb19NeW9KYVM5OWlDV3NycXJkTG9Zc3d1Zm92VGNLaWlCN2It?oc=5",
-      "published": "Fri, 27 Nov 2026 11:50:26 GMT",
-      "description": "France in technical recession after quarterly revisions &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Morning Bid: Is this a dead turkey bounce? - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSE5IZ1ZaakNkaEMxUmFKRGxIRHdHUGhKZXdjVkRJdXRiOXJLN1RnNmNFaEVjVVVDcGVEZTJwTjlJT1dpdTN6eDduT0NwSVpwN0c4Qzl5U3JoMFVJaWRMQ3NxMzVzZnpiRWxZQndQbmZ2SXZuTWhvaDE1OEszOUVIY2Vzaw?oc=5",
-      "published": "Fri, 27 Nov 2026 05:33:00 GMT",
-      "description": "Morning Bid: Is this a dead turkey bounce? &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Turkey's capital markets catch cold from funds crisis - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3lROFVRYjM4YU8zM0VfZjVwMEVLZC1oNWtyUmRzZThnYkNwa28yZlNMRDhBaHAwMkdfQ0lObE1ZSjZEb1dMNzdORFdBSEI3aXZpRl9Rb2xOTEI2SklOellmVHVlVG1qT1BMM0JKdWhpX2NyRWowOVoxTnA4TnVOSDJuTURmd0xHR3VKakhHblU0M3NwVGpZQ0JZU0swbmZtcUxR?oc=5",
-      "published": "Fri, 27 Nov 2026 14:29:51 GMT",
-      "description": "Turkey's capital markets catch cold from funds crisis &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "PODCAST: China boost lifts tech - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxDcmFlaWNUU0dyU1hBUHdKX1BNV1QwUGxaSVlOTmNaNTQ3Rmd4WHpCMHRCbFBteFVTS1pyN2VMWjZsOXE1REg5cGcza213R21MbDJtWGxjTzE5VHBEYUU5eHpyVkZkZThSS203R3lteFVZOUJEc01XdUhocUxBOEN0aFVRdlZtQ0JjYXpZdlM?oc=5",
-      "published": "Fri, 27 Nov 2026 12:41:50 GMT",
-      "description": "PODCAST: China boost lifts tech &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
-      "published": "Sat, 28 Nov 2026 17:22:34 GMT",
-      "description": "UK pensions department says cyberattack hit services, payments unaffected &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Trade King: Rise of the Trade King",
+      "title": "The Trade King made a game... Raising the Trade King coming soon",
       "link": "https://www.youtube.com/watch?v=qPVYY5qm-Yc",
-      "published": "3.9K",
+      "published": "5.2K",
       "description": "",
       "approx_traffic": "",
       "video_id": "qPVYY5qm-Yc",
@@ -1221,7 +1290,7 @@
     {
       "title": "Island Nation Ditches China Security Pact for Australia",
       "link": "https://www.youtube.com/watch?v=hSHpw1jruO0",
-      "published": "15K",
+      "published": "19K",
       "description": "",
       "approx_traffic": "",
       "video_id": "hSHpw1jruO0",
@@ -1242,7 +1311,7 @@
     {
       "title": "Are Exams Over Once AI Lenses Arrive? The Answer is Explanation",
       "link": "https://www.youtube.com/watch?v=MhMZLQxEnF8",
-      "published": "11K",
+      "published": "12K",
       "description": "",
       "approx_traffic": "",
       "video_id": "MhMZLQxEnF8",
@@ -1284,7 +1353,7 @@
     {
       "title": "5. The Mark of the Beast 666, Has It Already Begun? (Sunday School: Antichrist)",
       "link": "https://www.youtube.com/watch?v=A9r9nygsbWU",
-      "published": "109K",
+      "published": "117K",
       "description": "",
       "approx_traffic": "",
       "video_id": "A9r9nygsbWU",
@@ -1305,7 +1374,7 @@
     {
       "title": "North Korea expels Swiss diplomat within 48 hours… The reason is absurd",
       "link": "https://www.youtube.com/watch?v=gckekwTmvZM",
-      "published": "34K",
+      "published": "35K",
       "description": "",
       "approx_traffic": "",
       "video_id": "gckekwTmvZM",
@@ -1366,105 +1435,30 @@
       "source_weight": 3
     },
     {
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 19:15:00 GMT",
-      "description": "“My wife stopped working outside the home in 1970.”",
+      "title": "Can you plan for a job that doesn’t exist? | FT Working It",
+      "link": "https://www.youtube.com/watch?v=y3vlTh50hEM",
+      "published": "1K",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 19:00:00 GMT",
-      "description": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 16:01:00 GMT",
-      "description": "“Given my age, I never make a major new purchase without thinking about the future.”",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 15:45:00 GMT",
-      "description": "“Retirement is a financial status, not an age.”",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 15:15:00 GMT",
-      "description": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 14:37:00 GMT",
-      "description": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 14:00:00 GMT",
-      "description": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-      "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 13:34:00 GMT",
-      "description": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "y3vlTh50hEM",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=y3vlTh50hEM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
       "source_weight": 2
     },
     {
       "title": "Down but not out: why ESG investing isn’t going away | FT Rethink",
       "link": "https://www.youtube.com/watch?v=fE49-DYK0r8",
-      "published": "6.6K",
+      "published": "7.3K",
       "description": "",
       "approx_traffic": "",
       "video_id": "fE49-DYK0r8",
@@ -1506,7 +1500,7 @@
     {
       "title": "Could history help predict the next two years of US politics? | Martin Wolf on the US midterms",
       "link": "https://www.youtube.com/watch?v=XI5HoAj7ELM",
-      "published": "600K",
+      "published": "620K",
       "description": "",
       "approx_traffic": "",
       "video_id": "XI5HoAj7ELM",
@@ -1527,7 +1521,7 @@
     {
       "title": "UK industry's power problem | FT Film",
       "link": "https://www.youtube.com/watch?v=IhadoD7FkJQ",
-      "published": "277K",
+      "published": "279K",
       "description": "",
       "approx_traffic": "",
       "video_id": "IhadoD7FkJQ",
@@ -1609,31 +1603,10 @@
       "source_weight": 2
     },
     {
-      "title": "Inside Ken Griffin's Miami",
-      "link": "https://www.youtube.com/watch?v=VP7i4BLrrrg",
-      "published": "681K",
-      "description": "",
-      "approx_traffic": "",
-      "video_id": "VP7i4BLrrrg",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=VP7i4BLrrrg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "financial_times_youtube",
-      "source_name": "Financial Times YouTube",
-      "source_category": "youtube_global_media",
-      "source_type": "youtube_channel",
-      "source_weight": 2
-    },
-    {
-      "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
-      "link": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 18:15:03 GMT",
-      "description": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 07:09:58 GMT",
+      "description": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1642,10 +1615,10 @@
       "source_weight": 3
     },
     {
-      "title": "Unpaid internships erect barriers for the young. Ban them",
-      "link": "https://www.ft.com/content/06aada93-367e-48ec-8742-ccc7f99037a1",
-      "published": "Sun, 29 Nov 2026 16:00:02 GMT",
-      "description": "If Burnham is serious about improving opportunities, his government must ensure everyone gets a pay cheque",
+      "title": "Copenhagen Infrastructure Partners bets on big Mexican solar and battery projects",
+      "link": "https://www.ft.com/content/e018636b-aea9-407d-a6d3-1c5fbd2e8791?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 07:00:06 GMT",
+      "description": "Country’s most significant private greenfield renewables projects in years as investors look to ‘middle economies’",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1654,10 +1627,10 @@
       "source_weight": 3
     },
     {
-      "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
-      "link": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 16:00:02 GMT",
-      "description": "Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs",
+      "title": "Whatever happened to the Japan repatriation trade?",
+      "link": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 06:30:06 GMT",
+      "description": "Still not happening",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1666,10 +1639,10 @@
       "source_weight": 3
     },
     {
-      "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
-      "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 15:52:17 GMT",
-      "description": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+      "title": "FTAV’s further reading",
+      "link": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
+      "published": "Mon, 30 Nov 2026 06:30:06 GMT",
+      "description": "Forbes’ Dirty 30; a map of the US economy; AI mispricings; China’s Schrödinger surplus; and Calvin and Hobbes",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1678,10 +1651,10 @@
       "source_weight": 3
     },
     {
-      "title": "No breakthrough in Israel unity government talks",
-      "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 15:46:19 GMT",
-      "description": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+      "title": "What Spain’s lurch to the right means for the EU",
+      "link": "https://www.ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 06:00:08 GMT",
+      "description": "Also in the newsletter: Europe’s opportunity on agentic AI",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1690,10 +1663,10 @@
       "source_weight": 3
     },
     {
-      "title": "Switzerland votes to ease strict arms export laws",
-      "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 14:57:07 GMT",
-      "description": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+      "title": "FirstFT: Far right set to join Spanish government as Sánchez defeated",
+      "link": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 05:36:07 GMT",
+      "description": "Also in today’s newsletter: petrol prices and illicit gold trade",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1702,10 +1675,10 @@
       "source_weight": 3
     },
     {
-      "title": "Spain’s far right edges towards power as voters go to the polls",
-      "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 13:09:03 GMT",
-      "description": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+      "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+      "link": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 05:00:26 GMT",
+      "description": "One of the biggest industry players resists ‘disproportionate costs’ despite being vocal on climate change",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1714,10 +1687,10 @@
       "source_weight": 3
     },
     {
-      "title": "Europe needs to learn to choose greed over fear",
-      "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
-      "published": "Sun, 29 Nov 2026 13:00:00 GMT",
-      "description": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+      "title": "Nearly half of BoE policymakers to leave within a week next year",
+      "link": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 05:00:26 GMT",
+      "description": "Alan Taylor will not seek a second term, central bank says, meaning four of its nine members will change in 2027",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",

@@ -1,8 +1,8 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-11-29T20:20:53.967946+00:00`
-- 수집 성공 소스: `14`
-- 수집 아이템 수: `112`
+- 생성 시각: `2026-11-30T07:32:53.207833+00:00`
+- 수집 성공 소스: `13`
+- 수집 아이템 수: `104`
 
 ## 소스 상태
 
@@ -17,7 +17,7 @@
 - `OK` Financial Times Home (rss): 8 items
 - `OK` Reuters Markets via Google News RSS (rss): 8 items
 - `OK` 무역킹 Trade King YouTube (youtube_channel): 8 items
-- `OK` MarketWatch Breaking News (rss): 8 items
+- `SKIP` MarketWatch Breaking News (rss): 400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories
 - `OK` Financial Times YouTube (youtube_channel): 8 items
 - `SKIP` CoinNess (manual): Server-side feed not confirmed. Keep as a manual or future reverse-engineering target.
 - `OK` Financial Times World (rss): 8 items
@@ -25,7 +25,7 @@
 
 ## 유튜브 transcript 포인트
 
-- `무역킹 Trade King YouTube` / Trade King: Rise of the Trade King
+- `무역킹 Trade King YouTube` / The Trade King made a game... Raising the Trade King coming soon
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=qPVYY5qm-Yc! This is most likely caused by:
 
@@ -106,37 +106,46 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `bitcoin`: score 49, source_count 4, sources CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
-- `fomc`: score 22, source_count 2, sources Federal Reserve Monetary Policy Press, MarketWatch Breaking News
-- `china`: score 12, source_count 4, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `ai_semiconductors`: score 5, source_count 2, sources Financial Times World, MarketWatch Breaking News
-- `cpi`: score 3, source_count 1, sources CNBC Top News
+- `bitcoin`: score 53, source_count 4, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Investing.com Crypto News
+- `fomc`: score 26, source_count 3, sources Federal Reserve Monetary Policy Press, Financial Times Home, Reuters Markets via Google News RSS
+- `ai_semiconductors`: score 12, source_count 3, sources CNBC Top News, Cointelegraph, Reuters Markets via Google News RSS
+- `china`: score 12, source_count 3, sources CNBC Top News, Financial Times World, 무역킹 Trade King YouTube
+- `oil`: score 6, source_count 2, sources CNBC Top News, Financial Times Home
+- `dollar`: score 5, source_count 2, sources NYT Business, Reuters Markets via Google News RSS
+- `us_big_tech`: score 3, source_count 1, sources Cointelegraph
+- `ethereum`: score 3, source_count 1, sources Cointelegraph
 - `crypto_etf`: score 3, source_count 1, sources Investing.com Crypto News
-- `oil`: score 3, source_count 1, sources Financial Times World
-- `dollar`: score 2, source_count 1, sources NYT Business
+- `us_index_flow`: score 3, source_count 1, sources Reuters Markets via Google News RSS
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 49, headlines 15
-  - Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption
-  - Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization
-  - Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value
-- `fomc`: score 22, headlines 5
+- `bitcoin`: score 53, headlines 16
+  - Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks
+  - Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says
+  - Prediction market court moves will take some time: State of Crypto
+- `fomc`: score 26, headlines 6
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
+- `ai_semiconductors`: score 12, headlines 4
+  - Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
+  - Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets
+  - China-U.S. AI gap could widen as Washington cracks down on chip access
 - `china`: score 12, headlines 4
-  - Europe needs to learn to choose greed over fear
-  - PODCAST: China boost lifts tech - Reuters
+  - China-U.S. AI gap could widen as Washington cracks down on chip access
+  - North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report
   - Island Nation Ditches China Security Pact for Australia
-- `ai_semiconductors`: score 5, headlines 2
-  - I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?
-  - Nvidia’s governance back in spotlight as Huang heads to Washington
-- `cpi`: score 3, headlines 1
-  - Inflation has shoppers hunting for value. That bodes well for Black Friday
+- `oil`: score 6, headlines 2
+  - Third tanker hits naval mine in Strait of Hormuz, IRGC claims
+  - European petrol prices near Iran war lows as refineries crank up production
+- `dollar`: score 5, headlines 2
+  - Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters
+  - Black Friday Deals and Holiday Sales Are Big Money for Influencers
+- `ai_growth_stocks`: score 3, headlines 1
+  - Giant AI stock listings undercut key source of support for US stocks - Reuters
 - `crypto_etf`: score 3, headlines 1
   - Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist
-- `oil`: score 3, headlines 1
-  - US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners
-- `dollar`: score 2, headlines 1
-  - Black Friday Deals and Holiday Sales Are Big Money for Influencers
+- `ethereum`: score 3, headlines 1
+  - Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
+- `us_big_tech`: score 3, headlines 1
+  - SpaceX, Tesla merger could come as early as year-end: WSJ
