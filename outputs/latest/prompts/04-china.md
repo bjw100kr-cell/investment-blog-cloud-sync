@@ -110,16 +110,16 @@
   "source_names": [
     "CNBC Top News",
     "Financial Times Home",
-    "Financial Times World",
+    "MarketWatch Breaking News",
     "NYT Business",
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-    "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-    "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+    "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "The mysterious downfall of Shanghai’s party boss",
     "Island Nation Ditches China Security Pact for Australia",
-    "North Korea’s Kim Jong Un in China for talks with Xi Jinping"
+    "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+    "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose"
   ],
   "voice_profile": "뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.",
   "human_touch_requirements": [
@@ -182,8 +182,8 @@
     "closing_example": "여기서 진짜 봐야 할 건 다음 이벤트입니다. 이번 발표가 끝이 아니라, 다음 CPI나 고용지표에서 같은 방향이 확인되는지가 더 중요할 수 있습니다."
   },
   "score_breakdown": {
-    "total_score": 83.0,
-    "search_score": 23,
+    "total_score": 76.0,
+    "search_score": 16,
     "timeliness_score": 21,
     "explanatory_score": 18,
     "monetization_score": 14,

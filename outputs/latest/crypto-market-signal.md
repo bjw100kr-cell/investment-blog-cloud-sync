@@ -1,29 +1,32 @@
 # Crypto Market Signal
 
-- 생성 시각: `2026-12-01T01:44:57+00:00`
+- 생성 시각: `2026-12-01T15:26:16+00:00`
 - 상태: `ok`
 - 시장 분위기: `extreme_fear`
-- 추적 코인 평균 24h 변동률: `0.94%`
+- 추적 코인 평균 24h 변동률: `2.69%`
 - Fear/Greed: `12` (Extreme Fear)
 
 ## Tracked Tickers
 
-- `BTCUSDT`: 24h `-0.70%`, quote volume `30693107325`
-- `ETHUSDT`: 24h `0.56%`, quote volume `11031953612`
-- `SOLUSDT`: 24h `1.57%`, quote volume `2253602267`
-- `XRPUSDT`: 24h `0.47%`, quote volume `1242478792`
-- `BNBUSDT`: 24h `0.09%`, quote volume `678458501`
-- `DOGEUSDT`: 24h `3.68%`, quote volume `484771704`
+- `BTCUSDT`: 24h `3.19%`, quote volume `36177724618`
+- `ETHUSDT`: 24h `3.54%`, quote volume `13587779641`
+- `SOLUSDT`: 24h `3.29%`, quote volume `2469014494`
+- `XRPUSDT`: 24h `2.31%`, quote volume `1431636910`
+- `BNBUSDT`: 24h `1.78%`, quote volume `723424396`
+- `DOGEUSDT`: 24h `2.01%`, quote volume `511117154`
 
 ## Keyword Signals
 
-- `bitcoin`: bonus `3`, sentiment `extreme_fear`, symbols `BTCUSDT`
+- `bitcoin`: bonus `5`, sentiment `extreme_fear`, symbols `BTCUSDT`
+  - BTCUSDT 24h change 3.19%
   - Fear/Greed 12: Extreme Fear zone
-- `ethereum`: bonus `3`, sentiment `extreme_fear`, symbols `ETHUSDT`
+- `ethereum`: bonus `5`, sentiment `extreme_fear`, symbols `ETHUSDT`
+  - ETHUSDT 24h change 3.54%
   - Fear/Greed 12: Extreme Fear zone
 - `crypto_etf`: bonus `8`, sentiment `extreme_fear`, symbols `SOLUSDT, XRPUSDT, BNBUSDT, DOGEUSDT`
-  - DOGEUSDT 24h change 3.68%
-  - Fear/Greed 12: Extreme Fear zone
+  - SOLUSDT 24h change 3.29%
+  - XRPUSDT 24h change 2.31%
+  - DOGEUSDT 24h change 2.01%
 
 ## Editorial Rule
 
