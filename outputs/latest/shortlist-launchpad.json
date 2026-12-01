@@ -1,46 +1,101 @@
 {
   "item_count": 3,
-  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
-  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
+  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc bitcoin",
   "cards": [
     {
-      "keyword": "bitcoin",
-      "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
+      "keyword": "fomc",
+      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
       "publish_date": "2026-12-01",
       "review_verdict": "approve",
       "quality_status": "pass",
       "ready_now": true,
       "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "reason": "공식 소스 기반 확인 가능, 거시 해설형 글로 전환 가치 높음",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-        "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-        "Prediction market court moves will take some time: State of Crypto"
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "Federal Reserve issues FOMC statement",
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting"
       ],
       "recent_evidence": [
         {
-          "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+          "published_iso": "2026-10-28T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 16 Sep 2026 18:00:00 GMT",
+          "published_iso": "2026-09-16T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 16 Sep 2026 18:00:00 GMT",
+          "published_iso": "2026-09-16T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+          "source_type": "rss"
+        }
+      ],
+      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/01-fomc.md",
+      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/01-fomc-%EC%9D%B4%ED%9B%84-%EC%8B%9C%EC%9E%A5-%ED%95%B4%EC%84%A4.html",
+      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
+      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+      "followup_commands": [
+        "python3 scripts/build_platform_publish_plan.py",
+        "python3 scripts/upload_blogger_drafts.py",
+        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
+      ],
+      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc",
+      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc --apply",
+      "hard_blocking_checks": []
+    },
+    {
+      "keyword": "bitcoin",
+      "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
+      "publish_date": "2026-12-02",
+      "review_verdict": "approve",
+      "quality_status": "pass",
+      "ready_now": true,
+      "hero_image_selected": true,
+      "reason": "복수 소스 교차 확인 가능 (5개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
+      "sample_headlines": [
+        "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+        "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash"
+      ],
+      "recent_evidence": [
+        {
+          "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+          "source_name": "Financial Times Home",
+          "published": "Mon, 30 Nov 2026 23:19:00 GMT",
+          "published_iso": "2026-11-30T23:19:00+00:00",
+          "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
+          "source_type": "rss"
+        },
+        {
+          "title": "Mercado Bitcoin restores more trading services after $49M hack",
+          "source_name": "Cointelegraph",
+          "published": "Mon, 30 Nov 2026 22:37:43 +0000",
+          "published_iso": "2026-11-30T22:37:43+00:00",
+          "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
           "source_name": "CoinDesk RSS",
-          "published": "Mon, 30 Nov 2026 04:15:23 +0000",
-          "published_iso": "2026-11-30T04:15:23+00:00",
-          "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin steadies above $60k but set for deep November losses",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-11-30 06:33:45",
-          "published_iso": "2026-11-30 06:33:45",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-11-29 21:12:09",
-          "published_iso": "2026-11-29 21:12:09",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+          "published": "Mon, 30 Nov 2026 20:38:01 +0000",
+          "published_iso": "2026-11-30T20:38:01+00:00",
+          "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
           "source_type": "rss"
         }
       ],
@@ -61,17 +116,17 @@
     {
       "keyword": "ai_semiconductors",
       "title": "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
-      "publish_date": "2026-12-02",
+      "publish_date": "2026-12-03",
       "review_verdict": "approve",
       "quality_status": "pass",
       "ready_now": true,
       "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
+      "reason": "복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-        "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-        "China-U.S. AI gap could widen as Washington cracks down on chip access"
+        "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+        "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "Anthropic tests 14-day ‘speed limit’ on AI models building successors"
       ],
       "recent_evidence": [
         {
@@ -83,19 +138,19 @@
           "source_type": "youtube_channel"
         },
         {
-          "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-          "source_name": "CNBC Top News",
-          "published": "Mon, 30 Nov 2026 07:20:26 GMT",
-          "published_iso": "2026-11-30T07:20:26+00:00",
-          "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+          "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 01 Dec 2026 00:37:27 +0000",
+          "published_iso": "2026-12-01T00:37:27+00:00",
+          "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         },
         {
-          "title": "Asia shares bounce, Nvidia under the microscope - Reuters",
-          "source_name": "Reuters Markets via Google News RSS",
-          "published": "Mon, 30 Nov 2026 00:59:00 GMT",
-          "published_iso": "2026-11-30T00:59:00+00:00",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
+          "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+          "source_name": "CoinDesk RSS",
+          "published": "Mon, 30 Nov 2026 23:29:27 +0000",
+          "published_iso": "2026-11-30T23:29:27+00:00",
+          "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
           "source_type": "rss"
         }
       ],
@@ -111,61 +166,6 @@
       ],
       "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors",
       "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors --apply",
-      "hard_blocking_checks": []
-    },
-    {
-      "keyword": "china",
-      "title": "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유",
-      "publish_date": "2026-12-03",
-      "review_verdict": "approve",
-      "quality_status": "pass",
-      "ready_now": true,
-      "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
-      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
-      "sample_headlines": [
-        "China-U.S. AI gap could widen as Washington cracks down on chip access",
-        "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-        "Island Nation Ditches China Security Pact for Australia"
-      ],
-      "recent_evidence": [
-        {
-          "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-          "source_name": "CNBC Top News",
-          "published": "Mon, 30 Nov 2026 05:28:42 GMT",
-          "published_iso": "2026-11-30T05:28:42+00:00",
-          "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-          "source_name": "CNBC Top News",
-          "published": "Sun, 29 Nov 2026 23:03:44 GMT",
-          "published_iso": "2026-11-29T23:03:44+00:00",
-          "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "Island Nation Ditches China Security Pact for Australia",
-          "source_name": "무역킹 Trade King YouTube",
-          "published": "19K",
-          "published_iso": "19K",
-          "link": "https://www.youtube.com/watch?v=hSHpw1jruO0",
-          "source_type": "youtube_channel"
-        }
-      ],
-      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/04-china.md",
-      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/04-%EC%A4%91%EA%B5%AD-%EB%B3%80%EC%88%98%EC%99%80-%EC%8B%9C%EC%9E%A5-%EC%98%81%ED%96%A5-%ED%95%B4%EC%84%A4.html",
-      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china",
-      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
-      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china",
-      "followup_commands": [
-        "python3 scripts/build_platform_publish_plan.py",
-        "python3 scripts/upload_blogger_drafts.py",
-        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
-      ],
-      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword china",
-      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword china --apply",
       "hard_blocking_checks": []
     }
   ]

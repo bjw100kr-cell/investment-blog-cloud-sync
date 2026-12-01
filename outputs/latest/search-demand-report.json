@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T07:32:53.207833+00:00",
+  "generated_at": "2026-12-01T01:44:56.300832+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 4,
-    "unmatched_market_trend_count": 1,
+    "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
@@ -14,46 +14,23 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 6500,
+      "demand_signal_score": 5700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 53,
-      "source_count": 4,
+      "source_snapshot_score": 45,
+      "source_count": 5,
       "source_names": [
-        "CNBC Top News",
         "CoinDesk RSS",
         "Cointelegraph",
+        "Financial Times Home",
+        "Financial Times World",
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-        "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-        "Prediction market court moves will take some time: State of Crypto"
-      ]
-    },
-    {
-      "keyword": "fomc",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 3800,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 26,
-      "source_count": 3,
-      "source_names": [
-        "Federal Reserve Monetary Policy Press",
-        "Financial Times Home",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-        "Federal Reserve issues FOMC statement",
-        "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting"
+        "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+        "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash"
       ]
     },
     {
@@ -63,21 +40,45 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2400,
+      "demand_signal_score": 4500,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 12,
-      "source_count": 3,
+      "source_snapshot_score": 33,
+      "source_count": 6,
       "source_names": [
         "CNBC Top News",
+        "CoinDesk RSS",
         "Cointelegraph",
-        "Reuters Markets via Google News RSS"
+        "Financial Times Home",
+        "Financial Times World"
       ],
       "sample_titles": [
-        "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-        "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-        "China-U.S. AI gap could widen as Washington cracks down on chip access"
+        "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+        "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "Anthropic tests 14-day ‘speed limit’ on AI models building successors"
+      ]
+    },
+    {
+      "keyword": "fomc",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 3200,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 20,
+      "source_count": 1,
+      "source_names": [
+        "Federal Reserve Monetary Policy Press"
+      ],
+      "sample_titles": [
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "Federal Reserve issues FOMC statement",
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting"
       ]
     },
     {
@@ -87,33 +88,25 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2400,
+      "demand_signal_score": 3200,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 12,
-      "source_count": 3,
+      "source_snapshot_score": 20,
+      "source_count": 5,
       "source_names": [
         "CNBC Top News",
+        "Financial Times Home",
         "Financial Times World",
+        "NYT Business",
         "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
-        "China-U.S. AI gap could widen as Washington cracks down on chip access",
-        "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-        "Island Nation Ditches China Security Pact for Australia"
+        "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+        "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+        "North Korea’s Kim Jong Un in China for talks with Xi Jinping"
       ]
     }
   ],
-  "unmatched_market_trends": [
-    {
-      "query": "증시안정펀드 납입에 따른 코스피 5,000선 돌파와 향후 전망 알려줘",
-      "region": "KR",
-      "approx_traffic": "1000+",
-      "traffic_score": 1000,
-      "market_relevance_score": 1,
-      "brand_identity_match": true,
-      "note": "시장/투자 관련 가능성이 있지만 현재 키워드 묶음에 직접 매핑되지 않음"
-    }
-  ]
+  "unmatched_market_trends": []
 }
