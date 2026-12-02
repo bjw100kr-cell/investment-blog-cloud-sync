@@ -91,7 +91,7 @@
     "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유",
     "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 주식·코인 흐름 함께 보기"
   ],
-  "summary_angle": "복수 소스 교차 확인 가능 (8개), 섹터/세계 흐름 연결 해설 가능",
+  "summary_angle": "복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능",
   "outline": [
     "지금 이 섹터가 왜 움직이는가",
     "핵심 뉴스와 시장 반응",
@@ -110,19 +110,17 @@
   "source_names": [
     "CNBC Top News",
     "CoinDesk RSS",
-    "Cointelegraph",
     "Financial Times Home",
     "Financial Times World",
     "Investing.com Crypto News",
-    "MarketWatch Breaking News",
     "NYT Business"
   ],
   "reference_headlines": [
-    "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-    "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-    "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-    "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
+    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+    "Bitcoin stages rebound, tops $60k after falling on Anthropic cryptography fears",
+    "Huang admits Nvidia chips were smuggled into China"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -185,8 +183,8 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 85.0,
-    "search_score": 26,
+    "total_score": 82.0,
+    "search_score": 23,
     "timeliness_score": 21,
     "explanatory_score": 18,
     "monetization_score": 15,
