@@ -91,7 +91,7 @@
     "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유",
     "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 주식·코인 흐름 함께 보기"
   ],
-  "summary_angle": "복수 소스 교차 확인 가능 (7개), 섹터/세계 흐름 연결 해설 가능",
+  "summary_angle": "복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능",
   "outline": [
     "지금 이 섹터가 왜 움직이는가",
     "핵심 뉴스와 시장 반응",
@@ -111,17 +111,16 @@
     "CNBC Top News",
     "Cointelegraph",
     "Financial Times Home",
-    "Financial Times World",
-    "Investing.com Crypto News",
+    "MarketWatch Breaking News",
     "NYT Business",
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-    "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-    "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "Anthropic gives the encryption industry a scare. What investors need to know",
-    "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17"
+    "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+    "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "Tech companies give markets a scare about encryption. What investors need to know",
+    "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+    "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
