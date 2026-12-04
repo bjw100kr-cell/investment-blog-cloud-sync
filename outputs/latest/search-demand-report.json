@@ -1,12 +1,28 @@
 {
-  "generated_at": "2026-12-03T14:57:13.051576+00:00",
+  "generated_at": "2026-12-04T00:42:10.756784+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 4,
+    "matched_keyword_count": 5,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
+    {
+      "keyword": "oil",
+      "trend_count": 1,
+      "traffic_score_sum": 200,
+      "max_approx_traffic": 200,
+      "trend_queries": [
+        "유조선"
+      ],
+      "regions": [
+        "KR"
+      ],
+      "demand_signal_score": 400,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
+    },
     {
       "keyword": "bitcoin",
       "trend_count": 0,
@@ -14,23 +30,22 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 8500,
+      "demand_signal_score": 6900,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 73,
-      "source_count": 7,
+      "source_snapshot_score": 57,
+      "source_count": 4,
       "source_names": [
-        "CNBC Top News",
         "CoinDesk RSS",
         "Cointelegraph",
-        "Financial Times Home",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-        "Sequoia backs new crypto trading tech platform Twilight",
-        "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead"
+        "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+        "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did"
       ]
     },
     {
@@ -40,23 +55,23 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4800,
+      "demand_signal_score": 5700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 36,
-      "source_count": 6,
+      "source_snapshot_score": 45,
+      "source_count": 7,
       "source_names": [
         "CNBC Top News",
+        "CoinDesk RSS",
         "Cointelegraph",
         "Financial Times Home",
-        "MarketWatch Breaking News",
-        "NYT Business"
+        "Financial Times World"
       ],
       "sample_titles": [
-        "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-        "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-        "Tech companies give markets a scare about encryption. What investors need to know"
+        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+        "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+        "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
       ]
     },
     {
@@ -66,15 +81,16 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3700,
+      "demand_signal_score": 4300,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 25,
-      "source_count": 3,
+      "source_snapshot_score": 31,
+      "source_count": 4,
       "source_names": [
+        "CNBC Top News",
         "Federal Reserve Monetary Policy Press",
-        "MarketWatch Breaking News",
+        "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
@@ -84,27 +100,26 @@
       ]
     },
     {
-      "keyword": "us_index_flow",
+      "keyword": "us_big_tech",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2300,
+      "demand_signal_score": 2100,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 11,
-      "source_count": 3,
+      "source_snapshot_score": 9,
+      "source_count": 2,
       "source_names": [
-        "Financial Times Home",
-        "MarketWatch Breaking News",
-        "Reuters Markets via Google News RSS"
+        "CNBC Top News",
+        "Financial Times Home"
       ],
       "sample_titles": [
-        "Nvidia’s Jensen Huang to be grilled by US lawmakers",
-        "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
-        "Citigroup sees S&P 500 index hitting 8,300 by end of 2027 - Reuters"
+        "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+        "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+        "Tesla chair points to ‘progress’ on SpaceX merger"
       ]
     }
   ],

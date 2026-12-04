@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-03T14:57:13.051576+00:00`
+- 생성 시각: `2026-12-04T00:42:10.756784+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -17,10 +17,10 @@
 - `OK` Financial Times Home (rss): 8 items
 - `OK` Reuters Markets via Google News RSS (rss): 8 items
 - `OK` 무역킹 Trade King YouTube (youtube_channel): 8 items
-- `OK` MarketWatch Breaking News (rss): 8 items
+- `SKIP` MarketWatch Breaking News (rss): 400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories
 - `OK` Financial Times YouTube (youtube_channel): 8 items
 - `SKIP` CoinNess (manual): Server-side feed not confirmed. Keep as a manual or future reverse-engineering target.
-- `SKIP` Financial Times World (rss): HTTPSConnectionPool(host='www.ft.com', port=443): Read timed out. (read timeout=30)
+- `OK` Financial Times World (rss): 8 items
 - `OK` NYT Business (rss): 8 items
 
 ## 유튜브 transcript 포인트
@@ -64,7 +64,7 @@ There are two things you can do to work around this:
 2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / 7. The Country That Enshrined Eschatology in Its Constitution (Sunday School: The Antichrist)
+- `무역킹 Trade King YouTube` / 7. A Nation Embedded in Eschatology in the Constitution \u0026 The Expansion of Islam (Sunday School: ...
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=veLbSiLjtnk! This is most likely caused by:
 
@@ -94,43 +94,49 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `bitcoin`: score 73, source_count 7, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times Home, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 36, source_count 6, sources CNBC Top News, Cointelegraph, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `fomc`: score 25, source_count 3, sources Federal Reserve Monetary Policy Press, MarketWatch Breaking News, Reuters Markets via Google News RSS
-- `us_index_flow`: score 11, source_count 3, sources Financial Times Home, MarketWatch Breaking News, Reuters Markets via Google News RSS
-- `us_big_tech`: score 10, source_count 3, sources CNBC Top News, Cointelegraph, NYT Business
+- `bitcoin`: score 57, source_count 4, sources CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
+- `ai_semiconductors`: score 45, source_count 7, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times Home, Financial Times World, NYT Business, Reuters Markets via Google News RSS
+- `fomc`: score 31, source_count 4, sources CNBC Top News, Federal Reserve Monetary Policy Press, NYT Business, Reuters Markets via Google News RSS
+- `oil`: score 9, source_count 2, sources Google Trends KR, NYT Business
+- `us_big_tech`: score 9, source_count 2, sources CNBC Top News, Financial Times Home
+- `china`: score 6, source_count 1, sources Cointelegraph
+- `jobs`: score 6, source_count 2, sources CNBC Top News, Reuters Markets via Google News RSS
+- `dollar`: score 6, source_count 2, sources Financial Times Home, Reuters Markets via Google News RSS
+- `us_index_flow`: score 6, source_count 2, sources Financial Times Home, Financial Times World
 - `ethereum`: score 3, source_count 1, sources Investing.com Crypto News
-- `dollar`: score 3, source_count 1, sources Reuters Markets via Google News RSS
-- `oil`: score 3, source_count 1, sources Reuters Markets via Google News RSS
-- `cpi`: score 2, source_count 1, sources MarketWatch Breaking News
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 73, headlines 23
-  - Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027
-  - Sequoia backs new crypto trading tech platform Twilight
-  - As bitcoin wilts, there’s one crypto-market sector that’s forging ahead
-- `ai_semiconductors`: score 36, headlines 14
-  - Anthropic, Google, Microsoft join US push for post-quantum cryptography
-  - Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.
-  - Tech companies give markets a scare about encryption. What investors need to know
-- `fomc`: score 25, headlines 6
+- `bitcoin`: score 57, headlines 17
+  - Bitcoin Core developers promise quantum fix proposals by end of January 2027
+  - Bitcoin slid on a cryptography warning that never said which systems were at risk
+  - Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did
+- `ai_semiconductors`: score 45, headlines 16
+  - Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did
+  - Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express
+  - Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
+- `fomc`: score 31, headlines 8
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
-- `us_index_flow`: score 11, headlines 4
-  - Nvidia’s Jensen Huang to be grilled by US lawmakers
-  - Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters
-  - Citigroup sees S&P 500 index hitting 8,300 by end of 2027 - Reuters
-- `us_big_tech`: score 10, headlines 4
-  - Anthropic, Google, Microsoft join US push for post-quantum cryptography
-  - Apple was one of Warren Buffett's best investments. Here's what made it special
-  - Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns
-- `dollar`: score 3, headlines 1
-  - Dollar rallies on Fed rate hike bets; holds above 160 yen - Reuters
+- `us_big_tech`: score 9, headlines 3
+  - Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX
+  - Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
+  - Tesla chair points to ‘progress’ on SpaceX merger
+- `oil`: score 9, headlines 2
+  - 유조선
+  - Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets
+- `china`: score 6, headlines 2
+  - Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express
+  - Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
+- `dollar`: score 6, headlines 2
+  - Banks brace for multibillion-dollar bill to accelerate cyber security overhaul
+  - Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters
+- `jobs`: score 6, headlines 2
+  - The big November jobs report will be released Friday. Here's what to expect
+  - US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters
+- `us_index_flow`: score 6, headlines 2
+  - Huang hammered by senators over AI chip smuggling and national security
+  - Huang hammered by senators over AI chip smuggling and national security
 - `ethereum`: score 3, headlines 1
   - Ethereum Falls 10% In Selloff
-- `oil`: score 3, headlines 1
-  - Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters
-- `cpi`: score 2, headlines 1
-  - The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?
