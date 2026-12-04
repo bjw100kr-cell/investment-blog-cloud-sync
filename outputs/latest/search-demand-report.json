@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:42:10.756784+00:00",
+  "generated_at": "2026-12-04T20:39:54.657373+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 5,
@@ -8,17 +8,17 @@
   },
   "ranked_keyword_demand": [
     {
-      "keyword": "oil",
+      "keyword": "ai_semiconductors",
       "trend_count": 1,
-      "traffic_score_sum": 200,
-      "max_approx_traffic": 200,
+      "traffic_score_sum": 500,
+      "max_approx_traffic": 500,
       "trend_queries": [
-        "유조선"
+        "tsmc stock"
       ],
       "regions": [
-        "KR"
+        "US"
       ],
-      "demand_signal_score": 400,
+      "demand_signal_score": 700,
       "fallback_source": "trend_match",
       "confidence": "high",
       "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
@@ -30,36 +30,11 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 6900,
+      "demand_signal_score": 7600,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 57,
-      "source_count": 4,
-      "source_names": [
-        "CoinDesk RSS",
-        "Cointelegraph",
-        "Investing.com Crypto News",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-        "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 5700,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 45,
+      "source_snapshot_score": 64,
       "source_count": 7,
       "source_names": [
         "CNBC Top News",
@@ -69,9 +44,9 @@
         "Financial Times World"
       ],
       "sample_titles": [
-        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
+        "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+        "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally"
       ]
     },
     {
@@ -81,17 +56,18 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4300,
+      "demand_signal_score": 4700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 31,
-      "source_count": 4,
+      "source_snapshot_score": 35,
+      "source_count": 6,
       "source_names": [
         "CNBC Top News",
+        "CoinDesk RSS",
+        "Cointelegraph",
         "Federal Reserve Monetary Policy Press",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "Financial Times World"
       ],
       "sample_titles": [
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
@@ -100,26 +76,50 @@
       ]
     },
     {
-      "keyword": "us_big_tech",
+      "keyword": "us_index_flow",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2100,
+      "demand_signal_score": 2300,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 9,
-      "source_count": 2,
+      "source_snapshot_score": 11,
+      "source_count": 3,
       "source_names": [
-        "CNBC Top News",
-        "Financial Times Home"
+        "MarketWatch Breaking News",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-        "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-        "Tesla chair points to ‘progress’ on SpaceX merger"
+        "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride - Reuters",
+        "Why has the stock market’s most famous predictor failed?",
+        "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
+      ]
+    },
+    {
+      "keyword": "jobs",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2200,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 10,
+      "source_count": 3,
+      "source_names": [
+        "CoinDesk RSS",
+        "Financial Times Home",
+        "Financial Times World"
+      ],
+      "sample_titles": [
+        "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+        "Nvidia stock tumbles as new AI concerns spook investors"
       ]
     }
   ],

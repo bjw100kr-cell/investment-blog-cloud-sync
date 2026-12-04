@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T00:42:10.756784+00:00",
+  "generated_at": "2026-12-04T20:39:54.657373+00:00",
   "summary": {
-    "ok_sources": 13,
-    "item_count": 104
+    "ok_sources": 14,
+    "item_count": 112
   },
   "source_status": [
     {
@@ -109,9 +109,9 @@
       "name": "MarketWatch Breaking News",
       "type": "rss",
       "enabled": true,
-      "ok": false,
-      "count": 0,
-      "error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories"
+      "ok": true,
+      "count": 8,
+      "error": ""
     },
     {
       "id": "financial_times_youtube",
@@ -153,25 +153,7 @@
   "ranked_keywords": [
     {
       "keyword": "bitcoin",
-      "score": 57,
-      "source_count": 4,
-      "sources": [
-        "CoinDesk RSS",
-        "Cointelegraph",
-        "Investing.com Crypto News",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-        "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-        "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "score": 45,
+      "score": 64,
       "source_count": 7,
       "sources": [
         "CNBC Top News",
@@ -179,149 +161,196 @@
         "Cointelegraph",
         "Financial Times Home",
         "Financial Times World",
+        "Investing.com Crypto News",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+        "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+        "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+        "Bitcoin exchange inflows reach highest level since FTX collapse"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "score": 51,
+      "source_count": 8,
+      "sources": [
+        "CNBC Top News",
+        "Cointelegraph",
+        "Financial Times Home",
+        "Financial Times World",
+        "Google Trends US",
+        "MarketWatch Breaking News",
         "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-        "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-        "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'"
+        "tsmc stock",
+        "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+        "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+        "The humbling of Jensen Huang"
       ]
     },
     {
       "keyword": "fomc",
-      "score": 31,
-      "source_count": 4,
+      "score": 35,
+      "source_count": 6,
       "sources": [
         "CNBC Top News",
+        "CoinDesk RSS",
+        "Cointelegraph",
         "Federal Reserve Monetary Policy Press",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "Financial Times World",
+        "MarketWatch Breaking News"
       ],
       "sample_titles": [
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-        "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters"
+        "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+        "US economy loses 6,000 jobs in November ahead of Fed rate decision"
       ]
     },
     {
-      "keyword": "oil",
-      "score": 9,
-      "source_count": 2,
+      "keyword": "us_index_flow",
+      "score": 11,
+      "source_count": 3,
       "sources": [
-        "Google Trends KR",
-        "NYT Business"
+        "MarketWatch Breaking News",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "유조선",
-        "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets"
+        "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride - Reuters",
+        "Why has the stock market’s most famous predictor failed?",
+        "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+        "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+        "Stock Market Today: Stocks Drop on Tech Sector Worries"
       ]
     },
     {
-      "keyword": "us_big_tech",
-      "score": 9,
+      "keyword": "jobs",
+      "score": 10,
+      "source_count": 3,
+      "sources": [
+        "CoinDesk RSS",
+        "Financial Times Home",
+        "Financial Times World"
+      ],
+      "sample_titles": [
+        "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+        "Nvidia stock tumbles as new AI concerns spook investors"
+      ]
+    },
+    {
+      "keyword": "treasury_yields",
+      "score": 7,
       "source_count": 2,
       "sources": [
         "CNBC Top News",
-        "Financial Times Home"
+        "MarketWatch Breaking News"
       ],
       "sample_titles": [
-        "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-        "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-        "Tesla chair points to ‘progress’ on SpaceX merger"
+        "10-year Treasury yield slides after unexpected November decline in jobs",
+        "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+        "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
       ]
     },
     {
-      "keyword": "china",
-      "score": 6,
+      "keyword": "ethereum",
+      "score": 4,
+      "source_count": 1,
+      "sources": [
+        "CoinDesk RSS"
+      ],
+      "sample_titles": [
+        "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade"
+      ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 4,
+      "source_count": 1,
+      "sources": [
+        "CoinDesk RSS"
+      ],
+      "sample_titles": [
+        "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data"
+      ]
+    },
+    {
+      "keyword": "ai_growth_stocks",
+      "score": 4,
+      "source_count": 1,
+      "sources": [
+        "CoinDesk RSS"
+      ],
+      "sample_titles": [
+        "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally"
+      ]
+    },
+    {
+      "keyword": "cpi",
+      "score": 3,
       "source_count": 1,
       "sources": [
         "Cointelegraph"
       ],
       "sample_titles": [
-        "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
+        "US economy loses 6,000 jobs in November ahead of Fed rate decision"
       ]
     },
     {
-      "keyword": "jobs",
-      "score": 6,
-      "source_count": 2,
-      "sources": [
-        "CNBC Top News",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "The big November jobs report will be released Friday. Here's what to expect",
-        "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters"
-      ]
-    },
-    {
-      "keyword": "dollar",
-      "score": 6,
-      "source_count": 2,
-      "sources": [
-        "Financial Times Home",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
-        "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters"
-      ]
-    },
-    {
-      "keyword": "us_index_flow",
-      "score": 6,
-      "source_count": 2,
-      "sources": [
-        "Financial Times Home",
-        "Financial Times World"
-      ],
-      "sample_titles": [
-        "Huang hammered by senators over AI chip smuggling and national security"
-      ]
-    },
-    {
-      "keyword": "ethereum",
+      "keyword": "oil",
       "score": 3,
       "source_count": 1,
       "sources": [
-        "Investing.com Crypto News"
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Ethereum Falls 10% In Selloff"
+        "Oil falls after US employment declines, crude inventories build - Reuters"
+      ]
+    },
+    {
+      "keyword": "china",
+      "score": 3,
+      "source_count": 1,
+      "sources": [
+        "무역킹 Trade King YouTube"
+      ],
+      "sample_titles": [
+        "6,000 Ebola deaths: As the U.S. pulls out, China steps in..."
       ]
     }
   ],
   "topic_candidates": [
     {
       "keyword": "bitcoin",
-      "score": 57,
-      "headline_count": 17,
+      "score": 64,
+      "headline_count": 20,
       "sample_titles": [
-        "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-        "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did"
+        "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+        "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally"
       ]
     },
     {
       "keyword": "ai_semiconductors",
-      "score": 45,
+      "score": 51,
       "headline_count": 16,
       "sample_titles": [
-        "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
+        "tsmc stock",
+        "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+        "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
       ]
     },
     {
       "keyword": "fomc",
-      "score": 31,
-      "headline_count": 8,
+      "score": 35,
+      "headline_count": 9,
       "sample_titles": [
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
         "Federal Reserve issues FOMC statement",
@@ -329,75 +358,138 @@
       ]
     },
     {
-      "keyword": "us_big_tech",
-      "score": 9,
-      "headline_count": 3,
+      "keyword": "us_index_flow",
+      "score": 11,
+      "headline_count": 5,
       "sample_titles": [
-        "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-        "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-        "Tesla chair points to ‘progress’ on SpaceX merger"
-      ]
-    },
-    {
-      "keyword": "oil",
-      "score": 9,
-      "headline_count": 2,
-      "sample_titles": [
-        "유조선",
-        "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets"
-      ]
-    },
-    {
-      "keyword": "china",
-      "score": 6,
-      "headline_count": 2,
-      "sample_titles": [
-        "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-        "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
-      ]
-    },
-    {
-      "keyword": "dollar",
-      "score": 6,
-      "headline_count": 2,
-      "sample_titles": [
-        "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
-        "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters"
+        "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride - Reuters",
+        "Why has the stock market’s most famous predictor failed?",
+        "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
       ]
     },
     {
       "keyword": "jobs",
-      "score": 6,
-      "headline_count": 2,
+      "score": 10,
+      "headline_count": 3,
       "sample_titles": [
-        "The big November jobs report will be released Friday. Here's what to expect",
-        "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters"
+        "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+        "Nvidia stock tumbles as new AI concerns spook investors",
+        "Nvidia stock tumbles as new AI concerns spook investors"
       ]
     },
     {
-      "keyword": "us_index_flow",
-      "score": 6,
-      "headline_count": 2,
+      "keyword": "treasury_yields",
+      "score": 7,
+      "headline_count": 3,
       "sample_titles": [
-        "Huang hammered by senators over AI chip smuggling and national security",
-        "Huang hammered by senators over AI chip smuggling and national security"
+        "10-year Treasury yield slides after unexpected November decline in jobs",
+        "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+        "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
+      ]
+    },
+    {
+      "keyword": "ai_growth_stocks",
+      "score": 4,
+      "headline_count": 1,
+      "sample_titles": [
+        "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally"
+      ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 4,
+      "headline_count": 1,
+      "sample_titles": [
+        "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data"
       ]
     },
     {
       "keyword": "ethereum",
+      "score": 4,
+      "headline_count": 1,
+      "sample_titles": [
+        "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade"
+      ]
+    },
+    {
+      "keyword": "china",
       "score": 3,
       "headline_count": 1,
       "sample_titles": [
-        "Ethereum Falls 10% In Selloff"
+        "6,000 Ebola deaths: As the U.S. pulls out, China steps in..."
+      ]
+    },
+    {
+      "keyword": "cpi",
+      "score": 3,
+      "headline_count": 1,
+      "sample_titles": [
+        "US economy loses 6,000 jobs in November ahead of Fed rate decision"
+      ]
+    },
+    {
+      "keyword": "oil",
+      "score": 3,
+      "headline_count": 1,
+      "sample_titles": [
+        "Oil falls after US employment declines, crude inventories build - Reuters"
       ]
     }
   ],
   "naver_datalab": null,
   "items": [
     {
-      "title": "아시안 게임",
+      "title": "대공황",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 15:10:00 -0800",
+      "published": "Fri, 4 Dec 2026 11:30:00 -0800",
+      "description": "",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "쇼트트랙",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 4 Dec 2026 11:10:00 -0800",
+      "description": "",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "정찰위성",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 4 Dec 2026 10:50:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "바이에른 대 파더보른",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 4 Dec 2026 10:40:00 -0800",
+      "description": "",
+      "approx_traffic": "2000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "철도망",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 4 Dec 2026 10:40:00 -0800",
       "description": "",
       "approx_traffic": "1000+",
       "source_id": "google_trends_kr",
@@ -407,11 +499,11 @@
       "source_weight": 5
     },
     {
-      "title": "유조선",
+      "title": "전북 현대 모터스 fc",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 15:10:00 -0800",
+      "published": "Fri, 4 Dec 2026 10:40:00 -0800",
       "description": "",
-      "approx_traffic": "200+",
+      "approx_traffic": "100+",
       "source_id": "google_trends_kr",
       "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
@@ -419,21 +511,9 @@
       "source_weight": 5
     },
     {
-      "title": "jtbc",
+      "title": "알나스르 대 알콰디시야흐",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 15:00:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "서울 지하철 5호선",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 14:50:00 -0800",
+      "published": "Fri, 4 Dec 2026 09:30:00 -0800",
       "description": "",
       "approx_traffic": "500+",
       "source_id": "google_trends_kr",
@@ -443,143 +523,107 @@
       "source_weight": 5
     },
     {
-      "title": "차두리",
+      "title": "안성훈",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 14:50:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "도박",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 14:50:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "크래프톤",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 14:50:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "juventus vs sassuolo",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Thu, 3 Dec 2026 14:40:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "cavaliers vs bulls",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:20:00 -0800",
-      "description": "",
-      "approx_traffic": "10000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "abortion",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:20:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "blackhawks vs predators",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "doordash breach",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
-      "description": "",
-      "approx_traffic": "10000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "capitals vs oilers",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "sabres vs flames",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
+      "published": "Fri, 4 Dec 2026 09:10:00 -0800",
       "description": "",
       "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "husker volleyball",
+      "title": "ohio state bowl game",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:10:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "court",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Thu, 3 Dec 2026 16:00:00 -0800",
+      "published": "Fri, 4 Dec 2026 12:10:00 -0800",
       "description": "",
       "approx_traffic": "5000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "tsmc stock",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "jerrod johnson",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "sporting vs marítimo",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "shipwreck",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "nick saban iron bowl comments",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 12:00:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "la nación",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 11:50:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "wow forever patch notes",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 4 Dec 2026 11:40:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
       "source_id": "google_trends_us",
       "source_name": "Google Trends US",
       "source_category": "keyword_trends",
@@ -683,10 +727,10 @@
       "source_weight": 5
     },
     {
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "published": "Thu, 03 Dec 2026 21:42:27 +0000",
-      "description": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "published": "Fri, 04 Dec 2026 20:22:40 +0000",
+      "description": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -695,10 +739,10 @@
       "source_weight": 4
     },
     {
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "published": "Thu, 03 Dec 2026 18:27:37 +0000",
-      "description": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "published": "Fri, 04 Dec 2026 17:11:04 +0000",
+      "description": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -707,10 +751,10 @@
       "source_weight": 4
     },
     {
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-      "published": "Thu, 03 Dec 2026 17:03:38 +0000",
-      "description": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "published": "Fri, 04 Dec 2026 16:40:07 +0000",
+      "description": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -719,10 +763,10 @@
       "source_weight": 4
     },
     {
-      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-      "published": "Thu, 03 Dec 2026 16:00:00 +0000",
-      "description": "",
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "published": "Fri, 04 Dec 2026 15:10:31 +0000",
+      "description": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -731,10 +775,10 @@
       "source_weight": 4
     },
     {
-      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-      "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-      "published": "Thu, 03 Dec 2026 15:26:36 +0000",
-      "description": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
+      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+      "published": "Fri, 04 Dec 2026 13:32:32 +0000",
+      "description": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -743,10 +787,10 @@
       "source_weight": 4
     },
     {
-      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-      "published": "Thu, 03 Dec 2026 14:32:11 +0000",
-      "description": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
+      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+      "published": "Fri, 04 Dec 2026 12:17:26 +0000",
+      "description": "Your day-ahead look for Dec. 4, 2026",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -755,10 +799,10 @@
       "source_weight": 4
     },
     {
-      "title": "Sequoia backs new crypto trading tech platform Twilight",
-      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "description": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
+      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "published": "Fri, 04 Dec 2026 11:55:07 +0000",
+      "description": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -767,10 +811,10 @@
       "source_weight": 4
     },
     {
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "published": "Thu, 03 Dec 2026 13:45:02 +0000",
-      "description": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
+      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+      "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "published": "Fri, 04 Dec 2026 11:20:46 +0000",
+      "description": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
       "approx_traffic": "",
       "source_id": "coindesk_rss",
       "source_name": "CoinDesk RSS",
@@ -779,10 +823,82 @@
       "source_weight": 4
     },
     {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:27:13 +0000",
-      "description": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 20:15:03 +0000",
+      "description": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 19:52:10 +0000",
+      "description": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 17:48:49 +0000",
+      "description": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 17:18:57 +0000",
+      "description": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 17:02:57 +0000",
+      "description": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "description": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+      "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 13:49:00 +0000",
+      "description": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -793,7 +909,7 @@
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:21:25 +0000",
+      "published": "Fri, 04 Dec 2026 13:27:41 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
@@ -803,82 +919,10 @@
       "source_weight": 3
     },
     {
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:10:02 +0000",
-      "description": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 21:58:24 +0000",
-      "description": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-      "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 21:09:19 +0000",
-      "description": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 20:19:09 +0000",
-      "description": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 18:49:01 +0000",
-      "description": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-      "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 18:06:57 +0000",
-      "description": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "published": "Thu, 03 Dec 2026 22:08:09 GMT",
-      "description": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "published": "Fri, 04 Dec 2026 18:42:58 GMT",
+      "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -887,10 +931,10 @@
       "source_weight": 3
     },
     {
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "published": "Thu, 03 Dec 2026 22:50:01 GMT",
-      "description": "Trump said the pair discussed the economy and the labor market.",
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "published": "Fri, 04 Dec 2026 20:23:25 GMT",
+      "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -899,10 +943,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "published": "Thu, 03 Dec 2026 23:47:56 GMT",
-      "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "title": "How cryptography guards what matters most: Visualization",
+      "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+      "published": "Fri, 04 Dec 2026 17:38:35 GMT",
+      "description": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -911,10 +955,10 @@
       "source_weight": 3
     },
     {
-      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-      "published": "Thu, 03 Dec 2026 21:37:14 GMT",
-      "description": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+      "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+      "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+      "published": "Fri, 04 Dec 2026 19:53:37 GMT",
+      "description": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -923,10 +967,10 @@
       "source_weight": 3
     },
     {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "published": "Thu, 03 Dec 2026 21:28:10 GMT",
-      "description": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published": "Fri, 04 Dec 2026 15:52:20 GMT",
+      "description": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -935,10 +979,10 @@
       "source_weight": 3
     },
     {
-      "title": "Anthropic rises 8%, closing above $111.50 debut price",
-      "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-      "published": "Thu, 03 Dec 2026 21:40:08 GMT",
-      "description": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "published": "Fri, 04 Dec 2026 20:28:01 GMT",
+      "description": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -947,10 +991,10 @@
       "source_weight": 3
     },
     {
-      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "published": "Thu, 03 Dec 2026 19:55:57 GMT",
-      "description": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "published": "Fri, 04 Dec 2026 19:08:18 GMT",
+      "description": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -959,13 +1003,97 @@
       "source_weight": 3
     },
     {
-      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-      "published": "Thu, 03 Dec 2026 23:12:17 GMT",
-      "description": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "published": "Fri, 04 Dec 2026 18:58:12 GMT",
+      "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "XRP Falls 10% In Bearish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-bearish-trade-5067917",
+      "published": "2026-12-04 20:05:04",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bitcoin slumps below $50k, crypto-exposed stocks fall amid AI security fears",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+      "published": "2026-12-04 18:23:49",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Apertum Announces Tether Gold and Payment Initiatives as $APTM Rallies Over 10%",
+      "link": "https://www.investing.com/news/cryptocurrency-news/apertum-announces-tether-gold-and-payment-initiatives-as-aptm-rallies-over-10-5067826",
+      "published": "2026-12-04 18:09:02",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bitcoin dips $50,000",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-50000-432SI-5067818",
+      "published": "2026-12-04 18:04:02",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Hypernative Announces Becoming The Real-Time Security Partner for Dirham-Denominated Stablecoin Issuers DDSC and Rakba",
+      "link": "https://www.investing.com/news/cryptocurrency-news/hypernative-announces-becoming-the-realtime-security-partner-for-dirhamdenominated-stablecoin-issuers-ddsc-and-rakba-5067766",
+      "published": "2026-12-04 17:08:27",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030",
+      "link": "https://www.investing.com/news/cryptocurrency-news/standard-chartered-warns-of-bitcoin-vulnerabilities-cuts-forecasts-through-2030-5067748",
+      "published": "2026-12-04 17:01:04",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Could Bitcoin’s biggest strength become its biggest weakness? BCA explains",
+      "link": "https://www.investing.com/news/cryptocurrency-news/could-bitcoins-biggest-strength-become-its-biggest-weakness-bca-explains-5067534",
+      "published": "2026-12-04 14:21:48",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
@@ -983,279 +1111,237 @@
       "source_weight": 3
     },
     {
-      "title": "XRP Falls 10% In Selloff",
-      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-selloff-5065208",
-      "published": "2026-12-03 18:23:03",
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 20:00:08 GMT",
+      "description": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 18:11:59 GMT",
+      "description": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The humbling of Jensen Huang",
+      "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 11:00:31 GMT",
+      "description": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The meaning of Warren Buffett",
+      "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 17:45:10 GMT",
+      "description": "An American icon leaves enduring lessons for business and society",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The incredible inefficiency of global trade",
+      "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 05:00:04 GMT",
+      "description": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 18:36:42 GMT",
+      "description": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+      "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 19:22:10 GMT",
+      "description": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Nvidia stock tumbles as new AI concerns spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 19:39:28 GMT",
+      "description": "Two-year Treasuries rally following weak US payrolls data",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+      "published": "Fri, 04 Dec 2026 19:37:03 GMT",
+      "description": "US suffers surprise job losses in November, but labor market not unraveling &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Wall Street sinks as Nvidia fuels fresh AI jitters - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+      "published": "Fri, 04 Dec 2026 19:07:12 GMT",
+      "description": "Wall Street sinks as Nvidia fuels fresh AI jitters &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Stocks slip on Nvidia filing delay - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+      "published": "Fri, 04 Dec 2026 15:46:07 GMT",
+      "description": "Stocks slip on Nvidia filing delay &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Morning Bid: From AI jitters to crypto nerves - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFN6SlRlZ2xnd2ZNMWtTdUFMVzIweWI5Rk9yakdpMXhpZ1ptNlRaME9NZXVQWF9qbk5KWlEtcWpqLWZ6QkxGZmVwNWQzQ2RQdFNwX1BUVUEwX1pNb1dkbmlYZVY2LUl4ZU82LXZDaE9uQ2VGSi1yQXdEZnFfQ0RLcXpZYw?oc=5",
+      "published": "Fri, 04 Dec 2026 05:56:37 GMT",
+      "description": "Morning Bid: From AI jitters to crypto nerves &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+      "published": "Fri, 04 Dec 2026 15:15:47 GMT",
+      "description": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Focus: Round-the-clock trading looms, bringing headaches and opportunities - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2hqSm8zeG5EdDV5eVpfRmpTdTBEbjd1dW9hb0ROVE5CWFR1SW1tZTdST0R2ZS1NbXZzVXh3M3hKS0M4RnVNX0psamc3UnNiaEJ2cHdBR3Z4RG1iclBYOGR4d3JuczUtV3RYa2FTMW1GdzRfWmdfOHB0eUI0OUppQWdEaVhISGVzSmk1c2c5aUFncGVEcFo5NlhESDdweTBTWlFXNlFDWEpjRVk5NTJQMDhtNnBSUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 16:46:48 GMT",
+      "description": "Focus: Round-the-clock trading looms, bringing headaches and opportunities &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Oil falls after US employment declines, crude inventories build - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "published": "Fri, 04 Dec 2026 20:16:22 GMT",
+      "description": "Oil falls after US employment declines, crude inventories build &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
+      "published": "Fri, 04 Dec 2026 06:16:54 GMT",
+      "description": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "6,000 Ebola deaths: As the U.S. pulls out, China steps in...",
+      "link": "https://www.youtube.com/watch?v=fcN1Nb29HqQ",
+      "published": "34K",
       "description": "",
       "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "fcN1Nb29HqQ",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fcN1Nb29HqQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
-      "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18",
-      "link": "https://www.investing.com/news/cryptocurrency-news/margex-launches-1m-tether-gold-xaut-airdrop-campaign-running-through-december-18-5065013",
-      "published": "2026-12-03 15:47:56",
+      "title": "A Bank That Lends Money for Defense Was Created, But the US Isn't Involved..?",
+      "link": "https://www.youtube.com/watch?v=uSFdWbPTbZk",
+      "published": "13K",
       "description": "",
       "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets",
-      "link": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
-      "published": "2026-12-03 12:43:27",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
-      "published": "2026-12-03 12:43:27",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Cardano Falls 11% In Bearish Trade",
-      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-bearish-trade-5064101",
-      "published": "2026-12-03 12:11:55",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Ethereum Falls 10% In Selloff",
-      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-10-in-selloff-5064090",
-      "published": "2026-12-03 12:10:00",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Bitcoin Falls 10% In Bearish Trade",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770",
-      "published": "2026-12-03 09:53:00",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
-      "link": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 18:08:36 GMT",
-      "description": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AI",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-      "published": "Fri, 04 Dec 2026 00:15:31 GMT",
-      "description": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Huang hammered by senators over AI chip smuggling and national security",
-      "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 21:25:23 GMT",
-      "description": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "The unlikely policemen of Wall Street’s new money machine",
-      "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 05:00:05 GMT",
-      "description": "Private capital has come for insurers. Insurance regulators are trying to keep up",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "A Belgian start-up is now Europe’s most valuable private cyber firm",
-      "link": "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 05:00:14 GMT",
-      "description": "Ghent-based Aikido Security is valued at $4bn as small and medium-sized companies seek out its AI-powered defences",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "French government bonds rally on Lisnard polling surge",
-      "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 17:48:27 GMT",
-      "description": "Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "And the Oscar goes to: YouTube. For a lot less than Disney used to pay",
-      "link": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 21:38:21 GMT",
-      "description": "Platform to pay $83mn a year to show the Academy Awards, a steep drop from the $149mn Disney will pay for its last showing",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Tesla chair points to ‘progress’ on SpaceX merger",
-      "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
-      "published": "Fri, 04 Dec 2026 00:04:38 GMT",
-      "description": "Robyn Denholm cautions that there is no ‘guarantee’ the deal will succeed",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-      "published": "Thu, 03 Dec 2026 19:15:00 GMT",
-      "description": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-      "published": "Fri, 04 Dec 2026 00:07:42 GMT",
-      "description": "Wall Street ends mixed after US senators grill Nvidia CEO &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-      "published": "Thu, 03 Dec 2026 20:06:41 GMT",
-      "description": "Crypto market value plunges below $2 trillion after big tech encryption warning &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Stocks rise, bitcoin tumbles on encryption worries - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-      "published": "Thu, 03 Dec 2026 21:18:04 GMT",
-      "description": "Stocks rise, bitcoin tumbles on encryption worries &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Morning Bid: Nvidia slides as Jensen twists and Teter totters - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjU2Z2VIckZRdWFoYWdLZTZObzlxRkY3THhWOUp6c0w3RXg3dUtEeV95Ti1mbnplLVE5ZlFwZDljeGlweXhYSVpKVXByb1B4bHhwREFSLUVfTVY1Wk9uTEJMNHJ6c2lFMFdvQnVMbk1DZ2xvTUo4V1dDeDRBZGwxVnUyZw?oc=5",
-      "published": "Thu, 03 Dec 2026 05:36:09 GMT",
-      "description": "Morning Bid: Nvidia slides as Jensen twists and Teter totters &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "COMMENTARY: Morning Bid: Online insecurity - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlA4YjNjNS12RlY3eU1rYzFTazk3NDcySmJtUTJTQ2doRXo2c05FOUtOVlYxUDVKT013cVZJSWZueWJnN1VjS1FPQlpfeDdOSXp2UHNhZW1XUnBIclhFQS1QdHN0QlBmLVp6ZlhTWXdRSDBZSV94Z19razJEcGVvXzlkS1ZIRVJsUWdhSldPRTRWc1YzY1o0?oc=5",
-      "published": "Thu, 03 Dec 2026 11:54:55 GMT",
-      "description": "COMMENTARY: Morning Bid: Online insecurity &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "published": "Thu, 03 Dec 2026 19:05:09 GMT",
-      "description": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
-      "published": "Thu, 03 Dec 2026 20:03:28 GMT",
-      "description": "Dollar climbs on Fed rate hike expectations, safe-haven boost &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "uSFdWbPTbZk",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=uSFdWbPTbZk! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
@@ -1282,7 +1368,7 @@
     {
       "title": "Will AI Take Your Job? The Question 76% of Koreans Are Missing",
       "link": "https://www.youtube.com/watch?v=FGBeDzl-9OY",
-      "published": "13K",
+      "published": "20K",
       "description": "",
       "approx_traffic": "",
       "video_id": "FGBeDzl-9OY",
@@ -1303,7 +1389,7 @@
     {
       "title": "USAID Files Released, Is A-WEB Next? Legendary Incident Occurs",
       "link": "https://www.youtube.com/watch?v=yQs4m05AlVw",
-      "published": "62K",
+      "published": "95K",
       "description": "",
       "approx_traffic": "",
       "video_id": "yQs4m05AlVw",
@@ -1324,7 +1410,7 @@
     {
       "title": "7. A Nation Embedded in Eschatology in the Constitution \\u0026 The Expansion of Islam (Sunday School: ...",
       "link": "https://www.youtube.com/watch?v=veLbSiLjtnk",
-      "published": "17h ago",
+      "published": "1d ago",
       "description": "",
       "approx_traffic": "",
       "video_id": "veLbSiLjtnk",
@@ -1345,7 +1431,7 @@
     {
       "title": "6. The Islamic Antichrist: The One Who Kills Dajjal? (Sunday School: The Antichrist)",
       "link": "https://www.youtube.com/watch?v=mBPW3EdiJGQ",
-      "published": "17h ago",
+      "published": "1d ago",
       "description": "",
       "approx_traffic": "",
       "video_id": "mBPW3EdiJGQ",
@@ -1366,7 +1452,7 @@
     {
       "title": "Are you and your children ready for the AI era?",
       "link": "https://www.youtube.com/watch?v=pcs3cF1_8dY",
-      "published": "114K",
+      "published": "133K",
       "description": "",
       "approx_traffic": "",
       "video_id": "pcs3cF1_8dY",
@@ -1385,51 +1471,105 @@
       "source_weight": 3
     },
     {
-      "title": "Haiti cheering for El Salvador's Bukele? He wiped out gangs in just one month..wow",
-      "link": "https://www.youtube.com/watch?v=6Iq26Fq8E7w",
-      "published": "32K",
-      "description": "",
+      "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+      "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 20:22:00 GMT",
+      "description": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
       "approx_traffic": "",
-      "video_id": "6Iq26Fq8E7w",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=6Iq26Fq8E7w! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
     },
     {
-      "title": "If AI Takes My Paycheck, Who Gets the Money? The Real Reason Behind BlackRock CEO’s Warning",
-      "link": "https://www.youtube.com/watch?v=fiMdiwzWhCw",
-      "published": "무역킹 Trade King",
-      "description": "",
+      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 20:16:00 GMT",
+      "description": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
       "approx_traffic": "",
-      "video_id": "fiMdiwzWhCw",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fiMdiwzWhCw! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 20:15:00 GMT",
+      "description": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 19:35:00 GMT",
+      "description": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 19:30:00 GMT",
+      "description": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 19:15:00 GMT",
+      "description": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 18:35:00 GMT",
+      "description": "The market might not be as overvalued as we thought, but it’s not all good news",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 18:33:00 GMT",
+      "description": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
     },
     {
       "title": "Can you plan for a job that doesn’t exist? | FT Working It",
       "link": "https://www.youtube.com/watch?v=y3vlTh50hEM",
-      "published": "356K",
+      "published": "373K",
       "description": "",
       "approx_traffic": "",
       "video_id": "y3vlTh50hEM",
@@ -1450,7 +1590,7 @@
     {
       "title": "Down but not out: why ESG investing isn’t going away | FT Rethink",
       "link": "https://www.youtube.com/watch?v=fE49-DYK0r8",
-      "published": "14K",
+      "published": "15K",
       "description": "",
       "approx_traffic": "",
       "video_id": "fE49-DYK0r8",
@@ -1492,7 +1632,7 @@
     {
       "title": "Could history help predict the next two years of US politics? | Martin Wolf on the US midterms",
       "link": "https://www.youtube.com/watch?v=XI5HoAj7ELM",
-      "published": "703K",
+      "published": "713K",
       "description": "",
       "approx_traffic": "",
       "video_id": "XI5HoAj7ELM",
@@ -1513,7 +1653,7 @@
     {
       "title": "UK industry's power problem | FT Film",
       "link": "https://www.youtube.com/watch?v=IhadoD7FkJQ",
-      "published": "290K",
+      "published": "293K",
       "description": "",
       "approx_traffic": "",
       "video_id": "IhadoD7FkJQ",
@@ -1555,7 +1695,7 @@
     {
       "title": "Trump loses. European populism lives on | Martin Wolf on the US midterms | FT",
       "link": "https://www.youtube.com/watch?v=ssbDT3eb-Pc",
-      "published": "205K",
+      "published": "206K",
       "description": "",
       "approx_traffic": "",
       "video_id": "ssbDT3eb-Pc",
@@ -1595,10 +1735,10 @@
       "source_weight": 2
     },
     {
-      "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-      "published": "Fri, 04 Dec 2026 00:15:31 GMT",
-      "description": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 20:00:08 GMT",
+      "description": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1607,10 +1747,10 @@
       "source_weight": 3
     },
     {
-      "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
-      "link": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 22:21:22 GMT",
-      "description": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
+      "title": "Nvidia stock tumbles as new AI concerns spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 19:39:28 GMT",
+      "description": "Two-year Treasuries rally following weak US payrolls data",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1619,10 +1759,10 @@
       "source_weight": 3
     },
     {
-      "title": "And the Oscar goes to: YouTube. For a lot less than Disney used to pay",
-      "link": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 21:38:21 GMT",
-      "description": "Platform to pay $83mn a year to show the Academy Awards, a steep drop from the $149mn Disney will pay for its last showing",
+      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 18:36:42 GMT",
+      "description": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1631,10 +1771,10 @@
       "source_weight": 3
     },
     {
-      "title": "Huang hammered by senators over AI chip smuggling and national security",
-      "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 21:25:23 GMT",
-      "description": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+      "title": "India overhauls tax relief system for offshore transactions",
+      "link": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 18:24:24 GMT",
+      "description": "Narendra Modi’s government is trying to assuage overseas investors who were alarmed about a case involving US investment firm Tiger Global",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1643,10 +1783,10 @@
       "source_weight": 3
     },
     {
-      "title": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
-      "link": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 21:00:10 GMT",
-      "description": "Manufacturer Eli Lilly says low prices in Japan are contributing to the flow of medicines to overseas markets",
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 18:11:59 GMT",
+      "description": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1655,10 +1795,10 @@
       "source_weight": 3
     },
     {
-      "title": "Record 2C of warming in November rings alarm on Earth’s stability, say scientists",
-      "link": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 19:37:19 GMT",
-      "description": "Pacific Ocean warming cycle fuels extreme events",
+      "title": "US economy unexpectedly loses 6,000 jobs in November",
+      "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 18:04:11 GMT",
+      "description": "Report comes ahead of Federal Reserve meeting next week",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1667,10 +1807,10 @@
       "source_weight": 3
     },
     {
-      "title": "Syrian navy chief and military officers killed in Saudi Arabia",
-      "link": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 18:57:27 GMT",
-      "description": "Incident comes weeks after Damascus began military co-operation with Riyadh as it fights back against Houthi rebels",
+      "title": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
+      "link": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
+      "published": "Fri, 04 Dec 2026 18:00:11 GMT",
+      "description": "Our experts discuss which companies to buy, sell or hold this week",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1679,10 +1819,10 @@
       "source_weight": 3
     },
     {
-      "title": "Scotland promises ‘world’s highest tax on private jets’",
-      "link": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 18:27:01 GMT",
-      "description": "The levy will reach almost £6,000 per passenger for flights on the largest planes",
+      "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+      "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 17:37:31 GMT",
+      "description": "US president defends the Nvidia chief executive after a bruising hearing in Congress",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1691,10 +1831,10 @@
       "source_weight": 3
     },
     {
-      "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-      "published": "Thu, 03 Dec 2026 22:52:23 +0000",
-      "description": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+      "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+      "link": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+      "published": "Fri, 04 Dec 2026 18:17:50 +0000",
+      "description": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1703,33 +1843,9 @@
       "source_weight": 2
     },
     {
-      "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-      "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-      "published": "Thu, 03 Dec 2026 21:13:16 +0000",
-      "description": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
-      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
-      "published": "Thu, 03 Dec 2026 21:02:22 +0000",
-      "description": "The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
-      "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
-      "published": "Thu, 03 Dec 2026 17:38:36 +0000",
+      "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+      "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
+      "published": "Fri, 04 Dec 2026 17:35:15 +0000",
       "description": "",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
@@ -1739,10 +1855,10 @@
       "source_weight": 2
     },
     {
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "published": "Thu, 03 Dec 2026 19:53:31 +0000",
-      "description": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
+      "published": "Fri, 04 Dec 2026 17:33:02 +0000",
+      "description": "",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1751,10 +1867,10 @@
       "source_weight": 2
     },
     {
-      "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
-      "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
-      "published": "Thu, 03 Dec 2026 19:40:42 +0000",
-      "description": "The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.",
+      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+      "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+      "published": "Fri, 04 Dec 2026 17:26:04 +0000",
+      "description": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1763,10 +1879,10 @@
       "source_weight": 2
     },
     {
-      "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
-      "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-      "published": "Thu, 03 Dec 2026 16:15:04 +0000",
-      "description": "In a matter of weeks, Jensen Huang left and returned to the chip company.",
+      "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+      "published": "Fri, 04 Dec 2026 17:32:15 +0000",
+      "description": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1775,10 +1891,34 @@
       "source_weight": 2
     },
     {
-      "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
-      "link": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
-      "published": "Thu, 03 Dec 2026 15:03:18 +0000",
-      "description": "OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.",
+      "title": "Silicon Valley’s spying problem goes beyond Nvidia.",
+      "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
+      "published": "Fri, 04 Dec 2026 16:46:12 +0000",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+      "published": "Fri, 04 Dec 2026 16:22:59 +0000",
+      "description": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+      "approx_traffic": "",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
+      "link": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
+      "published": "Fri, 04 Dec 2026 14:00:04 +0000",
+      "description": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
