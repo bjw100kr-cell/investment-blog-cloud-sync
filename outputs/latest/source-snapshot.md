@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-05T07:05:08.155092+00:00`
+- 생성 시각: `2026-12-05T20:17:26.218982+00:00`
 - 수집 성공 소스: `14`
 - 수집 아이템 수: `112`
 
@@ -106,42 +106,45 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `bitcoin`: score 61, source_count 5, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 32, source_count 5, sources CNBC Top News, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `fomc`: score 20, source_count 1, sources Federal Reserve Monetary Policy Press
-- `us_index_flow`: score 14, source_count 4, sources CNBC Top News, Financial Times Home, MarketWatch Breaking News, NYT Business
-- `treasury_yields`: score 12, source_count 3, sources CNBC Top News, Cointelegraph, Reuters Markets via Google News RSS
-- `china`: score 8, source_count 3, sources CNBC Top News, NYT Business, 무역킹 Trade King YouTube
+- `bitcoin`: score 64, source_count 6, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times World, Investing.com Crypto News, Reuters Markets via Google News RSS
+- `ai_semiconductors`: score 34, source_count 6, sources CNBC Top News, CoinDesk RSS, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `fomc`: score 23, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
+- `treasury_yields`: score 16, source_count 3, sources CoinDesk RSS, Cointelegraph, MarketWatch Breaking News
+- `us_index_flow`: score 12, source_count 3, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
+- `dollar`: score 8, source_count 1, sources CoinDesk RSS
+- `china`: score 5, source_count 2, sources NYT Business, 무역킹 Trade King YouTube
+- `cpi`: score 4, source_count 1, sources CoinDesk RSS
 - `ethereum`: score 3, source_count 1, sources Investing.com Crypto News
-- `oil`: score 3, source_count 1, sources Reuters Markets via Google News RSS
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 61, headlines 18
-  - Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed
-  - Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says
-  - Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings
-- `ai_semiconductors`: score 32, headlines 13
-  - Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says
-  - Nvidia finds ‘material weaknesses’ in controls over financial reporting
-  - Jensen Huang’s closed-door House testimony: five takeaways
-- `fomc`: score 20, headlines 4
+- `bitcoin`: score 64, headlines 19
+  - Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
+  - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
+  - FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns
+- `ai_semiconductors`: score 34, headlines 12
+  - Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
+  - Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show
+  - Jensen Huang’s drubbing in Washington has open-source AI developers on edge
+- `fomc`: score 23, headlines 5
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
-- `us_index_flow`: score 14, headlines 6
-  - Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says
-  - Jensen Huang’s closed-door House testimony: five takeaways
-  - You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.
-- `treasury_yields`: score 12, headlines 4
+- `treasury_yields`: score 16, headlines 5
+  - FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns
+  - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
   - Why Metaplanet might sell Bitcoin to buy back its stock
-  - FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution
-  - 10-year Treasury yield slides after unexpected November decline in jobs
-- `china`: score 8, headlines 3
-  - China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles
+- `us_index_flow`: score 12, headlines 4
+  - UK spy chief warns over Russian use of AI for ‘cognitive warfare’
+  - Jensen Huang’s closed-door House testimony: five takeaways
+  - Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters
+- `dollar`: score 8, headlines 2
+  - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
+  - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
+- `china`: score 5, headlines 2
   - 6,000 Ebola deaths: As the U.S. pulls out, China steps in...
   - Sympathy and Indignation in China After Huang’s Grilling in Congress
+- `cpi`: score 4, headlines 1
+  - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
 - `ethereum`: score 3, headlines 1
   - Ethereum Falls 11% In Rout
-- `oil`: score 3, headlines 1
-  - Oil falls after US employment declines, crude inventories build - Reuters

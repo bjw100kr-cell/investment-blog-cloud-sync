@@ -1,6 +1,6 @@
 # Cross-Platform Publish Pack
 
-- generated_at: `2026-12-05T07:05:12.373270+00:00`
+- generated_at: `2026-12-05T20:17:29.783541+00:00`
 - selected_count: `1`
 - manual_selected_count: `1`
 - automation_policy: `automation-first`
