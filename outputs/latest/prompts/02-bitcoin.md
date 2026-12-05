@@ -91,7 +91,7 @@
     "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유",
     "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트"
   ],
-  "summary_angle": "복수 소스 교차 확인 가능 (7개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+  "summary_angle": "복수 소스 교차 확인 가능 (5개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
   "outline": [
     "오늘 코인 시장 핵심 변화",
     "가격이 아니라 구조상 중요한 포인트",
@@ -111,17 +111,15 @@
     "CNBC Top News",
     "CoinDesk RSS",
     "Cointelegraph",
-    "Financial Times Home",
-    "Financial Times World",
     "Investing.com Crypto News",
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-    "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-    "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-    "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-    "Bitcoin exchange inflows reach highest level since FTX collapse"
+    "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+    "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+    "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+    "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+    "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
