@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:17:27+00:00",
+  "generated_at": "2026-12-06T06:54:35+00:00",
   "status": "ok",
   "providers": {
     "binance_plugin": false,
@@ -9,68 +9,68 @@
   },
   "market": {
     "sentiment": "extreme_fear",
-    "average_change_percent_24h": -10.97,
-    "tracked_quote_volume_24h": 177865452293.0,
-    "signal_strength": 6
+    "average_change_percent_24h": -1.05,
+    "tracked_quote_volume_24h": 115868702617.0,
+    "signal_strength": 4
   },
   "fear_greed": {
-    "value": 9,
+    "value": 8,
     "label": "Extreme Fear",
     "source": "alternative.me",
-    "timestamp": "1796428800"
+    "timestamp": "1796515200"
   },
   "tickers": [
     {
       "symbol": "BTCUSDT",
       "keyword": "bitcoin",
-      "last_price": 43247.0,
-      "price_change_percent_24h": -10.15889,
-      "quote_volume_24h": 113139289633.0,
+      "last_price": 43669.0,
+      "price_change_percent_24h": -3.02973,
+      "quote_volume_24h": 71878889996.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "ETHUSDT",
       "keyword": "ethereum",
-      "last_price": 1313.96,
-      "price_change_percent_24h": -14.09766,
-      "quote_volume_24h": 45249338037.0,
+      "last_price": 1389.52,
+      "price_change_percent_24h": -1.43777,
+      "quote_volume_24h": 31671452903.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "SOLUSDT",
       "keyword": "crypto_etf",
-      "last_price": 56.39,
-      "price_change_percent_24h": -8.27664,
-      "quote_volume_24h": 10117405808.0,
+      "last_price": 58.53,
+      "price_change_percent_24h": 1.32903,
+      "quote_volume_24h": 6549767082.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "XRPUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.732776,
-      "price_change_percent_24h": -4.64345,
-      "quote_volume_24h": 5250141051.0,
+      "last_price": 0.742153,
+      "price_change_percent_24h": -0.04783,
+      "quote_volume_24h": 3365802803.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "BNBUSDT",
       "keyword": "crypto_etf",
-      "last_price": 423.55,
-      "price_change_percent_24h": -11.15637,
-      "quote_volume_24h": 2451704598.0,
+      "last_price": 435.6,
+      "price_change_percent_24h": -1.40899,
+      "quote_volume_24h": 1412495822.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "DOGEUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.04403482,
-      "price_change_percent_24h": -17.51285,
-      "quote_volume_24h": 1657573166.0,
+      "last_price": 0.04560498,
+      "price_change_percent_24h": -1.6859,
+      "quote_volume_24h": 990294011.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     }
@@ -91,8 +91,8 @@
     "bitcoin": {
       "signal_score_bonus": 5,
       "market_signal_notes": [
-        "BTCUSDT 24h change -10.16%",
-        "Fear/Greed 9: Extreme Fear zone"
+        "BTCUSDT 24h change -3.03%",
+        "Fear/Greed 8: Extreme Fear zone"
       ],
       "tracked_symbols": [
         "BTCUSDT"
@@ -100,10 +100,9 @@
       "market_sentiment": "extreme_fear"
     },
     "ethereum": {
-      "signal_score_bonus": 5,
+      "signal_score_bonus": 3,
       "market_signal_notes": [
-        "ETHUSDT 24h change -14.10%",
-        "Fear/Greed 9: Extreme Fear zone"
+        "Fear/Greed 8: Extreme Fear zone"
       ],
       "tracked_symbols": [
         "ETHUSDT"
@@ -111,13 +110,9 @@
       "market_sentiment": "extreme_fear"
     },
     "crypto_etf": {
-      "signal_score_bonus": 8,
+      "signal_score_bonus": 6,
       "market_signal_notes": [
-        "SOLUSDT 24h change -8.28%",
-        "XRPUSDT 24h change -4.64%",
-        "BNBUSDT 24h change -11.16%",
-        "DOGEUSDT 24h change -17.51%",
-        "Fear/Greed 9: Extreme Fear zone"
+        "Fear/Greed 8: Extreme Fear zone"
       ],
       "tracked_symbols": [
         "SOLUSDT",

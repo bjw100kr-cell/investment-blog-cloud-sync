@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-05T20:17:26.218982+00:00`
+- 생성 시각: `2026-12-06T06:54:34.835141+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -35,9 +35,9 @@
 - 브랜드 레인: `crypto` (코인)
 - 총점: `91.0`
 - 점수 구성: 검색성 30 / 시의성 21 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 4 / 코인시장신호 5
-- 추천 이유: 복수 소스 교차 확인 가능 (6개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: BTCUSDT 24h change -10.16%; Fear/Greed 9: Extreme Fear zone
-- 소스: CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times World, Investing.com Crypto News, Reuters Markets via Google News RSS
+- 추천 이유: 복수 소스 교차 확인 가능 (5개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 코인 시장 신호: BTCUSDT 24h change -3.03%; Fear/Greed 8: Extreme Fear zone
+- 소스: CNBC Top News, CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유
@@ -59,10 +59,10 @@
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `85.0`
-- 점수 구성: 검색성 26 / 시의성 21 / 설명가치 18 / 수익성 15 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, CoinDesk RSS, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- 총점: `81.0`
+- 점수 구성: 검색성 22 / 시의성 21 / 설명가치 18 / 수익성 15 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 소스: CNBC Top News, CoinDesk RSS, Financial Times Home, MarketWatch Breaking News, NYT Business
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -75,19 +75,19 @@
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
   - Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
-  - Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show
   - Jensen Huang’s drubbing in Washington has open-source AI developers on edge
-  - Odds that Jensen Huang departs Nvidia again rise after congressional testimony
-  - Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer
+  - OpenAI and Anthropic accelerate plans to overhaul encryption systems
+  - Chipmakers seek to reduce dependence on Nvidia
+  - Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `53.0`
-- 점수 구성: 검색성 8 / 시의성 7 / 설명가치 18 / 수익성 13 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
-- 소스: NYT Business, 무역킹 Trade King YouTube
+- 총점: `63.0`
+- 점수 구성: 검색성 12 / 시의성 12 / 설명가치 18 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Financial Times World, NYT Business, 무역킹 Trade King YouTube
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -100,16 +100,17 @@
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
   - 6,000 Ebola deaths: As the U.S. pulls out, China steps in...
+  - China’s EV triumph hammers Germany’s once-mighty unions
   - Sympathy and Indignation in China After Huang’s Grilling in Congress
 
 ## 5. treasury_yields
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `77.0`
-- 점수 구성: 검색성 19 / 시의성 18 / 설명가치 19 / 수익성 15 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: CoinDesk RSS, Cointelegraph, MarketWatch Breaking News
+- 총점: `82.0`
+- 점수 구성: 검색성 22 / 시의성 20 / 설명가치 19 / 수익성 15 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
+- 소스: CoinDesk RSS, Cointelegraph, Financial Times Home, MarketWatch Breaking News
 - 제목 후보:
   - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유
   - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유: 지금 시장이 반응하는 이유
@@ -125,4 +126,4 @@
   - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
   - Why Metaplanet might sell Bitcoin to buy back its stock
   - FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution
-  - ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?
+  - How the US dollar’s ‘yield supremacy’ shook off the bears

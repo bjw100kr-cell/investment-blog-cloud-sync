@@ -1,6 +1,6 @@
 # Publish Ready Report
 
-- generated_at: `2026-12-05T20:17:29.530329+00:00`
+- generated_at: `2026-12-06T06:54:37.680759+00:00`
 
 ## seo_treasury_yields_10
 
