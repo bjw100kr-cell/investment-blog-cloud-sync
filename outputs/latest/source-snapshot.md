@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-06T06:54:34.835141+00:00`
+- 생성 시각: `2026-12-06T20:18:09.108239+00:00`
 - 수집 성공 소스: `14`
 - 수집 아이템 수: `112`
 
@@ -106,47 +106,49 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `bitcoin`: score 61, source_count 5, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
-- `fomc`: score 23, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 19, source_count 5, sources CNBC Top News, CoinDesk RSS, Financial Times Home, MarketWatch Breaking News, NYT Business
-- `treasury_yields`: score 19, source_count 4, sources CoinDesk RSS, Cointelegraph, Financial Times Home, MarketWatch Breaking News
-- `us_index_flow`: score 12, source_count 3, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
+- `bitcoin`: score 64, source_count 4, sources CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
+- `fomc`: score 26, source_count 3, sources Federal Reserve Monetary Policy Press, Financial Times World, Reuters Markets via Google News RSS
+- `ai_semiconductors`: score 21, source_count 5, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times World, NYT Business
 - `dollar`: score 11, source_count 2, sources CoinDesk RSS, Financial Times Home
-- `china`: score 8, source_count 3, sources Financial Times World, NYT Business, 무역킹 Trade King YouTube
+- `treasury_yields`: score 11, source_count 2, sources CoinDesk RSS, Reuters Markets via Google News RSS
+- `us_index_flow`: score 10, source_count 4, sources CNBC Top News, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `ethereum`: score 6, source_count 1, sources Investing.com Crypto News
 - `cpi`: score 4, source_count 1, sources CoinDesk RSS
-- `ethereum`: score 3, source_count 1, sources Investing.com Crypto News
+- `us_big_tech`: score 3, source_count 1, sources Cointelegraph
+- `china`: score 3, source_count 1, sources 무역킹 Trade King YouTube
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 61, headlines 18
-  - Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
-  - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
-  - FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns
-- `fomc`: score 23, headlines 5
+- `bitcoin`: score 64, headlines 19
+  - Unpacking the way AI threats to cryptography were disclosed: State of Crypto
+  - Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse
+  - Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat
+- `fomc`: score 26, headlines 6
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
-- `ai_semiconductors`: score 19, headlines 7
-  - Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
-  - Jensen Huang’s drubbing in Washington has open-source AI developers on edge
-  - OpenAI and Anthropic accelerate plans to overhaul encryption systems
-- `treasury_yields`: score 19, headlines 6
-  - FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns
-  - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
-  - Why Metaplanet might sell Bitcoin to buy back its stock
-- `us_index_flow`: score 12, headlines 4
-  - UK spy chief warns over Russian use of AI for ‘cognitive warfare’
-  - Wall Street prepares to pull an all-nighter on stock trading
-  - Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters
+- `ai_semiconductors`: score 21, headlines 7
+  - Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat
+  - OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
+  - No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says
 - `dollar`: score 11, headlines 3
   - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
   - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
-  - How the US dollar’s ‘yield supremacy’ shook off the bears
-- `china`: score 8, headlines 3
-  - 6,000 Ebola deaths: As the U.S. pulls out, China steps in...
-  - China’s EV triumph hammers Germany’s once-mighty unions
-  - Sympathy and Indignation in China After Huang’s Grilling in Congress
+  - The mighty dollar is back
+- `treasury_yields`: score 11, headlines 3
+  - FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns
+  - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
+  - Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Reuters
+- `us_index_flow`: score 10, headlines 4
+  - U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market
+  - Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters
+  - Don’t sleep on the stock market today. Trading will go on for 23 hours.
+- `ethereum`: score 6, headlines 2
+  - Ethereum Climbs 11% In a Green Day
+  - Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?
 - `cpi`: score 4, headlines 1
   - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
-- `ethereum`: score 3, headlines 1
-  - Ethereum Falls 11% In Rout
+- `china`: score 3, headlines 1
+  - 6,000 Ebola deaths: As the U.S. pulls out, China steps in...
+- `us_big_tech`: score 3, headlines 1
+  - Meta has cut 1.5M teen accounts following Australia social media ban: Reuters

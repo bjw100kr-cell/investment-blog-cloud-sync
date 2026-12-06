@@ -110,16 +110,16 @@
   "source_names": [
     "CNBC Top News",
     "CoinDesk RSS",
-    "Financial Times Home",
-    "MarketWatch Breaking News",
+    "Cointelegraph",
+    "Financial Times World",
     "NYT Business"
   ],
   "reference_headlines": [
-    "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-    "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-    "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-    "Chipmakers seek to reduce dependence on Nvidia",
-    "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
+    "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+    "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+    "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -182,8 +182,8 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 81.0,
-    "search_score": 22,
+    "total_score": 82.0,
+    "search_score": 23,
     "timeliness_score": 21,
     "explanatory_score": 18,
     "monetization_score": 15,

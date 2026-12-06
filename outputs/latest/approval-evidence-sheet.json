@@ -1,77 +1,147 @@
 {
-  "generated_at": "2026-12-06T06:54:34.835141+00:00",
+  "generated_at": "2026-12-06T20:18:09.108239+00:00",
   "item_count": 3,
   "items": [
+    {
+      "keyword": "fomc",
+      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
+      "publish_date": "2026-12-06",
+      "priority_score": 137.0,
+      "ready_now": true,
+      "quality_status": "pass",
+      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음",
+      "format": "macro_explainer",
+      "source_names": [
+        "Federal Reserve Monetary Policy Press",
+        "Financial Times World",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_headlines": [
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "Federal Reserve issues FOMC statement",
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+        "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters"
+      ],
+      "trend_queries": [],
+      "trend_regions": [],
+      "demand_signal_score": 3800,
+      "fallback_source": "source_snapshot_rank",
+      "source_count": 3,
+      "search_score": 26,
+      "timeliness_score": 25,
+      "monetization_score": 15,
+      "recent_evidence": [
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+          "published_iso": "2026-10-28T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 16 Sep 2026 18:00:00 GMT",
+          "published_iso": "2026-09-16T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 16 Sep 2026 18:00:00 GMT",
+          "published_iso": "2026-09-16T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 18 Nov 2026 19:00:00 GMT",
+          "published_iso": "2026-11-18T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Thu, 12 Nov 2026 17:45:00 GMT",
+          "published_iso": "2026-11-12T17:45:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+          "source_type": "rss"
+        }
+      ]
+    },
     {
       "keyword": "bitcoin",
       "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
       "publish_date": "2026-12-07",
-      "priority_score": 130.0,
+      "priority_score": 129.0,
       "ready_now": true,
       "quality_status": "pass",
-      "reason": "복수 소스 교차 확인 가능 (5개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "reason": "복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
       "format": "crypto_analysis",
       "source_names": [
-        "CNBC Top News",
         "CoinDesk RSS",
         "Cointelegraph",
         "Investing.com Crypto News",
         "Reuters Markets via Google News RSS"
       ],
       "sample_headlines": [
-        "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+        "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+        "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
         "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-        "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-        "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed"
+        "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns"
       ],
       "trend_queries": [],
       "trend_regions": [],
-      "demand_signal_score": 7300,
+      "demand_signal_score": 7600,
       "fallback_source": "source_snapshot_rank",
-      "source_count": 5,
+      "source_count": 4,
       "search_score": 30,
-      "timeliness_score": 21,
+      "timeliness_score": 20,
       "monetization_score": 15,
       "recent_evidence": [
         {
-          "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
+          "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+          "source_name": "CoinDesk RSS",
+          "published": "Sun, 06 Dec 2026 16:31:23 +0000",
+          "published_iso": "2026-12-06T16:31:23+00:00",
+          "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin Climbs 10% In a Green Day",
           "source_name": "Investing.com Crypto News",
-          "published": "2026-12-06 05:34:07",
-          "published_iso": "2026-12-06 05:34:07",
+          "published": "2026-12-06 12:31:04",
+          "published_iso": "2026-12-06 12:31:04",
+          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
+          "source_name": "Investing.com Crypto News",
+          "published": "2026-12-06 10:26:53",
+          "published_iso": "2026-12-06 10:26:53",
           "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
           "source_type": "rss"
         },
         {
-          "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+          "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
+          "source_name": "Investing.com Crypto News",
+          "published": "2026-12-06 07:45:55",
+          "published_iso": "2026-12-06 07:45:55",
+          "link": "https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
           "source_name": "CoinDesk RSS",
           "published": "Sat, 05 Dec 2026 17:56:00 +0000",
           "published_iso": "2026-12-05T17:56:00+00:00",
           "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-          "source_name": "CNBC Top News",
-          "published": "Sat, 05 Dec 2026 15:23:35 GMT",
-          "published_iso": "2026-12-05T15:23:35+00:00",
-          "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin down 13.8% at $41,399 - Reuters",
-          "source_name": "Reuters Markets via Google News RSS",
-          "published": "Sat, 05 Dec 2026 13:15:15 GMT",
-          "published_iso": "2026-12-05T13:15:15+00:00",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
-          "source_type": "rss"
-        },
-        {
-          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-          "source_name": "Cointelegraph",
-          "published": "Sat, 05 Dec 2026 07:46:00 +0000",
-          "published_iso": "2026-12-05T07:46:00+00:00",
-          "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         }
       ]
@@ -80,7 +150,7 @@
       "keyword": "ai_semiconductors",
       "title": "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
       "publish_date": "2026-12-08",
-      "priority_score": 116.0,
+      "priority_score": 117.0,
       "ready_now": true,
       "quality_status": "pass",
       "reason": "복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능",
@@ -88,102 +158,64 @@
       "source_names": [
         "CNBC Top News",
         "CoinDesk RSS",
-        "Financial Times Home",
-        "MarketWatch Breaking News",
+        "Cointelegraph",
+        "Financial Times World",
         "NYT Business"
       ],
       "sample_headlines": [
-        "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-        "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-        "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-        "Chipmakers seek to reduce dependence on Nvidia",
-        "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
+        "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+        "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+        "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+        "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show"
       ],
       "trend_queries": [],
       "trend_regions": [],
-      "demand_signal_score": 3100,
+      "demand_signal_score": 3300,
       "fallback_source": "source_snapshot_rank",
       "source_count": 5,
-      "search_score": 22,
+      "search_score": 23,
       "timeliness_score": 21,
       "monetization_score": 15,
       "recent_evidence": [
         {
-          "title": "Chipmakers seek to reduce dependence on Nvidia",
-          "source_name": "Financial Times Home",
-          "published": "Sun, 06 Dec 2026 05:00:06 GMT",
-          "published_iso": "2026-12-06T05:00:06+00:00",
-          "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "source_name": "CNBC Top News",
+          "published": "Sun, 06 Dec 2026 20:12:30 GMT",
+          "published_iso": "2026-12-06T20:12:30+00:00",
+          "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
           "source_type": "rss"
         },
         {
-          "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-          "source_name": "Financial Times Home",
-          "published": "Sat, 05 Dec 2026 19:33:59 GMT",
-          "published_iso": "2026-12-05T19:33:59+00:00",
-          "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "title": "America must not turn its chip controls on allies",
+          "source_name": "Financial Times World",
+          "published": "Sun, 06 Dec 2026 16:00:08 GMT",
+          "published_iso": "2026-12-06T16:00:08+00:00",
+          "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
           "source_type": "rss"
         },
         {
-          "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "source_name": "CNBC Top News",
+          "published": "Sun, 06 Dec 2026 10:24:14 GMT",
+          "published_iso": "2026-12-06T10:24:14+00:00",
+          "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "source_type": "rss"
+        },
+        {
+          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+          "source_name": "Cointelegraph",
+          "published": "Sun, 06 Dec 2026 07:40:00 +0000",
+          "published_iso": "2026-12-06T07:40:00+00:00",
+          "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
           "source_name": "CoinDesk RSS",
           "published": "Sat, 05 Dec 2026 17:56:00 +0000",
           "published_iso": "2026-12-05T17:56:00+00:00",
           "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-          "source_type": "rss"
-        }
-      ]
-    },
-    {
-      "keyword": "china",
-      "title": "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유",
-      "publish_date": "2026-12-09",
-      "priority_score": 89.0,
-      "ready_now": true,
-      "quality_status": "pass",
-      "reason": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
-      "format": "macro_explainer",
-      "source_names": [
-        "Financial Times World",
-        "NYT Business",
-        "무역킹 Trade King YouTube"
-      ],
-      "sample_headlines": [
-        "6,000 Ebola deaths: As the U.S. pulls out, China steps in...",
-        "China’s EV triumph hammers Germany’s once-mighty unions",
-        "Sympathy and Indignation in China After Huang’s Grilling in Congress"
-      ],
-      "trend_queries": [],
-      "trend_regions": [],
-      "demand_signal_score": 0,
-      "fallback_source": "mapped_candidate",
-      "source_count": 3,
-      "search_score": 12,
-      "timeliness_score": 12,
-      "monetization_score": 14,
-      "recent_evidence": [
-        {
-          "title": "6,000 Ebola deaths: As the U.S. pulls out, China steps in...",
-          "source_name": "무역킹 Trade King YouTube",
-          "published": "61K",
-          "published_iso": "61K",
-          "link": "https://www.youtube.com/watch?v=fcN1Nb29HqQ",
-          "source_type": "youtube_channel"
-        },
-        {
-          "title": "China’s EV triumph hammers Germany’s once-mighty unions",
-          "source_name": "Financial Times World",
-          "published": "Sun, 06 Dec 2026 05:00:15 GMT",
-          "published_iso": "2026-12-06T05:00:15+00:00",
-          "link": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
-          "source_type": "rss"
-        },
-        {
-          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-          "source_name": "NYT Business",
-          "published": "Sat, 05 Dec 2026 09:55:43 +0000",
-          "published_iso": "2026-12-05T09:55:43+00:00",
-          "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
           "source_type": "rss"
         }
       ]
