@@ -1,36 +1,27 @@
 {
-  "generated_at": "2026-12-06T20:18:09.108239+00:00",
+  "generated_at": "2026-12-07T07:27:40.899318+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 4,
+    "matched_keyword_count": 5,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
     {
-      "keyword": "bitcoin",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 7600,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 64,
-      "source_count": 4,
-      "source_names": [
-        "CoinDesk RSS",
-        "Cointelegraph",
-        "Investing.com Crypto News",
-        "Reuters Markets via Google News RSS"
+      "keyword": "ai_semiconductors",
+      "trend_count": 1,
+      "traffic_score_sum": 2000,
+      "max_approx_traffic": 2000,
+      "trend_queries": [
+        "nvidia stocks"
       ],
-      "sample_titles": [
-        "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-        "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-        "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat"
-      ]
+      "regions": [
+        "US"
+      ],
+      "demand_signal_score": 2200,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
     },
     {
       "keyword": "fomc",
@@ -39,14 +30,15 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3800,
+      "demand_signal_score": 4700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 26,
-      "source_count": 3,
+      "source_snapshot_score": 35,
+      "source_count": 4,
       "source_names": [
         "Federal Reserve Monetary Policy Press",
+        "Financial Times Home",
         "Financial Times World",
         "Reuters Markets via Google News RSS"
       ],
@@ -57,33 +49,55 @@
       ]
     },
     {
-      "keyword": "ai_semiconductors",
+      "keyword": "bitcoin",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3300,
+      "demand_signal_score": 4200,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 21,
-      "source_count": 5,
+      "source_snapshot_score": 30,
+      "source_count": 4,
       "source_names": [
         "CNBC Top News",
-        "CoinDesk RSS",
         "Cointelegraph",
-        "Financial Times World",
-        "NYT Business"
+        "Investing.com Crypto News",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-        "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-        "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+        "BN254 explained: What Ethereum’s warning means for crypto",
+        "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+        "Here’s what happened in crypto today"
       ]
     },
     {
-      "keyword": "dollar",
+      "keyword": "ethereum",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2400,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 12,
+      "source_count": 2,
+      "source_names": [
+        "Cointelegraph",
+        "Investing.com Crypto News"
+      ],
+      "sample_titles": [
+        "BN254 explained: What Ethereum’s warning means for crypto",
+        "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+        "Ethereum Climbs 11% In a Green Day"
+      ]
+    },
+    {
+      "keyword": "us_index_flow",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
@@ -94,15 +108,17 @@
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
       "source_snapshot_score": 11,
-      "source_count": 2,
+      "source_count": 4,
       "source_names": [
-        "CoinDesk RSS",
-        "Financial Times Home"
+        "Financial Times Home",
+        "Financial Times World",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-        "The mighty dollar is back"
+        "Economists expect back-to-back rate rises from Fed, FT poll shows",
+        "US stocks begin 23-hour trading in new era for Wall Street - Reuters",
+        "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading"
       ]
     }
   ],

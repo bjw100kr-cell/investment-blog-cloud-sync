@@ -1,15 +1,15 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-06T20:18:09.108239+00:00`
-- 수집 성공 소스: `14`
-- 수집 아이템 수: `112`
+- 생성 시각: `2026-12-07T07:27:40.899318+00:00`
+- 수집 성공 소스: `13`
+- 수집 아이템 수: `104`
 
 ## 소스 상태
 
 - `OK` Google Trends KR (rss): 8 items
 - `OK` Google Trends US (rss): 8 items
 - `OK` Federal Reserve Monetary Policy Press (rss): 8 items
-- `OK` CoinDesk RSS (rss): 8 items
+- `SKIP` CoinDesk RSS (rss): 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
 - `SKIP` CoinNess RSS (manual): RSS가 공개되어 있어 수동 파싱도 가능. 안정화 후 수집 시도.
 - `OK` Cointelegraph (rss): 8 items
 - `OK` CNBC Top News (rss): 8 items
@@ -106,49 +106,52 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `bitcoin`: score 64, source_count 4, sources CoinDesk RSS, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
-- `fomc`: score 26, source_count 3, sources Federal Reserve Monetary Policy Press, Financial Times World, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 21, source_count 5, sources CNBC Top News, CoinDesk RSS, Cointelegraph, Financial Times World, NYT Business
-- `dollar`: score 11, source_count 2, sources CoinDesk RSS, Financial Times Home
-- `treasury_yields`: score 11, source_count 2, sources CoinDesk RSS, Reuters Markets via Google News RSS
-- `us_index_flow`: score 10, source_count 4, sources CNBC Top News, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `ethereum`: score 6, source_count 1, sources Investing.com Crypto News
-- `cpi`: score 4, source_count 1, sources CoinDesk RSS
-- `us_big_tech`: score 3, source_count 1, sources Cointelegraph
-- `china`: score 3, source_count 1, sources 무역킹 Trade King YouTube
+- `ai_semiconductors`: score 38, source_count 5, sources Cointelegraph, Google Trends US, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `fomc`: score 35, source_count 4, sources Federal Reserve Monetary Policy Press, Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
+- `bitcoin`: score 30, source_count 4, sources CNBC Top News, Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
+- `ethereum`: score 12, source_count 2, sources Cointelegraph, Investing.com Crypto News
+- `us_index_flow`: score 11, source_count 4, sources Financial Times Home, Financial Times World, NYT Business, Reuters Markets via Google News RSS
+- `china`: score 9, source_count 2, sources CNBC Top News, 무역킹 Trade King YouTube
+- `oil`: score 6, source_count 2, sources CNBC Top News, Financial Times Home
+- `cpi`: score 6, source_count 2, sources Financial Times Home, Financial Times World
+- `dollar`: score 6, source_count 1, sources Reuters Markets via Google News RSS
+- `treasury_yields`: score 5, source_count 2, sources Financial Times Home, MarketWatch Breaking News
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 64, headlines 19
-  - Unpacking the way AI threats to cryptography were disclosed: State of Crypto
-  - Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse
-  - Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat
-- `fomc`: score 26, headlines 6
+- `ai_semiconductors`: score 38, headlines 6
+  - nvidia stocks
+  - NSA mulls restrictions on AI-powered cryptography research: Reuters
+  - Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Reuters
+- `fomc`: score 35, headlines 9
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
-- `ai_semiconductors`: score 21, headlines 7
-  - Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat
-  - OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
-  - No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says
-- `dollar`: score 11, headlines 3
-  - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
-  - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
-  - The mighty dollar is back
-- `treasury_yields`: score 11, headlines 3
-  - FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns
-  - Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper
-  - Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Reuters
-- `us_index_flow`: score 10, headlines 4
-  - U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market
-  - Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters
-  - Don’t sleep on the stock market today. Trading will go on for 23 hours.
-- `ethereum`: score 6, headlines 2
+- `bitcoin`: score 30, headlines 10
+  - BN254 explained: What Ethereum’s warning means for crypto
+  - Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
+  - Here’s what happened in crypto today
+- `ethereum`: score 12, headlines 4
+  - BN254 explained: What Ethereum’s warning means for crypto
+  - Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
   - Ethereum Climbs 11% In a Green Day
-  - Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?
-- `cpi`: score 4, headlines 1
-  - Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar
-- `china`: score 3, headlines 1
+- `us_index_flow`: score 11, headlines 4
+  - Economists expect back-to-back rate rises from Fed, FT poll shows
+  - US stocks begin 23-hour trading in new era for Wall Street - Reuters
+  - Economists expect back-to-back rate rises from Fed, FT poll shows
+- `china`: score 9, headlines 3
+  - China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles
+  - China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’
   - 6,000 Ebola deaths: As the U.S. pulls out, China steps in...
-- `us_big_tech`: score 3, headlines 1
-  - Meta has cut 1.5M teen accounts following Australia social media ban: Reuters
+- `cpi`: score 6, headlines 2
+  - Economists expect back-to-back rate rises from Fed, FT poll shows
+  - Economists expect back-to-back rate rises from Fed, FT poll shows
+- `dollar`: score 6, headlines 2
+  - Dollar stands tall as traders turn to the Fed - Reuters
+  - Gold falls as firm dollar shifts focus to Fed meeting - Reuters
+- `oil`: score 6, headlines 2
+  - U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall
+  - Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal
+- `treasury_yields`: score 5, headlines 2
+  - The bond yield that rules the world
+  - ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?
