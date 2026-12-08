@@ -111,14 +111,14 @@
     "CNBC Top News",
     "Cointelegraph",
     "Investing.com Crypto News",
-    "Reuters Markets via Google News RSS"
+    "MarketWatch Breaking News"
   ],
   "reference_headlines": [
-    "BN254 explained: What Ethereum’s warning means for crypto",
-    "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-    "Here’s what happened in crypto today",
-    "France’s DeFi liability proposal could leave platforms paying",
-    "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead"
+    "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "Bitcoin treasury firms split on strategy amid market downturn",
+    "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+    "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
@@ -182,7 +182,7 @@
   },
   "score_breakdown": {
     "total_score": 86.0,
-    "search_score": 26,
+    "search_score": 28,
     "timeliness_score": 20,
     "explanatory_score": 17,
     "monetization_score": 15,

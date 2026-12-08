@@ -1,6 +1,6 @@
 # Daily 200 Visitor Action Board
 
-- 생성 시각: `2026-12-07T07:27:44.185806+00:00`
+- 생성 시각: `2026-12-08T01:46:50.464225+00:00`
 - 목표: 하루 `200`명
 - 상태: `measurement_missing_keep_building`
 - 실측 방문자: `0`
@@ -16,13 +16,6 @@
 
 ## 검색 유입용 키워드 표현
 
-### FOMC 일정
-
-- mapped_keyword: `fomc`
-- suggested_title: FOMC 일정 왜 검색이 급증했나: 투자자 관점 핵심 정리
-- supporting_queries: FOMC 발표 시간, FOMC 이후 주식 영향, 연준 금리 발표 비트코인 영향
-- use_in: title, first_h2, meta_description, internal_link_anchor, social_share_copy
-
 ### 비트코인 전망
 
 - mapped_keyword: `bitcoin`
@@ -30,24 +23,25 @@
 - supporting_queries: 비트코인 ETF 자금 흐름, 비트코인 하락 이유, 비트코인 오늘 시세 보는법
 - use_in: title, first_h2, meta_description, internal_link_anchor, social_share_copy
 
-### ethereum
+### FOMC 일정
 
-- mapped_keyword: `ethereum`
-- suggested_title: ethereum 왜 검색이 급증했나: 투자자 관점 핵심 정리
+- mapped_keyword: `fomc`
+- suggested_title: FOMC 일정 왜 검색이 급증했나: 투자자 관점 핵심 정리
+- supporting_queries: FOMC 발표 시간, FOMC 이후 주식 영향, 연준 금리 발표 비트코인 영향
 - use_in: title, first_h2, meta_description, internal_link_anchor, social_share_copy
 
-### 미국 증시 오늘
+### 미국 빅테크 주식
 
-- mapped_keyword: `us_index_flow`
-- suggested_title: 미국 증시 오늘 왜 검색이 급증했나: 투자자 관점 핵심 정리
-- supporting_queries: 나스닥 하락 이유, S&P500 전망, 미국 주식 금리 영향
+- mapped_keyword: `us_big_tech`
+- suggested_title: 미국 빅테크 주식 왜 검색이 급증했나: 투자자 관점 핵심 정리
+- supporting_queries: 애플 주가 영향, 테슬라 주가 전망, 마이크로소프트 AI 투자
 - use_in: title, first_h2, meta_description, internal_link_anchor, social_share_copy
 
-### AI 반도체 주식
+### 중국 경기부양 수혜주
 
-- mapped_keyword: `ai_semiconductors`
-- suggested_title: AI 반도체 주식 왜 검색이 급증했나: 투자자 관점 핵심 정리
-- supporting_queries: 엔비디아 주가 영향, 반도체 사이클 전망, AI 데이터센터 수혜주, nvidia stocks
+- mapped_keyword: `china`
+- suggested_title: 중국 경기부양 수혜주 왜 검색이 급증했나: 투자자 관점 핵심 정리
+- supporting_queries: 중국 증시 영향, 위안화 환율 시장 영향, 중국 부동산 리스크
 - use_in: title, first_h2, meta_description, internal_link_anchor, social_share_copy
 
 ## 공개 URL 배포 액션
@@ -59,7 +53,6 @@
 
 - `fomc`: 3개 체크 / 예상 35명 / 첫 채널 x_threads_or_short_social / https://gimu-economy-insight.blogspot.com/2026/06/fomc.html
 - `bitcoin`: 3개 체크 / 예상 35명 / 첫 채널 x_threads_or_short_social / https://gimu-economy-insight.blogspot.com/2026/06/blog-post.html
-- `ai_semiconductors`: 0개 체크 / 예상 0명 / 첫 채널  / 
 - `china`: 3개 체크 / 예상 35명 / 첫 채널 x_threads_or_short_social / https://gimu-economy-insight.blogspot.com/2026/06/blog-post_510.html
 - `us_index_flow`: 3개 체크 / 예상 35명 / 첫 채널 x_threads_or_short_social / https://gimu-economy-insight.blogspot.com/2026/06/blog-post_30.html
 - `seo_us_big_tech_10`: 3개 체크 / 예상 35명 / 첫 채널 x_threads_or_short_social / https://gimu-economy-insight.blogspot.com/2026/07/5.html

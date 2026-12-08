@@ -1,6 +1,6 @@
 # 초안 생성 패킷
 
-- 생성 시각: `2026-12-07T07:27:40.899318+00:00`
+- 생성 시각: `2026-12-08T01:46:47.031695+00:00`
 
 ## 1. fomc
 
@@ -70,7 +70,7 @@
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting
-  - Economists expect back-to-back rate rises from Fed, FT poll shows
+  - Bitcoin regains ground as investors weigh quantum risks, Fed decision
 
 ## 2. bitcoin
 
@@ -136,22 +136,22 @@
 - CTA: 비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - BN254 explained: What Ethereum’s warning means for crypto
-  - Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
-  - Here’s what happened in crypto today
-  - France’s DeFi liability proposal could leave platforms paying
-  - Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead
+  - Tornado Cash bleeds $44M after Ethereum’s cryptography warning
+  - Bitcoin treasury firms split on strategy amid market downturn
+  - Bitcoin regains ground as investors weigh quantum risks, Fed decision
+  - BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks
+  - Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse
 
-## 3. ai_semiconductors
+## 3. us_big_tech
 
-- 추천 제목: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
-- 각도: 검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능, 실제 급상승 검색어 반영 (nvidia stocks)
-- 점수: 89.0
+- 추천 제목: 미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자
+- 각도: 복수 소스 교차 확인 가능 (6개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
+- 점수: 84.0
 - 톤 목표: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
 - 편집 패턴: search_explainer
 - 대체 제목:
-  - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
-  - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 주식·코인 흐름 함께 보기
+  - 미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자: 지금 시장이 반응하는 이유
+  - 미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자
 - 글 구조:
   - 지금 이 섹터가 왜 움직이는가
   - 핵심 뉴스와 시장 반응
@@ -200,23 +200,23 @@
   - 해설: 이 부분이 중요한 이유는 섹터 강세가 길게 이어지려면 결국 숫자가 따라와야 하기 때문입니다. 예를 들어 주문 증가, 마진 개선, CAPEX 확대 같은 신호가 같이 나와야 단순 기대감이 아니라 구조적인 흐름으로 볼 여지가 생깁니다.
   - 마무리: 반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다.
 - 팩트체크:
-  - 기업 실적/가이던스 수치 원문 확인
-  - 반도체 섹터 전반 일반화 과장 여부 점검
-  - 대표 종목 티커와 실적 날짜 재확인
+  - 대표 종목 가격 변동률과 기준 시각 재확인
+  - 실적/가격 인상/공급망 뉴스 원문 링크 확인
+  - 개별 종목 이슈를 시장 전체 흐름처럼 과장하지 않기
 - CTA: 반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - nvidia stocks
-  - NSA mulls restrictions on AI-powered cryptography research: Reuters
-  - Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Reuters
-  - Shares slip in Asia, Nvidia reporting deadline looms - Reuters
-  - Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip
+  - Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse
+  - SpaceX and Tesla terminate merger talks after valuation clash
+  - Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters
+  - Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters
+  - How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst
 
 ## 4. china
 
 - 추천 제목: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
-- 각도: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 59.0
+- 각도: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 79.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -276,6 +276,8 @@
 - CTA: 이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles
-  - China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’
+  - AMD is under scrutiny over China, but analysts say it’s not another Nvidia
+  - How US-China rivalry makes AI more dangerous
+  - China set to become third-largest country holder of official gold reserves - Reuters
   - 6,000 Ebola deaths: As the U.S. pulls out, China steps in...
+  - FirstFT: AI encryption warnings prompt ‘panic and confusion’ for US companies

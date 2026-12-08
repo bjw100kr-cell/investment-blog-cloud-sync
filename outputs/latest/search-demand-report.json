@@ -1,27 +1,36 @@
 {
-  "generated_at": "2026-12-07T07:27:40.899318+00:00",
+  "generated_at": "2026-12-08T01:46:47.031695+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 5,
+    "matched_keyword_count": 4,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
     {
-      "keyword": "ai_semiconductors",
-      "trend_count": 1,
-      "traffic_score_sum": 2000,
-      "max_approx_traffic": 2000,
-      "trend_queries": [
-        "nvidia stocks"
+      "keyword": "bitcoin",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 5300,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 41,
+      "source_count": 4,
+      "source_names": [
+        "CNBC Top News",
+        "Cointelegraph",
+        "Investing.com Crypto News",
+        "MarketWatch Breaking News"
       ],
-      "regions": [
-        "US"
-      ],
-      "demand_signal_score": 2200,
-      "fallback_source": "trend_match",
-      "confidence": "high",
-      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
+      "sample_titles": [
+        "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+        "Bitcoin treasury firms split on strategy amid market downturn",
+        "Bitcoin regains ground as investors weigh quantum risks, Fed decision"
+      ]
     },
     {
       "keyword": "fomc",
@@ -30,16 +39,16 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4700,
+      "demand_signal_score": 4100,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 35,
+      "source_snapshot_score": 29,
       "source_count": 4,
       "source_names": [
+        "CNBC Top News",
+        "Cointelegraph",
         "Federal Reserve Monetary Policy Press",
-        "Financial Times Home",
-        "Financial Times World",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
@@ -49,76 +58,55 @@
       ]
     },
     {
-      "keyword": "bitcoin",
+      "keyword": "us_big_tech",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4200,
+      "demand_signal_score": 3600,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 30,
-      "source_count": 4,
+      "source_snapshot_score": 24,
+      "source_count": 6,
       "source_names": [
         "CNBC Top News",
         "Cointelegraph",
-        "Investing.com Crypto News",
-        "Reuters Markets via Google News RSS"
+        "Financial Times World",
+        "MarketWatch Breaking News",
+        "NYT Business"
       ],
       "sample_titles": [
-        "BN254 explained: What Ethereum’s warning means for crypto",
-        "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-        "Here’s what happened in crypto today"
+        "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+        "SpaceX and Tesla terminate merger talks after valuation clash",
+        "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters"
       ]
     },
     {
-      "keyword": "ethereum",
+      "keyword": "china",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2400,
+      "demand_signal_score": 2700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 12,
-      "source_count": 2,
+      "source_snapshot_score": 15,
+      "source_count": 5,
       "source_names": [
-        "Cointelegraph",
-        "Investing.com Crypto News"
-      ],
-      "sample_titles": [
-        "BN254 explained: What Ethereum’s warning means for crypto",
-        "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-        "Ethereum Climbs 11% In a Green Day"
-      ]
-    },
-    {
-      "keyword": "us_index_flow",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 2300,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 11,
-      "source_count": 4,
-      "source_names": [
+        "CNBC Top News",
         "Financial Times Home",
         "Financial Times World",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "Reuters Markets via Google News RSS",
+        "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
-        "Economists expect back-to-back rate rises from Fed, FT poll shows",
-        "US stocks begin 23-hour trading in new era for Wall Street - Reuters",
-        "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading"
+        "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+        "How US-China rivalry makes AI more dangerous",
+        "China set to become third-largest country holder of official gold reserves - Reuters"
       ]
     }
   ],
