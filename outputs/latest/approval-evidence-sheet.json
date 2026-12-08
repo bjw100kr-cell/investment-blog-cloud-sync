@@ -1,223 +1,138 @@
 {
-  "generated_at": "2026-12-08T01:46:47.031695+00:00",
-  "item_count": 3,
+  "generated_at": "2026-12-08T10:35:17.784872+00:00",
+  "item_count": 2,
   "items": [
-    {
-      "keyword": "fomc",
-      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
-      "publish_date": "2026-12-08",
-      "priority_score": 137.0,
-      "ready_now": true,
-      "quality_status": "pass",
-      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음",
-      "format": "macro_explainer",
-      "source_names": [
-        "CNBC Top News",
-        "Cointelegraph",
-        "Federal Reserve Monetary Policy Press",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_headlines": [
-        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-        "Federal Reserve issues FOMC statement",
-        "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-        "Bitcoin regains ground as investors weigh quantum risks, Fed decision"
-      ],
-      "trend_queries": [],
-      "trend_regions": [],
-      "demand_signal_score": 4100,
-      "fallback_source": "source_snapshot_rank",
-      "source_count": 4,
-      "search_score": 26,
-      "timeliness_score": 25,
-      "monetization_score": 15,
-      "recent_evidence": [
-        {
-          "title": "Federal Reserve issues FOMC statement",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
-          "published_iso": "2026-10-28T18:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-          "source_type": "rss"
-        },
-        {
-          "title": "Federal Reserve issues FOMC statement",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 16 Sep 2026 18:00:00 GMT",
-          "published_iso": "2026-09-16T18:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-          "source_type": "rss"
-        },
-        {
-          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 16 Sep 2026 18:00:00 GMT",
-          "published_iso": "2026-09-16T18:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-          "source_type": "rss"
-        },
-        {
-          "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 18 Nov 2026 19:00:00 GMT",
-          "published_iso": "2026-11-18T19:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-          "source_type": "rss"
-        },
-        {
-          "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Thu, 12 Nov 2026 17:45:00 GMT",
-          "published_iso": "2026-11-12T17:45:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-          "source_type": "rss"
-        }
-      ]
-    },
     {
       "keyword": "bitcoin",
       "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
       "publish_date": "2026-12-09",
-      "priority_score": 125.0,
+      "priority_score": 117.0,
       "ready_now": true,
       "quality_status": "pass",
-      "reason": "복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "reason": "복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
       "format": "crypto_analysis",
       "source_names": [
-        "CNBC Top News",
         "Cointelegraph",
-        "Investing.com Crypto News",
-        "MarketWatch Breaking News"
+        "Investing.com Crypto News"
       ],
       "sample_headlines": [
-        "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-        "Bitcoin treasury firms split on strategy amid market downturn",
-        "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-        "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-        "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse"
+        "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+        "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+        "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+        "Here’s what happened in crypto today",
+        "Can Bitcoin ETFs meet redemptions during a quantum upgrade?"
       ],
       "trend_queries": [],
       "trend_regions": [],
-      "demand_signal_score": 5300,
+      "demand_signal_score": 4800,
       "fallback_source": "source_snapshot_rank",
-      "source_count": 4,
-      "search_score": 28,
-      "timeliness_score": 20,
+      "source_count": 2,
+      "search_score": 24,
+      "timeliness_score": 16,
       "monetization_score": 15,
       "recent_evidence": [
         {
-          "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-          "source_name": "CNBC Top News",
-          "published": "Mon, 07 Dec 2026 22:19:46 GMT",
-          "published_iso": "2026-12-07T22:19:46+00:00",
-          "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
           "source_name": "Cointelegraph",
-          "published": "Mon, 07 Dec 2026 22:18:21 +0000",
-          "published_iso": "2026-12-07T22:18:21+00:00",
-          "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 08 Dec 2026 10:03:06 +0000",
+          "published_iso": "2026-12-08T10:03:06+00:00",
+          "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         },
         {
-          "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-          "source_name": "MarketWatch Breaking News",
-          "published": "Mon, 07 Dec 2026 21:51:00 GMT",
-          "published_iso": "2026-12-07T21:51:00+00:00",
-          "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
           "source_name": "Cointelegraph",
-          "published": "Mon, 07 Dec 2026 21:21:48 +0000",
-          "published_iso": "2026-12-07T21:21:48+00:00",
-          "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 08 Dec 2026 08:31:57 +0000",
+          "published_iso": "2026-12-08T08:31:57+00:00",
+          "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         },
         {
-          "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+          "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
           "source_name": "Cointelegraph",
-          "published": "Mon, 07 Dec 2026 19:56:18 +0000",
-          "published_iso": "2026-12-07T19:56:18+00:00",
-          "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 08 Dec 2026 07:43:49 +0000",
+          "published_iso": "2026-12-08T07:43:49+00:00",
+          "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 08 Dec 2026 05:57:10 +0000",
+          "published_iso": "2026-12-08T05:57:10+00:00",
+          "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 08 Dec 2026 04:57:35 +0000",
+          "published_iso": "2026-12-08T04:57:35+00:00",
+          "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         }
       ]
     },
     {
-      "keyword": "us_big_tech",
-      "title": "미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자",
+      "keyword": "ai_semiconductors",
+      "title": "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
       "publish_date": "",
-      "priority_score": 116.0,
+      "priority_score": 110.0,
       "ready_now": false,
       "quality_status": "needs_fix",
-      "reason": "복수 소스 교차 확인 가능 (6개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
+      "reason": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
       "format": "sector_analysis",
       "source_names": [
         "CNBC Top News",
-        "Cointelegraph",
-        "Financial Times World",
-        "MarketWatch Breaking News",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "Financial Times Home",
+        "Financial Times World"
       ],
       "sample_headlines": [
-        "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-        "SpaceX and Tesla terminate merger talks after valuation clash",
-        "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-        "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-        "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst"
+        "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+        "Chinese smugglers reroute AI chips through Europe",
+        "Nvidia legal chief distances himself from customer vetting over smuggling",
+        "US tech stocks set to rise after Nvidia sparks sell-off",
+        "Bank of Korea chief defends rising rates in face of AI boom"
       ],
       "trend_queries": [],
       "trend_regions": [],
-      "demand_signal_score": 3600,
+      "demand_signal_score": 3000,
       "fallback_source": "source_snapshot_rank",
-      "source_count": 6,
-      "search_score": 26,
-      "timeliness_score": 21,
+      "source_count": 3,
+      "search_score": 21,
+      "timeliness_score": 18,
       "monetization_score": 15,
       "recent_evidence": [
         {
-          "title": "The microorganisms making mighty returns for metal miners | FT Rethink",
-          "source_name": "Financial Times YouTube",
-          "published": "5.5K",
-          "published_iso": "5.5K",
-          "link": "https://www.youtube.com/watch?v=1ZRVg_br6XI",
-          "source_type": "youtube_channel"
-        },
-        {
-          "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
-          "source_name": "NYT Business",
-          "published": "Tue, 08 Dec 2026 01:06:58 +0000",
-          "published_iso": "2026-12-08T01:06:58+00:00",
-          "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+          "title": "US tech stocks set to rise after Nvidia sparks sell-off",
+          "source_name": "Financial Times Home",
+          "published": "Tue, 08 Dec 2026 09:38:35 GMT",
+          "published_iso": "2026-12-08T09:38:35+00:00",
+          "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
           "source_type": "rss"
         },
         {
-          "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-          "source_name": "MarketWatch Breaking News",
-          "published": "Tue, 08 Dec 2026 00:38:00 GMT",
-          "published_iso": "2026-12-08T00:38:00+00:00",
-          "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+          "title": "Chinese smugglers reroute AI chips through Europe",
+          "source_name": "Financial Times Home",
+          "published": "Tue, 08 Dec 2026 05:00:29 GMT",
+          "published_iso": "2026-12-08T05:00:29+00:00",
+          "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
           "source_type": "rss"
         },
         {
-          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-          "source_name": "Reuters Markets via Google News RSS",
-          "published": "Mon, 07 Dec 2026 22:39:54 GMT",
-          "published_iso": "2026-12-07T22:39:54+00:00",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+          "source_name": "Financial Times Home",
+          "published": "Tue, 08 Dec 2026 01:50:45 GMT",
+          "published_iso": "2026-12-08T01:50:45+00:00",
+          "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
           "source_type": "rss"
         },
         {
-          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-          "source_name": "Reuters Markets via Google News RSS",
-          "published": "Mon, 07 Dec 2026 22:02:31 GMT",
-          "published_iso": "2026-12-07T22:02:31+00:00",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "source_name": "CNBC Top News",
+          "published": "Tue, 08 Dec 2026 00:00:31 GMT",
+          "published_iso": "2026-12-08T00:00:31+00:00",
+          "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
           "source_type": "rss"
         }
       ]
