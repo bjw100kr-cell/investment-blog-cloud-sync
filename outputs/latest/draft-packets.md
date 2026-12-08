@@ -1,12 +1,12 @@
 # 초안 생성 패킷
 
-- 생성 시각: `2026-12-08T10:35:17.784872+00:00`
+- 생성 시각: `2026-12-08T23:27:21.085220+00:00`
 
 ## 1. fomc
 
 - 추천 제목: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
-- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
-- 점수: 96.0
+- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (6개), 거시 해설형 글로 전환 가치 높음
+- 점수: 97.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -70,13 +70,13 @@
   - Federal Reserve issues FOMC statement
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting
-  - Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors
+  - Bitcoin consolidates near $47K as traders await Fed’s tone on rates
 
 ## 2. bitcoin
 
 - 추천 제목: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
-- 각도: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 점수: 78.0
+- 각도: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 점수: 84.0
 - 톤 목표: 흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -136,17 +136,17 @@
 - CTA: 비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures
-  - Fidelity’s $340M haul drags Bitcoin ETFs out of slump
-  - Ionic Digital sells remaining Bitcoin for $175M to fund data center push
   - Here’s what happened in crypto today
-  - Can Bitcoin ETFs meet redemptions during a quantum upgrade?
+  - Nexo eyes two crypto exchange deals before year-end as funding tightens
+  - Crypto in 401(k)s gets new ground rules from US Labor Department
+  - Bitcoin consolidates near $47K as traders await Fed’s tone on rates
+  - SEC proposes broker-dealer overhaul to bring crypto, securities under one roof
 
 ## 3. ai_semiconductors
 
 - 추천 제목: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
-- 각도: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 78.0
+- 각도: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 86.0
 - 톤 목표: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
 - 편집 패턴: search_explainer
 - 대체 제목:
@@ -206,17 +206,17 @@
 - CTA: 반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript
-  - Chinese smugglers reroute AI chips through Europe
-  - Nvidia legal chief distances himself from customer vetting over smuggling
-  - US tech stocks set to rise after Nvidia sparks sell-off
-  - Bank of Korea chief defends rising rates in face of AI boom
+  - Chinese CEO charged with conspiracy to divert Nvidia tech to China
+  - Anthropic restricts Claude AI models from being used to break cryptography
+  - Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang
+  - US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive
+  - DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.
 
 ## 4. china
 
 - 추천 제목: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
-- 각도: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 76.0
+- 각도: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 78.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -276,8 +276,8 @@
 - CTA: 이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next
-  - China’s exports jump by a third despite pushback from EU and US
+  - Chinese CEO charged with conspiracy to divert Nvidia tech to China
   - EU plans to curb reliance on China for critical supplies - Reuters
-  - China's car sales fall in November as home market heads for worst year in 12 - Reuters
-  - Why China’s Electric Cars Are So Popular in Europe
+  - DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.
+  - SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes
+  - U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China
