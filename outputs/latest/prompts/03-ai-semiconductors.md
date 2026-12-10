@@ -109,18 +109,18 @@
   "cta": "반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.",
   "source_names": [
     "CNBC Top News",
-    "Cointelegraph",
     "Financial Times Home",
-    "Financial Times World",
     "MarketWatch Breaking News",
-    "Reuters Markets via Google News RSS"
+    "NYT Business",
+    "Reuters Markets via Google News RSS",
+    "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-    "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-    "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
     "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-    "Apollo chief warns Nvidia turmoil could undermine AI investment boom"
+    "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters",
+    "Jensen Huang admitted to chip smuggling...",
+    "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -183,12 +183,12 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 85.0,
-    "search_score": 26,
+    "total_score": 82.0,
+    "search_score": 21,
     "timeliness_score": 21,
     "explanatory_score": 18,
     "monetization_score": 15,
-    "risk_score": 5
+    "risk_score": 7
   },
   "reference_editorial_pattern_name": "search_explainer",
   "reference_editorial_pattern": {

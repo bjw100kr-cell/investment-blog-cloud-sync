@@ -75,17 +75,18 @@
     - 발행 URL과 대표 키워드를 수기 스프레드시트나 텍스트로 저장
 
 - `FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지` / keyword `fomc` / verdict `approve` / publish `2026-12-10`
+- `AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지` / keyword `ai_semiconductors` / verdict `approve` / publish `2026-12-12`
 - `비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트` / keyword `bitcoin` / verdict `approve` / publish `2026-12-11`
-- `AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지` / keyword `ai_semiconductors` / verdict `approve` / publish ``
 
 ## 1.5. 하루 200명 목표
 
 - target: `200`
-- projected: `190`
-- gap: `10`
-- status: `needs_more_distribution`
+- projected: `277`
+- gap: `0`
+- status: `estimated_on_track_measurement_missing`
 - `fomc` 예상 `95`명: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
-- `bitcoin` 예상 `95`명: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
+- `bitcoin` 예상 `94`명: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
+- `ai_semiconductors` 예상 `88`명: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 - actual_verified: `0`
 - proof_status: `measurement_missing`
 - proof_gap: `200`

@@ -1,28 +1,12 @@
 {
-  "generated_at": "2026-12-10T02:49:41.430856+00:00",
+  "generated_at": "2026-12-10T13:59:25.054449+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 5,
+    "matched_keyword_count": 4,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
-    {
-      "keyword": "us_big_tech",
-      "trend_count": 1,
-      "traffic_score_sum": 5000,
-      "max_approx_traffic": 5000,
-      "trend_queries": [
-        "microsoft security vulnerability"
-      ],
-      "regions": [
-        "US"
-      ],
-      "demand_signal_score": 5200,
-      "fallback_source": "trend_match",
-      "confidence": "high",
-      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
-    },
     {
       "keyword": "fomc",
       "trend_count": 0,
@@ -30,49 +14,23 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 7200,
+      "demand_signal_score": 6800,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 60,
-      "source_count": 7,
+      "source_snapshot_score": 56,
+      "source_count": 6,
       "source_names": [
         "CNBC Top News",
         "Cointelegraph",
         "Federal Reserve Monetary Policy Press",
-        "Financial Times Home",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "NYT Business"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 4500,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 33,
-      "source_count": 6,
-      "source_names": [
-        "CNBC Top News",
-        "Cointelegraph",
-        "Financial Times Home",
-        "Financial Times World",
-        "MarketWatch Breaking News"
-      ],
-      "sample_titles": [
-        "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-        "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-        "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
       ]
     },
     {
@@ -82,47 +40,72 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4400,
+      "demand_signal_score": 3900,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 32,
-      "source_count": 3,
+      "source_snapshot_score": 27,
+      "source_count": 2,
       "source_names": [
         "Cointelegraph",
-        "Investing.com Crypto News",
-        "MarketWatch Breaking News"
+        "Investing.com Crypto News"
       ],
       "sample_titles": [
         "Here’s what happened in crypto today",
-        "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-        "Fed raises rates by 25 basis points, projects further hikes in 2027"
+        "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+        "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts"
       ]
     },
     {
-      "keyword": "us_index_flow",
+      "keyword": "cpi",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2900,
+      "demand_signal_score": 3600,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 17,
+      "source_snapshot_score": 24,
       "source_count": 6,
       "source_names": [
         "CNBC Top News",
-        "Cointelegraph",
         "Financial Times Home",
         "Financial Times World",
+        "Investing.com Crypto News",
         "NYT Business"
       ],
       "sample_titles": [
-        "Cypherpunk moves to shore up share price with reverse stock split",
-        "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-        "US stocks set to fall as forecasts show more rate rises to come"
+        "U.S. consumer prices dip in November, but annual rate still 3.7%",
+        "Bitcoin slips back below $50k as post-Fed rebound stalls; CPI data in focus",
+        "US inflation held steady at 3.7% in November"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 3000,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 18,
+      "source_count": 6,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times Home",
+        "MarketWatch Breaking News",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+        "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+        "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters"
       ]
     }
   ],
