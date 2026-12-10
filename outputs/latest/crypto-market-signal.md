@@ -1,22 +1,31 @@
 # Crypto Market Signal
 
-- 생성 시각: `2026-12-09T10:46:22+00:00`
+- 생성 시각: `2026-12-10T02:49:42+00:00`
 - 상태: `ok`
 - 시장 분위기: `extreme_fear`
-- 추적 코인 평균 24h 변동률: `0%`
+- 추적 코인 평균 24h 변동률: `2.52%`
 - Fear/Greed: `5` (Extreme Fear)
 
 ## Tracked Tickers
 
-- Binance public API error: HTTP Error 451: 
+- `BTCUSDT`: 24h `3.64%`, quote volume `42999991502`
+- `ETHUSDT`: 24h `4.26%`, quote volume `14523022844`
+- `SOLUSDT`: 24h `2.75%`, quote volume `3908526328`
+- `XRPUSDT`: 24h `2.53%`, quote volume `1987194419`
+- `BNBUSDT`: 24h `1.51%`, quote volume `871365139`
+- `DOGEUSDT`: 24h `0.41%`, quote volume `506826775`
 
 ## Keyword Signals
 
-- `bitcoin`: bonus `2`, sentiment `extreme_fear`, symbols ``
+- `bitcoin`: bonus `5`, sentiment `extreme_fear`, symbols `BTCUSDT`
+  - BTCUSDT 24h change 3.64%
   - Fear/Greed 5: Extreme Fear zone
-- `ethereum`: bonus `2`, sentiment `extreme_fear`, symbols ``
+- `ethereum`: bonus `5`, sentiment `extreme_fear`, symbols `ETHUSDT`
+  - ETHUSDT 24h change 4.26%
   - Fear/Greed 5: Extreme Fear zone
-- `crypto_etf`: bonus `2`, sentiment `extreme_fear`, symbols ``
+- `crypto_etf`: bonus `8`, sentiment `extreme_fear`, symbols `SOLUSDT, XRPUSDT, BNBUSDT, DOGEUSDT`
+  - SOLUSDT 24h change 2.75%
+  - XRPUSDT 24h change 2.53%
   - Fear/Greed 5: Extreme Fear zone
 
 ## Editorial Rule

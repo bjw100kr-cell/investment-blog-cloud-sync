@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-09T10:46:21.942969+00:00`
+- 생성 시각: `2026-12-10T02:49:41.430856+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -100,48 +100,49 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `fomc`: score 50, source_count 8, sources CNBC Top News, Federal Reserve Monetary Policy Press, Financial Times Home, Financial Times World, Investing.com Crypto News, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `bitcoin`: score 38, source_count 4, sources Cointelegraph, Financial Times Home, Investing.com Crypto News, NYT Business
-- `oil`: score 14, source_count 4, sources CNBC Top News, NYT Business, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `us_index_flow`: score 11, source_count 3, sources Financial Times Home, Financial Times World, MarketWatch Breaking News
-- `ai_semiconductors`: score 9, source_count 3, sources Cointelegraph, Financial Times Home, Financial Times World
-- `cpi`: score 9, source_count 3, sources Cointelegraph, Financial Times Home, Reuters Markets via Google News RSS
-- `ethereum`: score 6, source_count 1, sources Cointelegraph
-- `china`: score 6, source_count 2, sources Financial Times Home, Reuters Markets via Google News RSS
-- `treasury_yields`: score 5, source_count 2, sources CNBC Top News, MarketWatch Breaking News
+- `fomc`: score 60, source_count 7, sources CNBC Top News, Cointelegraph, Federal Reserve Monetary Policy Press, Financial Times Home, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
+- `us_big_tech`: score 57, source_count 2, sources Google Trends US, MarketWatch Breaking News
+- `ai_semiconductors`: score 33, source_count 6, sources CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, MarketWatch Breaking News, Reuters Markets via Google News RSS
+- `bitcoin`: score 32, source_count 3, sources Cointelegraph, Investing.com Crypto News, MarketWatch Breaking News
+- `us_index_flow`: score 17, source_count 6, sources CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, NYT Business, Reuters Markets via Google News RSS
+- `cpi`: score 8, source_count 2, sources Cointelegraph, NYT Business
+- `oil`: score 6, source_count 2, sources Financial Times Home, 무역킹 Trade King YouTube
+- `treasury_yields`: score 5, source_count 2, sources Cointelegraph, NYT Business
+- `dollar`: score 3, source_count 1, sources Cointelegraph
+- `tariffs_trade`: score 3, source_count 1, sources CNBC Top News
 
 ## 오늘의 글감 후보
 
-- `fomc`: score 50, headlines 15
+- `fomc`: score 60, headlines 18
+  - Federal Reserve issues FOMC statement
+  - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-  - Federal Reserve issues FOMC statement
-  - Federal Reserve issues FOMC statement
-- `bitcoin`: score 38, headlines 13
-  - Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows
+- `us_big_tech`: score 57, headlines 2
+  - microsoft security vulnerability
+  - Microsoft’s stock just had its worst day since June. Here’s why.
+- `ai_semiconductors`: score 33, headlines 12
+  - Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’
+  - Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others
+  - Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%
+- `bitcoin`: score 32, headlines 11
   - Here’s what happened in crypto today
-  - Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims
-- `oil`: score 14, headlines 5
-  - Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions
-  - Oil prices little changed amid US crude stocks rise, shipping risks - Reuters
-  - China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters
-- `us_index_flow`: score 11, headlines 4
-  - US tech stocks under pressure ahead of Fed decision
-  - How to stop money anxiety from ruining your holidays
-  - US tech stocks under pressure ahead of Fed decision
-- `ai_semiconductors`: score 9, headlines 3
-  - Anthropic restricts frontier AI models from code-breaking research
-  - US tech stocks under pressure ahead of Fed decision
-  - US tech stocks under pressure ahead of Fed decision
-- `cpi`: score 9, headlines 3
-  - GameStop empties Bitcoin holdings less than 18 months after first buy
-  - Investors bet on higher interest rates into 2029
-  - China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters
-- `china`: score 6, headlines 2
-  - China shock 2.0 is shaking global trade
-  - China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters
-- `ethereum`: score 6, headlines 2
-  - Ethereum Foundation declares ‘war mode’ to fast-track quantum security
-  - Ethereum’s post-quantum testnet hums along 18 hours after launch
+  - Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief
+  - Fed raises rates by 25 basis points, projects further hikes in 2027
+- `us_index_flow`: score 17, headlines 6
+  - Cypherpunk moves to shore up share price with reverse stock split
+  - Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors
+  - US stocks set to fall as forecasts show more rate rises to come
+- `cpi`: score 8, headlines 3
+  - Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief
+  - Fed raises rates by 25 basis points, projects further hikes in 2027
+  - November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates
+- `oil`: score 6, headlines 2
+  - US pleads with shipowners to take more risk to get oil through Strait of Hormuz
+  - Sesame oil sales up 13x, it wasn't because of the taste
 - `treasury_yields`: score 5, headlines 2
-  - Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback
-  - ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?
+  - Cypherpunk moves to shore up share price with reverse stock split
+  - November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates
+- `dollar`: score 3, headlines 1
+  - Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief
+- `tariffs_trade`: score 3, headlines 1
+  - Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India
