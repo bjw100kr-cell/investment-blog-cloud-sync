@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:59:25.054449+00:00",
+  "generated_at": "2026-12-11T05:43:25.296991+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 4,
@@ -14,18 +14,18 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 6800,
+      "demand_signal_score": 5500,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 56,
-      "source_count": 6,
+      "source_snapshot_score": 43,
+      "source_count": 5,
       "source_names": [
         "CNBC Top News",
-        "Cointelegraph",
         "Federal Reserve Monetary Policy Press",
         "Investing.com Crypto News",
-        "NYT Business"
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
@@ -40,46 +40,21 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3900,
+      "demand_signal_score": 4400,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 27,
-      "source_count": 2,
+      "source_snapshot_score": 32,
+      "source_count": 3,
       "source_names": [
         "Cointelegraph",
-        "Investing.com Crypto News"
-      ],
-      "sample_titles": [
-        "Here’s what happened in crypto today",
-        "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-        "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts"
-      ]
-    },
-    {
-      "keyword": "cpi",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 3600,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 24,
-      "source_count": 6,
-      "source_names": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "Financial Times World",
         "Investing.com Crypto News",
-        "NYT Business"
+        "MarketWatch Breaking News"
       ],
       "sample_titles": [
-        "U.S. consumer prices dip in November, but annual rate still 3.7%",
-        "Bitcoin slips back below $50k as post-Fed rebound stalls; CPI data in focus",
-        "US inflation held steady at 3.7% in November"
+        "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+        "Ledger users urged to update devices over Bitcoin Taproot flaw",
+        "Coinbase sets January deadline for Bitcoin quantum security upgrades"
       ]
     },
     {
@@ -89,23 +64,47 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3000,
+      "demand_signal_score": 3300,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 18,
+      "source_snapshot_score": 21,
       "source_count": 6,
       "source_names": [
         "CNBC Top News",
+        "Cointelegraph",
         "Financial Times Home",
         "MarketWatch Breaking News",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "NYT Business"
       ],
       "sample_titles": [
-        "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-        "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-        "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters"
+        "Anthropic warns it may be unable to stop AI from deploying itself",
+        "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+        "Nvidia’s China problem: A map through the indictments"
+      ]
+    },
+    {
+      "keyword": "china",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2100,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 9,
+      "source_count": 3,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times Home",
+        "Financial Times World"
+      ],
+      "sample_titles": [
+        "Nvidia’s China problem: A map through the indictments",
+        "China takes aim at Europe’s last shipbuilding stronghold",
+        "FirstFT: Eisenkot replaces Netanyahu as Israel’s prime minister"
       ]
     }
   ],

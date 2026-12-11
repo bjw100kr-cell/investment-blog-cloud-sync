@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-10T13:59:25.054449+00:00`
+- 생성 시각: `2026-12-11T05:43:25.296991+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -100,46 +100,49 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `fomc`: score 56, source_count 6, sources CNBC Top News, Cointelegraph, Federal Reserve Monetary Policy Press, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
-- `bitcoin`: score 27, source_count 2, sources Cointelegraph, Investing.com Crypto News
-- `cpi`: score 24, source_count 6, sources CNBC Top News, Financial Times Home, Financial Times World, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 18, source_count 6, sources CNBC Top News, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `dollar`: score 6, source_count 2, sources Investing.com Crypto News, Reuters Markets via Google News RSS
-- `china`: score 5, source_count 2, sources Financial Times World, NYT Business
+- `fomc`: score 43, source_count 5, sources CNBC Top News, Federal Reserve Monetary Policy Press, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
+- `bitcoin`: score 32, source_count 3, sources Cointelegraph, Investing.com Crypto News, MarketWatch Breaking News
+- `ai_semiconductors`: score 21, source_count 6, sources CNBC Top News, Cointelegraph, Financial Times Home, MarketWatch Breaking News, NYT Business, 무역킹 Trade King YouTube
+- `china`: score 9, source_count 3, sources CNBC Top News, Financial Times Home, Financial Times World
+- `dollar`: score 9, source_count 2, sources Investing.com Crypto News, Reuters Markets via Google News RSS
+- `cpi`: score 8, source_count 3, sources Financial Times World, Investing.com Crypto News, NYT Business
+- `us_index_flow`: score 5, source_count 2, sources CNBC Top News, NYT Business
+- `crypto_etf`: score 3, source_count 1, sources Cointelegraph
 - `ethereum`: score 3, source_count 1, sources Cointelegraph
-- `us_big_tech`: score 3, source_count 1, sources CNBC Top News
-- `oil`: score 3, source_count 1, sources Reuters Markets via Google News RSS
-- `us_index_flow`: score 3, source_count 1, sources Financial Times World
+- `oil`: score 3, source_count 1, sources CNBC Top News
 
 ## 오늘의 글감 후보
 
-- `fomc`: score 56, headlines 17
+- `fomc`: score 43, headlines 12
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `bitcoin`: score 27, headlines 9
-  - Here’s what happened in crypto today
-  - Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
-  - Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts
-- `cpi`: score 24, headlines 9
-  - U.S. consumer prices dip in November, but annual rate still 3.7%
-  - Bitcoin slips back below $50k as post-Fed rebound stalls; CPI data in focus
-  - US inflation held steady at 3.7% in November
-- `ai_semiconductors`: score 18, headlines 7
-  - Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain
-  - Nvidia says it was subpoenaed over Megaspeed in delayed financial filing
-  - Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters
-- `dollar`: score 6, headlines 2
+- `bitcoin`: score 32, headlines 11
+  - Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+  - Ledger users urged to update devices over Bitcoin Taproot flaw
+  - Coinbase sets January deadline for Bitcoin quantum security upgrades
+- `ai_semiconductors`: score 21, headlines 8
+  - Anthropic warns it may be unable to stop AI from deploying itself
+  - Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing
+  - Nvidia’s China problem: A map through the indictments
+- `china`: score 9, headlines 3
+  - Nvidia’s China problem: A map through the indictments
+  - China takes aim at Europe’s last shipbuilding stronghold
+  - FirstFT: Eisenkot replaces Netanyahu as Israel’s prime minister
+- `dollar`: score 9, headlines 3
   - Plether Launches Dollar Index Perpetual DEX on Arbitrum One
-  - Dollar heads towards 21-month highs after Fed raises rates - Reuters
-- `china`: score 5, headlines 2
-  - Maserati pins revival on tech tie-up with Huawei
-  - Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China
+  - Stocks dive on AI financing worries, lifting bonds and dollar - Reuters
+  - COMMENTARY: Trading Day: Stocks sink, dollar in the pink - Reuters
+- `cpi`: score 8, headlines 3
+  - Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower
+  - Rice prices surge as extreme weather hits global harvests
+  - Stocks Sink on Inflation Fears and Sign of A.I. Slowdown
+- `us_index_flow`: score 5, headlines 2
+  - Nvidia’s China problem: A map through the indictments
+  - Stocks Sink on Inflation Fears and Sign of A.I. Slowdown
+- `crypto_etf`: score 3, headlines 1
+  - Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
 - `ethereum`: score 3, headlines 1
-  - Ethereum Foundation sets first Kernel funding review for Q2 2027
+  - Ethereum weighs greater power for large validators to counter quantum threats
 - `oil`: score 3, headlines 1
-  - Oil edges down on excess supply expectations - Reuters
-- `us_big_tech`: score 3, headlines 1
-  - Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network
-- `us_index_flow`: score 3, headlines 1
-  - US stocks set to fall as forecasts show more rate rises to come
+  - Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation

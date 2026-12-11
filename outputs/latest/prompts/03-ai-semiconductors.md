@@ -109,18 +109,18 @@
   "cta": "반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.",
   "source_names": [
     "CNBC Top News",
+    "Cointelegraph",
     "Financial Times Home",
     "MarketWatch Breaking News",
     "NYT Business",
-    "Reuters Markets via Google News RSS",
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-    "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters",
-    "Jensen Huang admitted to chip smuggling...",
-    "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock"
+    "Anthropic warns it may be unable to stop AI from deploying itself",
+    "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "Nvidia’s China problem: A map through the indictments",
+    "Emerging markets aren’t what you think",
+    "Jensen Huang admitted to chip smuggling..."
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -183,12 +183,12 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 82.0,
-    "search_score": 21,
+    "total_score": 83.0,
+    "search_score": 23,
     "timeliness_score": 21,
-    "explanatory_score": 18,
+    "explanatory_score": 19,
     "monetization_score": 15,
-    "risk_score": 7
+    "risk_score": 5
   },
   "reference_editorial_pattern_name": "search_explainer",
   "reference_editorial_pattern": {
