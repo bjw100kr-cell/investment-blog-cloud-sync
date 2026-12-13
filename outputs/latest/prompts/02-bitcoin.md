@@ -112,11 +112,11 @@
     "Investing.com Crypto News"
   ],
   "reference_headlines": [
+    "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
     "Here’s what happened in crypto today",
     "Coinbase chief Armstrong says crypto will become preferred currency of AI",
     "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-    "Ledger finds 7 more apps affected by private key vulnerability"
+    "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [

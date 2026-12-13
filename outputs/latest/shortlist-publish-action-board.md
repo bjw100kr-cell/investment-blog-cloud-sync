@@ -35,7 +35,7 @@ shortlist 글 기준으로 지금 남은 blocker와 다음 한 줄 실행만 따
 - ready_now: `True`
 - hero_image_selected: `True`
 - freshness_status: `fresh`
-- freshness_recommendation: 신선도는 괜찮습니다. 이미지나 품질 게이트만 보완하면 됩니다.
+- freshness_recommendation: 사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.
 - hard_blocking_checks: none
 - advisory_checks: canonical_url_present, newsletter_ready, ga4_ready
 - recovery_mode: `publish_direct`

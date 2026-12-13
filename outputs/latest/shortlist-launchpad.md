@@ -11,13 +11,13 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - why_now: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
 - sample_headlines:
+  - Australian PM to discuss wave of cyberattacks with AI chiefs at G-20
   - Here’s what happened in crypto today
   - Coinbase chief Armstrong says crypto will become preferred currency of AI
-  - Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
 - recent_evidence:
+  - Investing.com Crypto News | 2026-12-13 05:59:43 | Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings
   - Cointelegraph | 2026-12-12T09:13:00+00:00 | Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
   - Investing.com Crypto News | 2026-12-12 05:45:07 | Bitcoin rebounds above $47k as miner distress and capital outflows weigh
-  - Investing.com Crypto News | 2026-12-12 01:43:04 | Breaking Bitcoin requires computing power that doesn’t exist yet
 - confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
 - next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin`
@@ -28,15 +28,15 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 - keyword `ai_semiconductors` / publish `2026-12-15` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- why_now: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
 - sample_headlines:
-  - Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens
-  - Anthropic’s first major investor says AI labs are ‘walking off the cliff’
   - Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 - Reuters
+  - 2. Rare Earths in China's Hands, Nvidia Chips in America's: An Epic Standoff
+  - 1. Jensen Huang admits to chip smuggling...
 - recent_evidence:
   - 무역킹 Trade King YouTube | 무역킹 Trade King | I made this game myself, but the balance is totally busted lol ChiChiPo Defense
-  - 무역킹 Trade King YouTube | 67K | 1. Jensen Huang admits to chip smuggling...
-  - Financial Times Home | 2026-12-12T05:00:27+00:00 | Anthropic’s first major investor says AI labs are ‘walking off the cliff’
+  - 무역킹 Trade King YouTube | 68K | 1. Jensen Huang admits to chip smuggling...
+  - Reuters Markets via Google News RSS | 2026-12-12T04:04:00+00:00 | Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 - Reuters
 - confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors`
 - next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors`
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors`
