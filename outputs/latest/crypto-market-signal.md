@@ -1,19 +1,19 @@
 # Crypto Market Signal
 
-- 생성 시각: `2026-12-14T03:40:13+00:00`
+- 생성 시각: `2026-12-14T13:29:37+00:00`
 - 상태: `ok`
 - 시장 분위기: `extreme_fear`
-- 추적 코인 평균 24h 변동률: `-0.67%`
+- 추적 코인 평균 24h 변동률: `-0.9%`
 - Fear/Greed: `6` (Extreme Fear)
 
 ## Tracked Tickers
 
-- `BTCUSDT`: 24h `-1.47%`, quote volume `18612255610`
-- `ETHUSDT`: 24h `-0.23%`, quote volume `7900526839`
-- `SOLUSDT`: 24h `-0.33%`, quote volume `1673473138`
-- `XRPUSDT`: 24h `-0.02%`, quote volume `779734702`
-- `BNBUSDT`: 24h `-1.72%`, quote volume `369907538`
-- `DOGEUSDT`: 24h `-0.27%`, quote volume `328511241`
+- `BTCUSDT`: 24h `-1.81%`, quote volume `19091347086`
+- `ETHUSDT`: 24h `-1.65%`, quote volume `7172230387`
+- `SOLUSDT`: 24h `0.20%`, quote volume `1663200034`
+- `XRPUSDT`: 24h `-0.81%`, quote volume `809333587`
+- `BNBUSDT`: 24h `-0.85%`, quote volume `402804533`
+- `DOGEUSDT`: 24h `-0.47%`, quote volume `323036605`
 
 ## Keyword Signals
 

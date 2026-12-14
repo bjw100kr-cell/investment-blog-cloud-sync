@@ -113,11 +113,11 @@
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-    "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-    "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-    "Here’s what happened in crypto today",
-    "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20"
+    "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+    "UK launches inquiry into stablecoins, digital pound and tokenization",
+    "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+    "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+    "Worst December in 13 years? Three things to know in Bitcoin this week"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [

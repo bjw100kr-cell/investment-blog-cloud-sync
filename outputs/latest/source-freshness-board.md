@@ -1,8 +1,8 @@
 # Source Freshness Board
 
 사용자에게 초안을 보여주기 전에, 근거 소스가 지금 시점에도 충분히 신선한지 확인하는 보드입니다.
-- generated_at: `2026-12-14T03:40:16.538894+00:00`
-- snapshot_generated_at: `2026-12-14T03:40:11.853227+00:00`
+- generated_at: `2026-12-14T13:29:40.588753+00:00`
+- snapshot_generated_at: `2026-12-14T13:29:36.343830+00:00`
 - snapshot_age_days: `0.0`
 - snapshot_status: `fresh`
 - counts: fresh `2` / aging `1` / stale `0` / unknown `0`
@@ -11,7 +11,7 @@
 
 - keyword: `fomc`
 - freshness_status: `aging`
-- newest_evidence_age_days: `4.4`
+- newest_evidence_age_days: `4.8`
 - newest_evidence_iso: `2026-12-09T19:00:00+00:00`
 - quality_status: `pass` / ready_now `True`
 - summary: 아직 쓸 수는 있지만 뉴스 속도는 조금 늦었습니다. 대표 근거: Federal Reserve issues FOMC statement
@@ -28,27 +28,27 @@
 - keyword: `ai_semiconductors`
 - freshness_status: `fresh`
 - newest_evidence_age_days: `0.1`
-- newest_evidence_iso: `2026-12-14T00:53:22+00:00`
+- newest_evidence_iso: `2026-12-14T12:07:00+00:00`
 - quality_status: `pass` / ready_now `True`
-- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: I made this game myself, but the balance is totally busted lol ChiChiPo Defense
+- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.
 - recommendation: 사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.
 - recovery_mode: `publish_direct`
 - recovery_summary: 현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.
-- evidence: 무역킹 Trade King YouTube / 무역킹 Trade King / I made this game myself, but the balance is totally busted lol ChiChiPo Defense
-- evidence: Reuters Markets via Google News RSS / 2026-12-14T00:53:22+00:00 / Asia stocks bounce, eyes on central banks and Nvidia - Reuters
-- evidence: Financial Times Home / 2026-12-13T21:00:07+00:00 / Chip-backed AI debt deals surpass $200bn
+- evidence: MarketWatch Breaking News / 2026-12-14T12:07:00+00:00 / The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.
+- evidence: MarketWatch Breaking News / 2026-12-14T11:15:00+00:00 / Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on
+- evidence: NYT Business / 2026-12-14T11:00:13+00:00 / How a Tiny Chip Became America’s Biggest Weapon
 
 ## 3. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 
 - keyword: `bitcoin`
 - freshness_status: `fresh`
 - newest_evidence_age_days: `0.0`
-- newest_evidence_iso: `2026-12-14T03:04:41+00:00`
+- newest_evidence_iso: `2026-12-14T13:22:54+00:00`
 - quality_status: `pass` / ready_now `True`
-- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
+- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
 - recommendation: 사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.
 - recovery_mode: `publish_direct`
 - recovery_summary: 현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.
-- evidence: Cointelegraph / 2026-12-14T02:25:13+00:00 / Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
-- evidence: Cointelegraph / 2026-12-14T00:02:43+00:00 / Bitcoin snaps 9-week losing streak with nearly 3% gain
-- evidence: Investing.com Crypto News / 2026-12-14 03:04:41 / Bitcoin stalls at $47k as rates, security jitters persist
+- evidence: Cointelegraph / 2026-12-14T13:22:54+00:00 / Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
+- evidence: Cointelegraph / 2026-12-14T08:13:59+00:00 / Worst December in 13 years? Three things to know in Bitcoin this week
+- evidence: Cointelegraph / 2026-12-14T07:36:02+00:00 / Bitcoin ETFs draw $571M in first weekly inflows in seven weeks

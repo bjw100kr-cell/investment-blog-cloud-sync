@@ -32,7 +32,7 @@
 - keyword: `ai_semiconductors`
 - brand_lane: `us-stocks` (미국주식)
 - publish_date: `2026-12-16`
-- priority_score: `122.0`
+- priority_score: `119.0`
 - review_verdict: `approve`
 - freshness_status: `fresh`
 - quality_status: `pass`
