@@ -6,18 +6,18 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 
 ## 1. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 
-- keyword `bitcoin` / publish `2026-12-15` / verdict `approve` / quality `pass`
+- keyword `bitcoin` / publish `2026-12-16` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - why_now: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
 - sample_headlines:
-  - Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
-  - UK launches inquiry into stablecoins, digital pound and tokenization
-  - Vitalik Buterin floats 2-day window to cancel crypto transfers
+  - Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK
+  - Bitcoin falls below $45K as tech sell-off spreads to Asia
+  - Here’s what happened in crypto today
 - recent_evidence:
-  - Cointelegraph | 2026-12-14T13:22:54+00:00 | Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
-  - Cointelegraph | 2026-12-14T08:13:59+00:00 | Worst December in 13 years? Three things to know in Bitcoin this week
-  - Cointelegraph | 2026-12-14T07:36:02+00:00 | Bitcoin ETFs draw $571M in first weekly inflows in seven weeks
+  - Cointelegraph | 2026-12-15T07:49:13+00:00 | Bitcoin falls below $45K as tech sell-off spreads to Asia
+  - Investing.com Crypto News | 2026-12-15 09:30:34 | Bitcoin slumps to $44k as AI, rate jitters batter crypto appetite
+  - Investing.com Crypto News | 2026-12-14 22:35:33 | Bitcoin drops over 4%, back below $46k as rates, security jitters persist
 - confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
 - next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin`
@@ -25,18 +25,18 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 
 ## 2. AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 
-- keyword `ai_semiconductors` / publish `2026-12-16` / verdict `approve` / quality `pass`
+- keyword `ai_semiconductors` / publish `2026-12-17` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
+- why_now: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
 - sample_headlines:
-  - Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
-  - Chip-backed AI debt deals surpass $200bn
-  - Morning Bid: Fistful of central banks shoot it out with Nvidia - Reuters
+  - Nvidia shares erase all gains since Jensen Huang returned as CEO
+  - Asia stocks hit three-week low as Nvidia, Oracle add to AI worries - Reuters
+  - With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters
 - recent_evidence:
-  - MarketWatch Breaking News | 2026-12-14T12:07:00+00:00 | The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.
-  - MarketWatch Breaking News | 2026-12-14T11:15:00+00:00 | Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on
-  - NYT Business | 2026-12-14T11:00:13+00:00 | How a Tiny Chip Became America’s Biggest Weapon
+  - Reuters Markets via Google News RSS | 2026-12-15T09:26:53+00:00 | Asia stocks hit three-week low as Nvidia, Oracle add to AI worries - Reuters
+  - CNBC Top News | 2026-12-15T09:10:31+00:00 | Nvidia shares erase all gains since Jensen Huang returned as CEO
+  - Financial Times World | 2026-12-15T06:30:07+00:00 | The rise of the chip-dollar
 - confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors`
 - next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors`
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors`
@@ -44,10 +44,10 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 
 ## 3. FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
 
-- keyword `fomc` / publish `2026-12-14` / verdict `approve` / quality `pass`
+- keyword `fomc` / publish `2026-12-15` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (5개), 거시 해설형 글로 전환 가치 높음
+- why_now: 공식 소스 기반 확인 가능, 거시 해설형 글로 전환 가치 높음
 - sample_headlines:
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting

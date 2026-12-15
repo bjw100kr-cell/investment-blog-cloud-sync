@@ -113,11 +113,11 @@
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-    "UK launches inquiry into stablecoins, digital pound and tokenization",
-    "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-    "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-    "Worst December in 13 years? Three things to know in Bitcoin this week"
+    "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+    "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+    "Here’s what happened in crypto today",
+    "Bitcoin slumps to $44k as AI, rate jitters batter crypto appetite",
+    "Bitcoin drops over 4%, back below $46k as rates, security jitters persist"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
@@ -180,9 +180,9 @@
     "closing_example": "다만 코인 시장은 같은 재료라도 해석이 빠르게 뒤집히는 편입니다. 그래서 강세 논리만 보지 말고, 유동성이 약해질 때 어떤 신호가 먼저 나오는지도 함께 체크하는 편이 안전합니다."
   },
   "score_breakdown": {
-    "total_score": 85.0,
-    "search_score": 28,
-    "timeliness_score": 18,
+    "total_score": 79.0,
+    "search_score": 23,
+    "timeliness_score": 15,
     "explanatory_score": 18,
     "monetization_score": 15,
     "risk_score": 3

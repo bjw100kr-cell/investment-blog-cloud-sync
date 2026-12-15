@@ -13,8 +13,8 @@
 
 - keyword: `bitcoin`
 - brand_lane: `crypto` (코인)
-- publish_date: `2026-12-15`
-- priority_score: `124.0`
+- publish_date: `2026-12-16`
+- priority_score: `118.0`
 - review_verdict: `approve`
 - freshness_status: `fresh`
 - quality_status: `pass`
@@ -31,8 +31,8 @@
 
 - keyword: `ai_semiconductors`
 - brand_lane: `us-stocks` (미국주식)
-- publish_date: `2026-12-16`
-- priority_score: `119.0`
+- publish_date: `2026-12-17`
+- priority_score: `108.0`
 - review_verdict: `approve`
 - freshness_status: `fresh`
 - quality_status: `pass`
@@ -49,8 +49,8 @@
 
 - keyword: `fomc`
 - brand_lane: `macro` (거시경제)
-- publish_date: `2026-12-14`
-- priority_score: `137.0`
+- publish_date: `2026-12-15`
+- priority_score: `128.0`
 - review_verdict: `approve`
 - freshness_status: `aging`
 - quality_status: `pass`
