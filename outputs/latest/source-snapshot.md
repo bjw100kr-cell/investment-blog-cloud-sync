@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-15T09:59:50.162105+00:00`
+- 생성 시각: `2026-12-15T19:10:45.125185+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -25,94 +25,131 @@
 
 ## 유튜브 transcript 포인트
 
+- `무역킹 Trade King YouTube` / A Company with 0 Employees, The One Thing They Won't Hand Over to AI
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=eAMqmATQreQ! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+- `무역킹 Trade King YouTube` / The Real Reason Microsoft Is Considering Japan Over Busan… Where Future AI Investment Is Heading
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=qQFGAQIX3Cs! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / 3. The PayPal Mafia has taken control of the AI era
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ABOexHWUD3s! This is most likely caused by:
 
-Request to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / Limited Edition of 200, Trading King GAL51 Hoodie Release (30% off NBEA hats)
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=RHHa5zloRpc! This is most likely caused by:
 
-Request to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / Only 14% More With a Degree... The Expiration Date for Degrees Has Passed
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=CIVbIX7-g5c! This is most likely caused by:
 
-Request to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / From Fridges and Planes to Crypto, Everything’s Been Hacked: The Hacking War [Binge Watch]
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=_b3CxAalVFA! This is most likely caused by:
 
-Request to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / If Europe is Opening Up to Tesla FSD, Why Is South Korea Still Blocking It?
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=4HToPp07F6g! This is most likely caused by:
-
-Request to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8
-
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / 9. If followers of John the Baptist still exist (Sunday School: The Antichrist)
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=B1fC08IU_fc! This is most likely caused by:
-
-Request to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 
 ## 상위 키워드
 
-- `bitcoin`: score 21, source_count 3, sources Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
-- `fomc`: score 20, source_count 1, sources Federal Reserve Monetary Policy Press
-- `china`: score 17, source_count 4, sources CNBC Top News, Financial Times Home, Financial Times World, NYT Business
-- `ai_semiconductors`: score 12, source_count 3, sources CNBC Top News, Financial Times World, Reuters Markets via Google News RSS
-- `ethereum`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
-- `cpi`: score 6, source_count 2, sources CNBC Top News, Reuters Markets via Google News RSS
-- `treasury_yields`: score 6, source_count 2, sources CNBC Top News, Financial Times Home
-- `oil`: score 5, source_count 2, sources Financial Times YouTube, Reuters Markets via Google News RSS
-- `us_index_flow`: score 5, source_count 2, sources MarketWatch Breaking News, Reuters Markets via Google News RSS
-- `us_big_tech`: score 3, source_count 1, sources 무역킹 Trade King YouTube
+- `bitcoin`: score 27, source_count 3, sources Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
+- `fomc`: score 26, source_count 3, sources CNBC Top News, Cointelegraph, Federal Reserve Monetary Policy Press
+- `china`: score 14, source_count 4, sources Financial Times Home, Financial Times World, NYT Business, Reuters Markets via Google News RSS
+- `ai_semiconductors`: score 13, source_count 5, sources CNBC Top News, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `us_big_tech`: score 11, source_count 3, sources Financial Times Home, NYT Business, 무역킹 Trade King YouTube
+- `oil`: score 8, source_count 3, sources Financial Times Home, Financial Times YouTube, Reuters Markets via Google News RSS
+- `cpi`: score 6, source_count 1, sources CNBC Top News
+- `us_index_flow`: score 6, source_count 1, sources Reuters Markets via Google News RSS
+- `treasury_yields`: score 3, source_count 1, sources Reuters Markets via Google News RSS
+- `tariffs_trade`: score 2, source_count 1, sources Financial Times YouTube
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 21, headlines 7
-  - Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK
-  - Bitcoin falls below $45K as tech sell-off spreads to Asia
+- `bitcoin`: score 27, headlines 9
+  - US producer prices fall less than expected as Bitcoin slides to $44K
+  - Google Cloud shuts down blockchain node services amid institutional push
   - Here’s what happened in crypto today
-- `fomc`: score 20, headlines 4
+- `fomc`: score 26, headlines 6
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `china`: score 17, headlines 6
-  - G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further
-  - Chinese borrowing costs sink to record lows as investors bet on deflation
-  - China’s investment on course for biggest annual drop
-- `ai_semiconductors`: score 12, headlines 4
-  - Nvidia shares erase all gains since Jensen Huang returned as CEO
-  - Asia stocks hit three-week low as Nvidia, Oracle add to AI worries - Reuters
-  - With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters
-- `cpi`: score 6, headlines 2
-  - Treasury yields steady as traders brace for wholesale inflation data
-  - Gold prices climb with US inflation data in focus - Reuters
-- `ethereum`: score 6, headlines 2
-  - ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
-  - GameSquare sells 97% of Ethereum holdings, raising $19.3M
-- `treasury_yields`: score 6, headlines 2
-  - Treasury yields steady as traders brace for wholesale inflation data
-  - Chinese borrowing costs sink to record lows as investors bet on deflation
-- `oil`: score 5, headlines 2
-  - Oil little changed on surplus concerns, even as Saudi Arabia cuts output - Reuters
+- `china`: score 14, headlines 5
+  - G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi
+  - Trump-Xi bonhomie conceals deep US-China tensions
+  - Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters
+- `ai_semiconductors`: score 13, headlines 5
+  - AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million
+  - Nvidia gives Amazon ‘buy now, pay later’ deal on chips
+  - Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters
+- `us_big_tech`: score 11, headlines 4
+  - Nvidia gives Amazon ‘buy now, pay later’ deal on chips
+  - The Real Reason Microsoft Is Considering Japan Over Busan… Where Future AI Investment Is Heading
+  - If Europe is Opening Up to Tesla FSD, Why Is South Korea Still Blocking It?
+- `oil`: score 8, headlines 3
+  - BP to shrink oil output in chief O’Neill’s strategy overhaul
+  - Oil prices fall to four-month low as demand worries outweigh threats - Reuters
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
-- `us_index_flow`: score 5, headlines 2
-  - Jefferies cuts 2027 S&P 500 target as market risks mount - Reuters
-  - Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead
-- `dollar`: score 3, headlines 1
-  - The rise of the chip-dollar
+- `cpi`: score 6, headlines 2
+  - New York Fed President Williams points to more rate hikes, cites AI's impact
+  - Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%
+- `us_index_flow`: score 6, headlines 2
+  - S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises - Reuters
+  - J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters
+- `treasury_yields`: score 3, headlines 1
+  - Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips - Reuters
+- `tariffs_trade`: score 2, headlines 1
+  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
