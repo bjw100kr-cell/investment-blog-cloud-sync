@@ -1,18 +1,18 @@
 # 성장 전략 리포트
 
-- 생성 시각: `2026-12-16T05:50:38.490872+00:00`
+- 생성 시각: `2026-12-16T11:31:14.806217+00:00`
 
 ## 지금 가장 먼저 밀 주제
 
-- `fomc`: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지 / 점수 91.0 / 수익화 15
-  - 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
-  - 근거 소스: Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
-- `bitcoin`: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트 / 점수 80.0 / 수익화 15
-  - 이유: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-  - 근거 소스: Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
-- `ai_semiconductors`: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지 / 점수 91.0 / 수익화 15
-  - 이유: 검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능, 실제 급상승 검색어 반영 (nvidia jensen huang)
-  - 근거 소스: CNBC Top News, Financial Times Home, Google Trends US, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `fomc`: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지 / 점수 94.0 / 수익화 15
+  - 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
+  - 근거 소스: CNBC Top News, Federal Reserve Monetary Policy Press, MarketWatch Breaking News, Reuters Markets via Google News RSS
+- `bitcoin`: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트 / 점수 87.0 / 수익화 15
+  - 이유: 복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+  - 근거 소스: CNBC Top News, Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
+- `ai_semiconductors`: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지 / 점수 86.0 / 수익화 15
+  - 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+  - 근거 소스: CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business
 
 ## 브랜드 레인 우선순위
 
@@ -27,11 +27,10 @@
 
 ## 무료 트렌드 수요 신호
 
-- `ai_semiconductors`: trend_count 1, traffic_sum 5000, regions US / 쿼리 nvidia jensen huang
 - `bitcoin`: trend_count 0, traffic_sum 0, regions  / 쿼리 
+- `ai_semiconductors`: trend_count 0, traffic_sum 0, regions  / 쿼리 
 - `fomc`: trend_count 0, traffic_sum 0, regions  / 쿼리 
 - `china`: trend_count 0, traffic_sum 0, regions  / 쿼리 
-- `us_index_flow`: trend_count 0, traffic_sum 0, regions  / 쿼리 
 
 ## 다음 7일 실행 포인트
 

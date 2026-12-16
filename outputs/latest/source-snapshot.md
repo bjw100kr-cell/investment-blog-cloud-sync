@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-16T05:50:38.490872+00:00`
+- 생성 시각: `2026-12-16T11:31:14.806217+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -29,7 +29,26 @@
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=-u-dA0pgWBs! This is most likely caused by:
 
-The video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+- `무역킹 Trade King YouTube` / 4. Peter Thiel's Palantir, AI Picks the Targets
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=dFbn_vmjXM4! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / A Company with 0 Employees, The One Thing They Won't Hand Over to AI
@@ -84,64 +103,56 @@ There are two things you can do to work around this:
 2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / Only 14% More With a Degree... The Expiration Date for Degrees Has Passed
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=CIVbIX7-g5c! This is most likely caused by:
-
-YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-- You have done too many requests and your IP has been blocked by YouTube
-- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
-
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
-
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 
 ## 상위 키워드
 
-- `ai_semiconductors`: score 77, source_count 6, sources CNBC Top News, Financial Times Home, Google Trends US, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `bitcoin`: score 27, source_count 3, sources Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
-- `fomc`: score 23, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
-- `china`: score 15, source_count 3, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
-- `us_index_flow`: score 9, source_count 1, sources Reuters Markets via Google News RSS
-- `us_big_tech`: score 8, source_count 2, sources NYT Business, 무역킹 Trade King YouTube
-- `ethereum`: score 3, source_count 1, sources Cointelegraph
-- `crypto_etf`: score 3, source_count 1, sources Cointelegraph
-- `dollar`: score 3, source_count 1, sources CNBC Top News
-- `treasury_yields`: score 3, source_count 1, sources Reuters Markets via Google News RSS
+- `bitcoin`: score 36, source_count 4, sources CNBC Top News, Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
+- `ai_semiconductors`: score 36, source_count 5, sources CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business
+- `fomc`: score 30, source_count 4, sources CNBC Top News, Federal Reserve Monetary Policy Press, MarketWatch Breaking News, Reuters Markets via Google News RSS
+- `china`: score 18, source_count 3, sources CNBC Top News, Financial Times Home, Financial Times World
+- `cpi`: score 15, source_count 3, sources CNBC Top News, Financial Times World, Reuters Markets via Google News RSS
+- `us_index_flow`: score 11, source_count 3, sources CNBC Top News, MarketWatch Breaking News, Reuters Markets via Google News RSS
+- `oil`: score 7, source_count 3, sources Financial Times YouTube, MarketWatch Breaking News, Reuters Markets via Google News RSS
+- `us_big_tech`: score 6, source_count 2, sources CNBC Top News, 무역킹 Trade King YouTube
+- `dollar`: score 6, source_count 1, sources Reuters Markets via Google News RSS
+- `treasury_yields`: score 5, source_count 2, sources MarketWatch Breaking News, Reuters Markets via Google News RSS
 
 ## 오늘의 글감 후보
 
-- `ai_semiconductors`: score 77, headlines 9
-  - nvidia jensen huang
+- `ai_semiconductors`: score 36, headlines 13
   - Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
-  - Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
-- `bitcoin`: score 27, headlines 9
-  - Crypto insurers could scrutinize post-quantum plans at next renewals
+  - Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
+  - Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading
+- `bitcoin`: score 36, headlines 12
+  - Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
+  - Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
   - Here’s what happened in crypto today
-  - Bitcoin dormant for 15 years moves at record pace: Galaxy
-- `fomc`: score 23, headlines 5
+- `fomc`: score 30, headlines 8
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `china`: score 15, headlines 5
-  - How should Europe deal with a mercantilist China?
-  - Bootleggers sell access to Anthropic’s Claude in China
-  - Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters
-- `us_index_flow`: score 9, headlines 3
+- `china`: score 18, headlines 6
+  - Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
+  - China says Trump and Xi agreed to ‘co-operate’ on chips
+  - What should Europe do about China?
+- `cpi`: score 15, headlines 5
+  - The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead
+  - Trump's handling of AI gets low marks from most voters, CNBC survey shows
+  - New York Fed President Williams points to more rate hikes, cites AI's impact
+- `us_index_flow`: score 11, headlines 4
+  - The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead
   - COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters
   - Oracle jumps but US stocks close down as energy shares weigh - Reuters
-  - J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters
-- `us_big_tech`: score 8, headlines 3
+- `oil`: score 7, headlines 3
+  - Oil rebounds slightly but remains near four-month lows - Reuters
+  - The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom
+  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
+- `dollar`: score 6, headlines 2
+  - Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters
+  - Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - Reuters
+- `us_big_tech`: score 6, headlines 2
+  - Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading
   - The Real Reason Microsoft Is Considering Japan Over Busan… Where Future AI Investment Is Heading
-  - If Europe is Opening Up to Tesla FSD, Why Is South Korea Still Blocking It?
-  - Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM
-- `crypto_etf`: score 3, headlines 1
-  - WisdomTree secures SEC relief for tokenized ETF shares
-- `dollar`: score 3, headlines 1
-  - Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs
-- `ethereum`: score 3, headlines 1
-  - Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says
-- `treasury_yields`: score 3, headlines 1
-  - Stocks fall with energy shares, US Treasury yields dip - Reuters
+- `treasury_yields`: score 5, headlines 2
+  - Treasury curve flattens, but economic message remains unclear - Reuters
+  - The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom
