@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-15T19:10:45.125185+00:00`
+- 생성 시각: `2026-12-16T05:50:38.490872+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -8,10 +8,10 @@
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `94.0`
-- 점수 구성: 검색성 26 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: CNBC Top News, Cointelegraph, Federal Reserve Monetary Policy Press
+- 총점: `91.0`
+- 점수 구성: 검색성 23 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 소스: Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
 - 제목 후보:
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유
@@ -27,16 +27,16 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
-  - US producer prices fall less than expected as Bitcoin slides to $44K
+  - Gold slips on Fed rate-hike bets - Reuters
 
 ## 2. bitcoin
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `85.0`
-- 점수 구성: 검색성 26 / 시의성 18 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 5
+- 총점: `80.0`
+- 점수 구성: 검색성 26 / 시의성 15 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 3
 - 추천 이유: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: BTCUSDT 24h change -2.63%; Fear/Greed 5: Extreme Fear zone
+- 코인 시장 신호: Fear/Greed 6: Extreme Fear zone
 - 소스: Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
@@ -49,20 +49,21 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
-  - US producer prices fall less than expected as Bitcoin slides to $44K
-  - Google Cloud shuts down blockchain node services amid institutional push
+  - Crypto insurers could scrutinize post-quantum plans at next renewals
   - Here’s what happened in crypto today
-  - AI listings could suck oxygen from crypto for 6 months: Bybit CEO
-  - Bitcoin tumbles to $45k as AI, rate jitters batter crypto appetite
+  - Bitcoin dormant for 15 years moves at record pace: Galaxy
+  - Bitcoin pinned below $45k amid little relief from rate hike jitters
+  - Bitcoin pares a chunk of losses, but remains under pressure amid AI, rate jitters
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `77.0`
-- 점수 구성: 검색성 17 / 시의성 21 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- 총점: `91.0`
+- 점수 구성: 검색성 30 / 시의성 21 / 설명가치 18 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
+- 추천 이유: 검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능, 실제 급상승 검색어 반영 (nvidia jensen huang)
+- 소스: CNBC Top News, Financial Times Home, Google Trends US, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- 트렌드 쿼리: nvidia jensen huang
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -74,20 +75,20 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
+  - nvidia jensen huang
+  - Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
+  - Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
   - AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million
-  - Nvidia gives Amazon ‘buy now, pay later’ deal on chips
-  - Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters
-  - Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts
-  - The U.S. Has the Chips but China Controls the Robots
+  - Bootleggers sell access to Anthropic’s Claude in China
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `76.0`
-- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: Financial Times Home, Financial Times World, NYT Business, Reuters Markets via Google News RSS
+- 총점: `75.0`
+- 점수 구성: 검색성 19 / 시의성 18 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -99,24 +100,24 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi
-  - Trump-Xi bonhomie conceals deep US-China tensions
+  - How should Europe deal with a mercantilist China?
+  - Bootleggers sell access to Anthropic’s Claude in China
   - Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters
-  - Trump-Xi bonhomie conceals deep US-China tensions
-  - The U.S. Has the Chips but China Controls the Robots
+  - How should Europe deal with a mercantilist China?
+  - Burnham searches for consensus on UK’s G20 plan for AI guardrails
 
-## 5. us_big_tech
+## 5. us_index_flow
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `65.0`
-- 점수 구성: 검색성 14 / 시의성 12 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
-- 소스: Financial Times Home, NYT Business, 무역킹 Trade King YouTube
+- 총점: `61.0`
+- 점수 구성: 검색성 10 / 시의성 11 / 설명가치 18 / 수익성 14 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
+- 소스: Reuters Markets via Google News RSS
 - 제목 후보:
-  - 미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자
-  - 미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자: 지금 시장이 반응하는 이유
-  - 미국 빅테크 주가가 흔들릴 때 확인할 것: 실적, 금리, AI 투자
+  - 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
+  - 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
+  - 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 - 글 구조:
   - 지금 이 섹터가 왜 움직이는가
   - 핵심 뉴스와 시장 반응
@@ -124,7 +125,6 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
-  - Nvidia gives Amazon ‘buy now, pay later’ deal on chips
-  - The Real Reason Microsoft Is Considering Japan Over Busan… Where Future AI Investment Is Heading
-  - If Europe is Opening Up to Tesla FSD, Why Is South Korea Still Blocking It?
-  - Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM
+  - COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters
+  - Oracle jumps but US stocks close down as energy shares weigh - Reuters
+  - J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters

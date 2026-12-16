@@ -1,12 +1,28 @@
 {
-  "generated_at": "2026-12-15T19:10:45.125185+00:00",
+  "generated_at": "2026-12-16T05:50:38.490872+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 4,
+    "matched_keyword_count": 5,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
+    {
+      "keyword": "ai_semiconductors",
+      "trend_count": 1,
+      "traffic_score_sum": 5000,
+      "max_approx_traffic": 5000,
+      "trend_queries": [
+        "nvidia jensen huang"
+      ],
+      "regions": [
+        "US"
+      ],
+      "demand_signal_score": 5200,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
+    },
     {
       "keyword": "bitcoin",
       "trend_count": 0,
@@ -26,9 +42,9 @@
         "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
-        "US producer prices fall less than expected as Bitcoin slides to $44K",
-        "Google Cloud shuts down blockchain node services amid institutional push",
-        "Here’s what happened in crypto today"
+        "Crypto insurers could scrutinize post-quantum plans at next renewals",
+        "Here’s what happened in crypto today",
+        "Bitcoin dormant for 15 years moves at record pace: Galaxy"
       ]
     },
     {
@@ -38,16 +54,15 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3800,
+      "demand_signal_score": 3500,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 26,
-      "source_count": 3,
+      "source_snapshot_score": 23,
+      "source_count": 2,
       "source_names": [
-        "CNBC Top News",
-        "Cointelegraph",
-        "Federal Reserve Monetary Policy Press"
+        "Federal Reserve Monetary Policy Press",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
@@ -62,48 +77,43 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2600,
+      "demand_signal_score": 2700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 14,
-      "source_count": 4,
+      "source_snapshot_score": 15,
+      "source_count": 3,
       "source_names": [
         "Financial Times Home",
         "Financial Times World",
-        "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
-        "Trump-Xi bonhomie conceals deep US-China tensions",
+        "How should Europe deal with a mercantilist China?",
+        "Bootleggers sell access to Anthropic’s Claude in China",
         "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters"
       ]
     },
     {
-      "keyword": "ai_semiconductors",
+      "keyword": "us_index_flow",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2500,
+      "demand_signal_score": 2100,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 13,
-      "source_count": 5,
+      "source_snapshot_score": 9,
+      "source_count": 1,
       "source_names": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "MarketWatch Breaking News",
-        "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-        "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
-        "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters"
+        "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
+        "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
+        "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters"
       ]
     }
   ],
