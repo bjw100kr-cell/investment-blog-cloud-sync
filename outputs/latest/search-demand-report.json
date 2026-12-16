@@ -1,12 +1,28 @@
 {
-  "generated_at": "2026-12-16T11:31:14.806217+00:00",
+  "generated_at": "2026-12-16T20:58:23.799932+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 4,
     "unmatched_market_trend_count": 0,
-    "weak_trend_fallback_count": 4
+    "weak_trend_fallback_count": 3
   },
   "ranked_keyword_demand": [
+    {
+      "keyword": "ai_semiconductors",
+      "trend_count": 1,
+      "traffic_score_sum": 10000,
+      "max_approx_traffic": 10000,
+      "trend_queries": [
+        "jensen huang nvidia stock"
+      ],
+      "regions": [
+        "US"
+      ],
+      "demand_signal_score": 10200,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
+    },
     {
       "keyword": "bitcoin",
       "trend_count": 0,
@@ -14,48 +30,22 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4800,
+      "demand_signal_score": 5300,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 36,
+      "source_snapshot_score": 41,
       "source_count": 4,
       "source_names": [
         "CNBC Top News",
         "Cointelegraph",
         "Investing.com Crypto News",
-        "무역킹 Trade King YouTube"
+        "MarketWatch Breaking News"
       ],
       "sample_titles": [
-        "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-        "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-        "Here’s what happened in crypto today"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 4800,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 36,
-      "source_count": 5,
-      "source_names": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "Financial Times World",
-        "MarketWatch Breaking News",
-        "NYT Business"
-      ],
-      "sample_titles": [
-        "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading"
+        "Drift Foundation says recovery efforts will continue despite Velocity closure",
+        "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax"
       ]
     },
     {
@@ -65,16 +55,15 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4200,
+      "demand_signal_score": 4100,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 30,
-      "source_count": 4,
+      "source_snapshot_score": 29,
+      "source_count": 3,
       "source_names": [
-        "CNBC Top News",
         "Federal Reserve Monetary Policy Press",
-        "MarketWatch Breaking News",
+        "Financial Times Home",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
@@ -84,27 +73,28 @@
       ]
     },
     {
-      "keyword": "china",
+      "keyword": "treasury_yields",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3000,
+      "demand_signal_score": 2300,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 18,
-      "source_count": 3,
+      "source_snapshot_score": 11,
+      "source_count": 4,
       "source_names": [
         "CNBC Top News",
         "Financial Times Home",
-        "Financial Times World"
+        "Financial Times World",
+        "MarketWatch Breaking News"
       ],
       "sample_titles": [
-        "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "China says Trump and Xi agreed to ‘co-operate’ on chips",
-        "What should Europe do about China?"
+        "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "Alleged conman inserted himself into US-Iran talks",
+        "Bond-market warnings about an economic slowdown are growing louder by the day"
       ]
     }
   ],

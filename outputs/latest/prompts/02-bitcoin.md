@@ -111,14 +111,14 @@
     "CNBC Top News",
     "Cointelegraph",
     "Investing.com Crypto News",
-    "무역킹 Trade King YouTube"
+    "MarketWatch Breaking News"
   ],
   "reference_headlines": [
-    "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-    "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-    "Here’s what happened in crypto today",
-    "Crypto insurers could scrutinize post-quantum plans at next renewals",
-    "Trump made a fortune in crypto. Now billions in family wealth are evaporating"
+    "Drift Foundation says recovery efforts will continue despite Velocity closure",
+    "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+    "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+    "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+    "Here’s what happened in crypto today"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
@@ -181,10 +181,10 @@
     "closing_example": "다만 코인 시장은 같은 재료라도 해석이 빠르게 뒤집히는 편입니다. 그래서 강세 논리만 보지 말고, 유동성이 약해질 때 어떤 신호가 먼저 나오는지도 함께 체크하는 편이 안전합니다."
   },
   "score_breakdown": {
-    "total_score": 87.0,
-    "search_score": 26,
+    "total_score": 88.0,
+    "search_score": 28,
     "timeliness_score": 20,
-    "explanatory_score": 18,
+    "explanatory_score": 17,
     "monetization_score": 15,
     "risk_score": 3
   },

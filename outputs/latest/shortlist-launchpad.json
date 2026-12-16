@@ -1,8 +1,63 @@
 {
   "item_count": 3,
-  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
-  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
+  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc bitcoin",
   "cards": [
+    {
+      "keyword": "fomc",
+      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
+      "publish_date": "2026-12-16",
+      "review_verdict": "approve",
+      "quality_status": "pass",
+      "ready_now": true,
+      "hero_image_selected": true,
+      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음",
+      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
+      "sample_headlines": [
+        "Federal Reserve issues FOMC statement",
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
+      ],
+      "recent_evidence": [
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_iso": "2026-12-09T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_iso": "2026-12-09T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+          "published_iso": "2026-10-28T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "source_type": "rss"
+        }
+      ],
+      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/01-fomc.md",
+      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/01-fomc-%EC%9D%B4%ED%9B%84-%EC%8B%9C%EC%9E%A5-%ED%95%B4%EC%84%A4.html",
+      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
+      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+      "followup_commands": [
+        "python3 scripts/build_platform_publish_plan.py",
+        "python3 scripts/upload_blogger_drafts.py",
+        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
+      ],
+      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc",
+      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc --apply",
+      "hard_blocking_checks": []
+    },
     {
       "keyword": "bitcoin",
       "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
@@ -14,33 +69,33 @@
       "reason": "복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-        "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-        "Here’s what happened in crypto today"
+        "Drift Foundation says recovery efforts will continue despite Velocity closure",
+        "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax"
       ],
       "recent_evidence": [
         {
-          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
           "source_name": "Cointelegraph",
-          "published": "Wed, 16 Dec 2026 10:05:34 +0000",
-          "published_iso": "2026-12-16T10:05:34+00:00",
-          "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Wed, 16 Dec 2026 18:54:11 +0000",
+          "published_iso": "2026-12-16T18:54:11+00:00",
+          "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         },
         {
-          "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-          "source_name": "Cointelegraph",
-          "published": "Wed, 16 Dec 2026 08:43:09 +0000",
-          "published_iso": "2026-12-16T08:43:09+00:00",
-          "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+          "source_name": "MarketWatch Breaking News",
+          "published": "Wed, 16 Dec 2026 18:30:00 GMT",
+          "published_iso": "2026-12-16T18:30:00+00:00",
+          "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
           "source_type": "rss"
         },
         {
-          "title": "Bitcoin slides to $43k amid little relief from rate hike jitters",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-12-16 10:30:52",
-          "published_iso": "2026-12-16 10:30:52",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
+          "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+          "source_name": "Cointelegraph",
+          "published": "Wed, 16 Dec 2026 16:24:15 +0000",
+          "published_iso": "2026-12-16T16:24:15+00:00",
+          "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         }
       ],
@@ -66,36 +121,36 @@
       "quality_status": "pass",
       "ready_now": true,
       "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능",
+      "reason": "검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능, 실제 급상승 검색어 반영 (jensen huang nvidia stock)",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading"
+        "jensen huang nvidia stock",
+        "Options Action: A massive trade just happened in Anthropic",
+        "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia"
       ],
       "recent_evidence": [
         {
-          "title": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
-          "source_name": "Financial Times World",
-          "published": "Wed, 16 Dec 2026 11:02:44 GMT",
-          "published_iso": "2026-12-16T11:02:44+00:00",
-          "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
+          "title": "Options Action: A massive trade just happened in Anthropic",
+          "source_name": "CNBC Top News",
+          "published": "Wed, 16 Dec 2026 20:56:25 GMT",
+          "published_iso": "2026-12-16T20:56:25+00:00",
+          "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
           "source_type": "rss"
         },
         {
-          "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
-          "source_name": "MarketWatch Breaking News",
-          "published": "Wed, 16 Dec 2026 10:49:00 GMT",
-          "published_iso": "2026-12-16T10:49:00+00:00",
-          "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+          "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+          "source_name": "Financial Times Home",
+          "published": "Wed, 16 Dec 2026 19:06:40 GMT",
+          "published_iso": "2026-12-16T19:06:40+00:00",
+          "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
           "source_type": "rss"
         },
         {
-          "title": "How Nvidia’s Chips Transformed A.I. Technology",
-          "source_name": "NYT Business",
-          "published": "Wed, 16 Dec 2026 10:06:29 +0000",
-          "published_iso": "2026-12-16T10:06:29+00:00",
-          "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+          "title": "Nvidia executive takes on duties of employee Huang had affair with",
+          "source_name": "Financial Times Home",
+          "published": "Wed, 16 Dec 2026 17:23:10 GMT",
+          "published_iso": "2026-12-16T17:23:10+00:00",
+          "link": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
           "source_type": "rss"
         }
       ],
@@ -111,61 +166,6 @@
       ],
       "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors",
       "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors --apply",
-      "hard_blocking_checks": []
-    },
-    {
-      "keyword": "china",
-      "title": "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유",
-      "publish_date": "2026-12-19",
-      "review_verdict": "approve",
-      "quality_status": "pass",
-      "ready_now": true,
-      "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
-      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
-      "sample_headlines": [
-        "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "China says Trump and Xi agreed to ‘co-operate’ on chips",
-        "What should Europe do about China?"
-      ],
-      "recent_evidence": [
-        {
-          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-          "source_name": "CNBC Top News",
-          "published": "Wed, 16 Dec 2026 07:58:06 GMT",
-          "published_iso": "2026-12-16T07:58:06+00:00",
-          "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
-          "source_name": "Financial Times Home",
-          "published": "Wed, 16 Dec 2026 07:12:40 GMT",
-          "published_iso": "2026-12-16T07:12:40+00:00",
-          "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
-          "source_type": "rss"
-        },
-        {
-          "title": "What should Europe do about China?",
-          "source_name": "Financial Times Home",
-          "published": "Wed, 16 Dec 2026 05:00:25 GMT",
-          "published_iso": "2026-12-16T05:00:25+00:00",
-          "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
-          "source_type": "rss"
-        }
-      ],
-      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/04-china.md",
-      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/04-%EC%A4%91%EA%B5%AD-%EB%B3%80%EC%88%98%EC%99%80-%EC%8B%9C%EC%9E%A5-%EC%98%81%ED%96%A5-%ED%95%B4%EC%84%A4.html",
-      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china",
-      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
-      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china",
-      "followup_commands": [
-        "python3 scripts/build_platform_publish_plan.py",
-        "python3 scripts/upload_blogger_drafts.py",
-        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
-      ],
-      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword china",
-      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword china --apply",
       "hard_blocking_checks": []
     }
   ]
