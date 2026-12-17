@@ -1,34 +1,27 @@
 {
-  "generated_at": "2026-12-17T05:25:09.430005+00:00",
+  "generated_at": "2026-12-17T17:51:58.634751+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 4,
+    "matched_keyword_count": 5,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
     {
-      "keyword": "bitcoin",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 5400,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 42,
-      "source_count": 2,
-      "source_names": [
-        "Cointelegraph",
-        "Investing.com Crypto News"
+      "keyword": "us_big_tech",
+      "trend_count": 1,
+      "traffic_score_sum": 200,
+      "max_approx_traffic": 200,
+      "trend_queries": [
+        "buffalo bills dell pettus signing"
       ],
-      "sample_titles": [
-        "Robinhood joins crypto firms seeking US national bank charters",
-        "Here’s what happened in crypto today",
-        "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist"
-      ]
+      "regions": [
+        "US"
+      ],
+      "demand_signal_score": 400,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
     },
     {
       "keyword": "fomc",
@@ -42,11 +35,10 @@
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
       "source_snapshot_score": 29,
-      "source_count": 4,
+      "source_count": 3,
       "source_names": [
         "CNBC Top News",
         "Federal Reserve Monetary Policy Press",
-        "Financial Times Home",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
@@ -62,45 +54,72 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2600,
+      "demand_signal_score": 4000,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 14,
-      "source_count": 4,
+      "source_snapshot_score": 28,
+      "source_count": 5,
       "source_names": [
-        "CNBC Top News",
         "Financial Times Home",
         "Financial Times World",
-        "MarketWatch Breaking News"
+        "MarketWatch Breaking News",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-        "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
-        "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal"
+        "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+        "Can Nvidia remain the central bank of AI?",
+        "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal"
       ]
     },
     {
-      "keyword": "china",
+      "keyword": "bitcoin",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2100,
+      "demand_signal_score": 3300,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 9,
+      "source_snapshot_score": 21,
       "source_count": 2,
       "source_names": [
-        "CNBC Top News",
-        "Financial Times Home"
+        "Cointelegraph",
+        "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-        "Beyond the hype: The race to bring robots into everyday life in Asia",
-        "Engineering nature China-style"
+        "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+        "Crypto lobby resets Washington strategy as Democrats take Congress",
+        "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis"
+      ]
+    },
+    {
+      "keyword": "cpi",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2500,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 13,
+      "source_count": 5,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times Home",
+        "Financial Times World",
+        "MarketWatch Breaking News",
+        "NYT Business"
+      ],
+      "sample_titles": [
+        "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "ECB raises interest rates a quarter point to 2.75%",
+        "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
       ]
     }
   ],

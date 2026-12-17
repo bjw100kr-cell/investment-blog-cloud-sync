@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-17T05:25:09.430005+00:00`
+- 생성 시각: `2026-12-17T17:51:58.634751+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -10,8 +10,8 @@
 - 브랜드 레인: `macro` (거시경제)
 - 총점: `94.0`
 - 점수 구성: 검색성 26 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
-- 소스: CNBC Top News, Federal Reserve Monetary Policy Press, Financial Times Home, Reuters Markets via Google News RSS
+- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
+- 소스: CNBC Top News, Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
 - 제목 후보:
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유
@@ -27,16 +27,16 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
-  - Europe’s major central banks poised to follow the Fed with year-end rate hikes
+  - Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
 
 ## 2. bitcoin
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `81.0`
-- 점수 구성: 검색성 27 / 시의성 16 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 3 / 코인시장신호 3
+- 총점: `77.0`
+- 점수 구성: 검색성 21 / 시의성 16 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 5
 - 추천 이유: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: Fear/Greed 8: Extreme Fear zone
+- 코인 시장 신호: BTCUSDT 24h change 7.58%; Fear/Greed 8: Extreme Fear zone
 - 소스: Cointelegraph, Investing.com Crypto News
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
@@ -49,20 +49,20 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
-  - Robinhood joins crypto firms seeking US national bank charters
+  - Bitcoin holds above $45K as tech stocks rally, ECB raises rates
+  - Crypto lobby resets Washington strategy as Democrats take Congress
+  - Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis
   - Here’s what happened in crypto today
-  - Bitcoin mining could make a comeback as AI economics shift: Schwab strategist
-  - Commodity markets split on 24/7 trading as crypto platforms gain ground
-  - Drift Foundation says recovery efforts will continue despite Velocity closure
+  - Crypto ETFs face uncertain 2027 recovery after billions in US outflows
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `77.0`
-- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News
+- 총점: `86.0`
+- 점수 구성: 검색성 26 / 시의성 21 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -74,20 +74,20 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
-  - Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan
-  - Anthropic data centre partner pays steep borrowing cost on $5bn debt sale
-  - Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal
-  - Nvidia’s stock edges higher, but the company’s challenges are mounting
+  - Nasdaq soars as traders pivot back into AI stocks in late-year rally
   - Can Nvidia remain the central bank of AI?
+  - Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal
+  - S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters
+  - Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate - Reuters
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `62.0`
-- 점수 구성: 검색성 12 / 시의성 13 / 설명가치 17 / 수익성 13 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home
+- 총점: `44.0`
+- 점수 구성: 검색성 3 / 시의성 5 / 설명가치 17 / 수익성 12 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 섹터/세계 흐름 연결 해설 가능
+- 소스: NYT Business
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -99,22 +99,20 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - Senate passes bill banning Chinese automakers in U.S. through at least 2042
-  - Beyond the hype: The race to bring robots into everyday life in Asia
-  - Engineering nature China-style
+  - Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang
 
-## 5. oil
+## 5. cpi
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `61.0`
-- 점수 구성: 검색성 12 / 시의성 12 / 설명가치 18 / 수익성 14 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: Cointelegraph, Financial Times Home, Financial Times YouTube
+- 총점: `79.0`
+- 점수 구성: 검색성 17 / 시의성 21 / 설명가치 18 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (5개), 거시 해설형 글로 전환 가치 높음
+- 소스: CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business
 - 제목 후보:
-  - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지
-  - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지: 지금 시장이 반응하는 이유
-  - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지
+  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유
+  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유: 지금 시장이 반응하는 이유
+  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유: 주식·코인 흐름 함께 보기
 - 글 구조:
   - 왜 지금 이 이슈가 중요한가
   - 실제로 발표되거나 벌어진 일
@@ -122,6 +120,8 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - Commodity markets split on 24/7 trading as crypto platforms gain ground
-  - Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade
-  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
+  - Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
+  - ECB raises interest rates a quarter point to 2.75%
+  - AI boom is driving up the cost of critical U.S. imports at the fastest pace on record
+  - ECB raises interest rates a quarter point to 2.75%
+  - European Central Bank Raises Rates for Third Time This Year
