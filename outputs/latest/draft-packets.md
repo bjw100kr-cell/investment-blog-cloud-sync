@@ -1,11 +1,11 @@
 # 초안 생성 패킷
 
-- 생성 시각: `2026-12-16T20:58:23.799932+00:00`
+- 생성 시각: `2026-12-17T05:25:09.430005+00:00`
 
 ## 1. fomc
 
 - 추천 제목: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
-- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
+- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
 - 점수: 94.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
@@ -70,13 +70,13 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
-  - Top Fed official warns of threat to financial stability from AI boom
+  - Europe’s major central banks poised to follow the Fed with year-end rate hikes
 
 ## 2. bitcoin
 
 - 추천 제목: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
-- 각도: 복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 점수: 88.0
+- 각도: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 점수: 81.0
 - 톤 목표: 흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -136,17 +136,17 @@
 - CTA: 비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Drift Foundation says recovery efforts will continue despite Velocity closure
-  - Gemini seeks $50M debt raise, flags potential Bitcoin sales
-  - Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax
-  - Bitcoin sinks below $43K as investors pull $780M from ETFs
+  - Robinhood joins crypto firms seeking US national bank charters
   - Here’s what happened in crypto today
+  - Bitcoin mining could make a comeback as AI economics shift: Schwab strategist
+  - Commodity markets split on 24/7 trading as crypto platforms gain ground
+  - Drift Foundation says recovery efforts will continue despite Velocity closure
 
 ## 3. ai_semiconductors
 
 - 추천 제목: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
-- 각도: 검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능, 실제 급상승 검색어 반영 (jensen huang nvidia stock)
-- 점수: 91.0
+- 각도: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 77.0
 - 톤 목표: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
 - 편집 패턴: search_explainer
 - 대체 제목:
@@ -206,17 +206,17 @@
 - CTA: 반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - jensen huang nvidia stock
-  - Options Action: A massive trade just happened in Anthropic
-  - Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia
+  - Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan
+  - Anthropic data centre partner pays steep borrowing cost on $5bn debt sale
   - Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal
-  - Nvidia executive takes on duties of employee Huang had affair with
+  - Nvidia’s stock edges higher, but the company’s challenges are mounting
+  - Can Nvidia remain the central bank of AI?
 
 ## 4. china
 
 - 추천 제목: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
 - 각도: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 54.0
+- 점수: 62.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -276,5 +276,6 @@
 - CTA: 이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Bitcoin sinks below $43K as investors pull $780M from ETFs
-  - China Fends Off Another Push to Curb Its Cheap Exports
+  - Senate passes bill banning Chinese automakers in U.S. through at least 2042
+  - Beyond the hype: The race to bring robots into everyday life in Asia
+  - Engineering nature China-style

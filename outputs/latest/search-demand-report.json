@@ -1,28 +1,12 @@
 {
-  "generated_at": "2026-12-16T20:58:23.799932+00:00",
+  "generated_at": "2026-12-17T05:25:09.430005+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 4,
     "unmatched_market_trend_count": 0,
-    "weak_trend_fallback_count": 3
+    "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
-    {
-      "keyword": "ai_semiconductors",
-      "trend_count": 1,
-      "traffic_score_sum": 10000,
-      "max_approx_traffic": 10000,
-      "trend_queries": [
-        "jensen huang nvidia stock"
-      ],
-      "regions": [
-        "US"
-      ],
-      "demand_signal_score": 10200,
-      "fallback_source": "trend_match",
-      "confidence": "high",
-      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
-    },
     {
       "keyword": "bitcoin",
       "trend_count": 0,
@@ -30,22 +14,20 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 5300,
+      "demand_signal_score": 5400,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 41,
-      "source_count": 4,
+      "source_snapshot_score": 42,
+      "source_count": 2,
       "source_names": [
-        "CNBC Top News",
         "Cointelegraph",
-        "Investing.com Crypto News",
-        "MarketWatch Breaking News"
+        "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Drift Foundation says recovery efforts will continue despite Velocity closure",
-        "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax"
+        "Robinhood joins crypto firms seeking US national bank charters",
+        "Here’s what happened in crypto today",
+        "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist"
       ]
     },
     {
@@ -60,8 +42,9 @@
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
       "source_snapshot_score": 29,
-      "source_count": 3,
+      "source_count": 4,
       "source_names": [
+        "CNBC Top News",
         "Federal Reserve Monetary Policy Press",
         "Financial Times Home",
         "Reuters Markets via Google News RSS"
@@ -73,17 +56,17 @@
       ]
     },
     {
-      "keyword": "treasury_yields",
+      "keyword": "ai_semiconductors",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2300,
+      "demand_signal_score": 2600,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 11,
+      "source_snapshot_score": 14,
       "source_count": 4,
       "source_names": [
         "CNBC Top News",
@@ -92,9 +75,32 @@
         "MarketWatch Breaking News"
       ],
       "sample_titles": [
-        "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "Alleged conman inserted himself into US-Iran talks",
-        "Bond-market warnings about an economic slowdown are growing louder by the day"
+        "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+        "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+        "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal"
+      ]
+    },
+    {
+      "keyword": "china",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2100,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 9,
+      "source_count": 2,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times Home"
+      ],
+      "sample_titles": [
+        "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+        "Beyond the hype: The race to bring robots into everyday life in Asia",
+        "Engineering nature China-style"
       ]
     }
   ],
