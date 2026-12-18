@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:51:02.532012+00:00",
+  "generated_at": "2026-12-18T17:37:26.516965+00:00",
   "topic_mix_policy": {
     "identity_statement": "블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.",
     "top_brief_diversity_key": "brand_lane",
@@ -45,7 +45,7 @@
         "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유",
         "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 주식·코인 흐름 함께 보기"
       ],
-      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음",
+      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음",
       "outline": [
         "왜 지금 이 이슈가 중요한가",
         "실제로 발표되거나 벌어진 일",
@@ -58,18 +58,20 @@
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
         "Federal Reserve issues FOMC statement",
-        "Gold set for second weekly fall as Fed rate concerns loom - Reuters"
+        "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?"
       ],
       "reference_takeaways": [],
       "source_names": [
+        "CNBC Top News",
         "Federal Reserve Monetary Policy Press",
+        "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "trend_queries": [],
       "trend_regions": [],
       "fallback_source": "mapped_candidate",
-      "demand_signal_score": 4100,
-      "search_score": 24,
+      "demand_signal_score": 4300,
+      "search_score": 26,
       "timeliness_score": 25,
       "explanatory_score": 20,
       "monetization_score": 15,
@@ -79,7 +81,7 @@
       "crypto_market_signal_bonus": 0,
       "crypto_market_sentiment": "",
       "crypto_market_signal_notes": [],
-      "total_score": 92.0,
+      "total_score": 94.0,
       "format": "macro_explainer"
     },
     {
@@ -91,7 +93,7 @@
         "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유",
         "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트"
       ],
-      "reason": "복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "reason": "복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
       "outline": [
         "오늘 코인 시장 핵심 변화",
         "가격이 아니라 구조상 중요한 포인트",
@@ -100,46 +102,47 @@
         "내일 확인할 체크포인트"
       ],
       "sample_headlines": [
-        "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-        "Coinbase joins OKX in offering retail perpetual futures in Australia",
-        "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-        "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-        "Here’s what happened in crypto today"
+        "Here’s what happened in crypto today",
+        "Bitget secures Dubai license for spot and margin crypto trading",
+        "OKX credits regulated derivatives for its European volume surge",
+        "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+        "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K"
       ],
       "reference_takeaways": [],
       "source_names": [
         "Cointelegraph",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "Reuters Markets via Google News RSS"
       ],
       "trend_queries": [],
       "trend_regions": [],
       "fallback_source": "mapped_candidate",
-      "demand_signal_score": 3300,
-      "search_score": 21,
-      "timeliness_score": 16,
+      "demand_signal_score": 3900,
+      "search_score": 26,
+      "timeliness_score": 18,
       "explanatory_score": 17,
       "monetization_score": 15,
       "risk_score": 3,
       "performance_bonus": 0.0,
-      "search_demand_bonus": 1,
+      "search_demand_bonus": 2,
       "crypto_market_signal_bonus": 3,
       "crypto_market_sentiment": "extreme_fear",
       "crypto_market_signal_notes": [
-        "Fear/Greed 8: Extreme Fear zone"
+        "Fear/Greed 10: Extreme Fear zone"
       ],
-      "total_score": 75.0,
+      "total_score": 82.0,
       "format": "crypto_analysis"
     },
     {
-      "keyword": "us_index_flow",
+      "keyword": "ai_semiconductors",
       "category": "global-sector",
       "brand_lane": "us-stocks",
       "title_candidates": [
-        "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유",
-        "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
-        "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유"
+        "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
+        "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유",
+        "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 주식·코인 흐름 함께 보기"
       ],
-      "reason": "복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
+      "reason": "복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능",
       "outline": [
         "지금 이 섹터가 왜 움직이는가",
         "핵심 뉴스와 시장 반응",
@@ -148,35 +151,34 @@
         "다음 실적/정책 이벤트"
       ],
       "sample_headlines": [
-        "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-        "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-        "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-        "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
-        "FirstFT: Nasdaq soars as AI optimism returns"
+        "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+        "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "FT People of the Year: Dario and Daniela Amodei",
+        "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts - Reuters",
+        "COMMENTARY: Morning Bid: Is Nvidia off Santa's naughty list? - Reuters"
       ],
       "reference_takeaways": [],
       "source_names": [
-        "Cointelegraph",
+        "CNBC Top News",
         "Financial Times Home",
-        "Financial Times World",
         "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "trend_queries": [],
       "trend_regions": [],
       "fallback_source": "mapped_candidate",
-      "demand_signal_score": 3200,
-      "search_score": 23,
-      "timeliness_score": 21,
-      "explanatory_score": 19,
+      "demand_signal_score": 2900,
+      "search_score": 20,
+      "timeliness_score": 20,
+      "explanatory_score": 17,
       "monetization_score": 15,
-      "risk_score": 6,
+      "risk_score": 7,
       "performance_bonus": 0.0,
       "search_demand_bonus": 1,
       "crypto_market_signal_bonus": 0,
       "crypto_market_sentiment": "",
       "crypto_market_signal_notes": [],
-      "total_score": 84.0,
+      "total_score": 79.0,
       "format": "sector_analysis"
     },
     {
@@ -188,7 +190,7 @@
         "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
         "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유"
       ],
-      "reason": "섹터/세계 흐름 연결 해설 가능",
+      "reason": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
       "outline": [
         "왜 지금 이 이슈가 중요한가",
         "실제로 발표되거나 벌어진 일",
@@ -197,39 +199,44 @@
         "개인 투자자가 볼 포인트"
       ],
       "sample_headlines": [
-        "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest"
+        "China stocks lose their lustre as AI euphoria gives way to hard reality - Reuters",
+        "China unconditionally approves Mercedes-Benz's new China JV - Reuters",
+        "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+        "Who Should Have Stopped Nvidia Chips From Reaching China?"
       ],
       "reference_takeaways": [],
       "source_names": [
-        "MarketWatch Breaking News"
+        "MarketWatch Breaking News",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "trend_queries": [],
       "trend_regions": [],
       "fallback_source": "mapped_candidate",
       "demand_signal_score": 0,
-      "search_score": 3,
-      "timeliness_score": 5,
+      "search_score": 14,
+      "timeliness_score": 18,
       "explanatory_score": 17,
-      "monetization_score": 12,
+      "monetization_score": 14,
       "risk_score": 7,
       "performance_bonus": 0.0,
       "search_demand_bonus": 0,
       "crypto_market_signal_bonus": 0,
       "crypto_market_sentiment": "",
       "crypto_market_signal_notes": [],
-      "total_score": 44.0,
+      "total_score": 70.0,
       "format": "macro_explainer"
     },
     {
-      "keyword": "ai_semiconductors",
+      "keyword": "us_index_flow",
       "category": "global-sector",
       "brand_lane": "us-stocks",
       "title_candidates": [
-        "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
-        "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유",
-        "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 주식·코인 흐름 함께 보기"
+        "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유",
+        "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
+        "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유"
       ],
-      "reason": "복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능",
+      "reason": "복수 소스 교차 확인 가능 (3개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
       "outline": [
         "지금 이 섹터가 왜 움직이는가",
         "핵심 뉴스와 시장 반응",
@@ -238,35 +245,32 @@
         "다음 실적/정책 이벤트"
       ],
       "sample_headlines": [
-        "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-        "Nvidia options did something interesting during Lutnick's testimony",
-        "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-        "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-        "Chip stocks just entered a new bull market. Here’s what history says could happen next."
+        "US stocks extend gains after one-day surge",
+        "US stocks extend gains after one-day surge",
+        "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+        "The Tug of War Between A.I. and Interest Rates in Your 401(k)"
       ],
       "reference_takeaways": [],
       "source_names": [
-        "CNBC Top News",
         "Financial Times Home",
         "Financial Times World",
-        "MarketWatch Breaking News",
         "NYT Business"
       ],
       "trend_queries": [],
       "trend_regions": [],
       "fallback_source": "mapped_candidate",
-      "demand_signal_score": 3000,
-      "search_score": 21,
-      "timeliness_score": 21,
-      "explanatory_score": 17,
+      "demand_signal_score": 0,
+      "search_score": 14,
+      "timeliness_score": 18,
+      "explanatory_score": 18,
       "monetization_score": 15,
-      "risk_score": 7,
+      "risk_score": 8,
       "performance_bonus": 0.0,
-      "search_demand_bonus": 1,
+      "search_demand_bonus": 0,
       "crypto_market_signal_bonus": 0,
       "crypto_market_sentiment": "",
       "crypto_market_signal_notes": [],
-      "total_score": 81.0,
+      "total_score": 73.0,
       "format": "sector_analysis"
     }
   ]
