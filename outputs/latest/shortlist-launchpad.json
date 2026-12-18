@@ -1,122 +1,12 @@
 {
-  "item_count": 3,
-  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
-  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc bitcoin",
+  "item_count": 2,
+  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
+  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
   "cards": [
-    {
-      "keyword": "fomc",
-      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
-      "publish_date": "2026-12-17",
-      "review_verdict": "approve",
-      "quality_status": "pass",
-      "ready_now": true,
-      "hero_image_selected": true,
-      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음",
-      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
-      "sample_headlines": [
-        "Federal Reserve issues FOMC statement",
-        "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
-      ],
-      "recent_evidence": [
-        {
-          "title": "Federal Reserve issues FOMC statement",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
-          "published_iso": "2026-12-09T19:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-          "source_type": "rss"
-        },
-        {
-          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
-          "published_iso": "2026-12-09T19:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-          "source_type": "rss"
-        },
-        {
-          "title": "Federal Reserve issues FOMC statement",
-          "source_name": "Federal Reserve Monetary Policy Press",
-          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
-          "published_iso": "2026-10-28T18:00:00+00:00",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-          "source_type": "rss"
-        }
-      ],
-      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/01-fomc.md",
-      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/01-fomc-%EC%9D%B4%ED%9B%84-%EC%8B%9C%EC%9E%A5-%ED%95%B4%EC%84%A4.html",
-      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
-      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
-      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
-      "followup_commands": [
-        "python3 scripts/build_platform_publish_plan.py",
-        "python3 scripts/upload_blogger_drafts.py",
-        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
-      ],
-      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc",
-      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc --apply",
-      "hard_blocking_checks": []
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "title": "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
-      "publish_date": "2026-12-19",
-      "review_verdict": "approve",
-      "quality_status": "pass",
-      "ready_now": true,
-      "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능",
-      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
-      "sample_headlines": [
-        "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-        "Can Nvidia remain the central bank of AI?",
-        "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal"
-      ],
-      "recent_evidence": [
-        {
-          "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-          "source_name": "MarketWatch Breaking News",
-          "published": "Thu, 17 Dec 2026 17:47:00 GMT",
-          "published_iso": "2026-12-17T17:47:00+00:00",
-          "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-          "source_type": "rss"
-        },
-        {
-          "title": "Senators Ask Nvidia’s Board and Others to Testify",
-          "source_name": "NYT Business",
-          "published": "Thu, 17 Dec 2026 17:41:16 +0000",
-          "published_iso": "2026-12-17T17:41:16+00:00",
-          "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters",
-          "source_name": "Reuters Markets via Google News RSS",
-          "published": "Thu, 17 Dec 2026 16:40:15 GMT",
-          "published_iso": "2026-12-17T16:40:15+00:00",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-          "source_type": "rss"
-        }
-      ],
-      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/03-ai-semiconductors.md",
-      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/03-ai-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A3%BC%EA%B0%80%EB%A5%BC-%EB%B3%BC-%EB%95%8C-%EC%8B%A4%EC%A0%81%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%A0-3%EA%B0%80%EC%A7%80.html",
-      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors",
-      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
-      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors",
-      "followup_commands": [
-        "python3 scripts/build_platform_publish_plan.py",
-        "python3 scripts/upload_blogger_drafts.py",
-        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
-      ],
-      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors",
-      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors --apply",
-      "hard_blocking_checks": []
-    },
     {
       "keyword": "bitcoin",
       "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
-      "publish_date": "2026-12-18",
+      "publish_date": "2026-12-19",
       "review_verdict": "approve",
       "quality_status": "pass",
       "ready_now": true,
@@ -124,33 +14,33 @@
       "reason": "복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-        "Crypto lobby resets Washington strategy as Democrats take Congress",
-        "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis"
+        "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+        "Coinbase joins OKX in offering retail perpetual futures in Australia",
+        "Block agrees to $964M penalty over Cash App anti-money laundering failures"
       ],
       "recent_evidence": [
         {
-          "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-          "source_name": "Cointelegraph",
-          "published": "Thu, 17 Dec 2026 17:35:38 +0000",
-          "published_iso": "2026-12-17T17:35:38+00:00",
-          "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "title": "Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
+          "source_name": "Investing.com Crypto News",
+          "published": "2026-12-18 02:53:52",
+          "published_iso": "2026-12-18 02:53:52",
+          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
           "source_type": "rss"
         },
         {
-          "title": "Bitcoin rallies to $45.4k with c.bank meetings in focus",
+          "title": "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
           "source_name": "Investing.com Crypto News",
-          "published": "2026-12-17 15:36:30",
-          "published_iso": "2026-12-17 15:36:30",
+          "published": "2026-12-17 22:44:26",
+          "published_iso": "2026-12-17 22:44:26",
           "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
           "source_type": "rss"
         },
         {
-          "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+          "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
           "source_name": "Cointelegraph",
-          "published": "Thu, 17 Dec 2026 17:12:06 +0000",
-          "published_iso": "2026-12-17T17:12:06+00:00",
-          "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Fri, 18 Dec 2026 04:43:46 +0000",
+          "published_iso": "2026-12-18T04:43:46+00:00",
+          "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         }
       ],
@@ -166,6 +56,61 @@
       ],
       "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin",
       "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply",
+      "hard_blocking_checks": []
+    },
+    {
+      "keyword": "us_index_flow",
+      "title": "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유",
+      "publish_date": "",
+      "review_verdict": "approve",
+      "quality_status": "needs_fix",
+      "ready_now": false,
+      "hero_image_selected": true,
+      "reason": "복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
+      "intent": "",
+      "sample_headlines": [
+        "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+        "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+        "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters"
+      ],
+      "recent_evidence": [
+        {
+          "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+          "source_name": "Reuters Markets via Google News RSS",
+          "published": "Fri, 18 Dec 2026 00:17:31 GMT",
+          "published_iso": "2026-12-18T00:17:31+00:00",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+          "source_type": "rss"
+        },
+        {
+          "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
+          "source_name": "Reuters Markets via Google News RSS",
+          "published": "Thu, 17 Dec 2026 22:29:27 GMT",
+          "published_iso": "2026-12-17T22:29:27+00:00",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+          "source_type": "rss"
+        },
+        {
+          "title": "FirstFT: Nasdaq soars as AI optimism returns",
+          "source_name": "Financial Times World",
+          "published": "Thu, 17 Dec 2026 21:43:48 GMT",
+          "published_iso": "2026-12-17T21:43:48+00:00",
+          "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+          "source_type": "rss"
+        }
+      ],
+      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/03-us-index-flow.md",
+      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/03-%EB%AF%B8%EA%B5%AD-%EC%A6%9D%EC%8B%9C-%EC%A7%80%EC%88%98-%ED%9D%90%EB%A6%84-%ED%95%B4%EC%84%A4.html",
+      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords us_index_flow",
+      "next_action": "사용자 최종 확인 후 업로드",
+      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords us_index_flow",
+      "followup_commands": [
+        "python3 scripts/build_platform_publish_plan.py",
+        "python3 scripts/upload_blogger_drafts.py",
+        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
+      ],
+      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword us_index_flow",
+      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword us_index_flow --apply",
       "hard_blocking_checks": []
     }
   ]
