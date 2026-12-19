@@ -113,11 +113,11 @@
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
+    "Binance restricts KuCoin transactions following EU sanctions",
     "Here’s what happened in crypto today",
-    "Bitget secures Dubai license for spot and margin crypto trading",
-    "OKX credits regulated derivatives for its European volume surge",
-    "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K"
+    "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+    "Bitget secures Dubai license for spot and margin crypto trading"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
@@ -180,7 +180,7 @@
     "closing_example": "다만 코인 시장은 같은 재료라도 해석이 빠르게 뒤집히는 편입니다. 그래서 강세 논리만 보지 말고, 유동성이 약해질 때 어떤 신호가 먼저 나오는지도 함께 체크하는 편이 안전합니다."
   },
   "score_breakdown": {
-    "total_score": 82.0,
+    "total_score": 84.0,
     "search_score": 26,
     "timeliness_score": 18,
     "explanatory_score": 17,

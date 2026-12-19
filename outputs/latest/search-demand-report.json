@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:37:26.516965+00:00",
+  "generated_at": "2026-12-19T04:42:13.021422+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 4,
@@ -7,6 +7,32 @@
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
+    {
+      "keyword": "ai_semiconductors",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 4700,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 35,
+      "source_count": 6,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times Home",
+        "Financial Times World",
+        "MarketWatch Breaking News",
+        "NYT Business"
+      ],
+      "sample_titles": [
+        "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
+      ]
+    },
     {
       "keyword": "fomc",
       "trend_count": 0,
@@ -19,10 +45,11 @@
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
       "source_snapshot_score": 31,
-      "source_count": 4,
+      "source_count": 5,
       "source_names": [
         "CNBC Top News",
         "Federal Reserve Monetary Policy Press",
+        "Financial Times Home",
         "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
@@ -39,11 +66,11 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3900,
+      "demand_signal_score": 3600,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 27,
+      "source_snapshot_score": 24,
       "source_count": 3,
       "source_names": [
         "Cointelegraph",
@@ -51,57 +78,33 @@
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
+        "Binance restricts KuCoin transactions following EU sanctions",
         "Here’s what happened in crypto today",
-        "Bitget secures Dubai license for spot and margin crypto trading",
-        "OKX credits regulated derivatives for its European volume surge"
+        "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
       ]
     },
     {
-      "keyword": "ai_semiconductors",
+      "keyword": "us_index_flow",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2900,
+      "demand_signal_score": 2000,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 17,
-      "source_count": 4,
+      "source_snapshot_score": 8,
+      "source_count": 3,
       "source_names": [
         "CNBC Top News",
-        "Financial Times Home",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "Financial Times World",
+        "NYT Business"
       ],
       "sample_titles": [
-        "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-        "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "FT People of the Year: Dario and Daniela Amodei"
-      ]
-    },
-    {
-      "keyword": "ethereum",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 2400,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 12,
-      "source_count": 2,
-      "source_names": [
-        "Cointelegraph",
-        "Investing.com Crypto News"
-      ],
-      "sample_titles": [
-        "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-        "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-        "Crypto firms make case for flexibility in Ethereum’s quantum upgrade"
+        "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "US stocks extend gains after one-day surge",
+        "How Carl Icahn’s $25 Billion Fortune Practically Vanished"
       ]
     }
   ],
