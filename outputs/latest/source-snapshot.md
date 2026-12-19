@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-19T04:42:13.021422+00:00`
+- 생성 시각: `2026-12-19T16:53:38.149903+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -25,7 +25,20 @@
 
 ## 유튜브 transcript 포인트
 
-- `무역킹 Trade King YouTube` / C.S. 루이스 책으로 GTA 게임을 만들었다 | 순전한 도시
+- `무역킹 Trade King YouTube` / 2. The G20 South Korea speech snub… The real reason Trump called it Mar-a-Lago (G20 Summary)
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=PA6s_aftlIs! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+- `무역킹 Trade King YouTube` / I Made a GTA Game Based on a C.S. Lewis Book | Mere City
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=Uw3JTKda_B0! This is most likely caused by:
 
@@ -84,65 +97,48 @@ There are two things you can do to work around this:
 2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / 5. Peter Thiel vs. The Pope vs. Amodei: Who Has the Authority to Stop AI?
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=-QZq4biJOAQ! This is most likely caused by:
-
-YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-- You have done too many requests and your IP has been blocked by YouTube
-- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
-
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
-
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 
 ## 상위 키워드
 
-- `ai_semiconductors`: score 35, source_count 6, sources CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `fomc`: score 31, source_count 5, sources CNBC Top News, Federal Reserve Monetary Policy Press, Financial Times Home, NYT Business, Reuters Markets via Google News RSS
-- `bitcoin`: score 24, source_count 3, sources Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
-- `us_index_flow`: score 8, source_count 3, sources CNBC Top News, Financial Times World, NYT Business
-- `us_big_tech`: score 6, source_count 1, sources CNBC Top News
-- `ethereum`: score 6, source_count 1, sources Investing.com Crypto News
-- `treasury_yields`: score 6, source_count 2, sources Financial Times Home, Financial Times World
-- `china`: score 5, source_count 2, sources CNBC Top News, NYT Business
-- `oil`: score 4, source_count 2, sources Financial Times YouTube, NYT Business
-- `cpi`: score 3, source_count 1, sources Financial Times Home
+- `bitcoin`: score 27, source_count 3, sources Cointelegraph, Investing.com Crypto News, Reuters Markets via Google News RSS
+- `fomc`: score 23, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
+- `ai_semiconductors`: score 14, source_count 3, sources CNBC Top News, NYT Business, Reuters Markets via Google News RSS
+- `china`: score 9, source_count 3, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
+- `us_index_flow`: score 5, source_count 2, sources CNBC Top News, MarketWatch Breaking News
+- `ethereum`: score 3, source_count 1, sources Investing.com Crypto News
+- `cpi`: score 2, source_count 1, sources MarketWatch Breaking News
+- `treasury_yields`: score 2, source_count 1, sources MarketWatch Breaking News
+- `oil`: score 2, source_count 1, sources Financial Times YouTube
+- `tariffs_trade`: score 2, source_count 1, sources Financial Times YouTube
 
 ## 오늘의 글감 후보
 
-- `ai_semiconductors`: score 35, headlines 13
-  - Anthropic soars 12% to close above $2 trillion market cap for the first time
-  - Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
-  - Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing
-- `fomc`: score 31, headlines 8
-  - Federal Reserve issues FOMC statement
-  - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
-  - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `bitcoin`: score 24, headlines 8
+- `bitcoin`: score 27, headlines 9
   - Binance restricts KuCoin transactions following EU sanctions
   - Here’s what happened in crypto today
   - Texas adopts new power grid fees for Bitcoin miners, AI data centers
-- `us_index_flow`: score 8, headlines 3
+- `fomc`: score 23, headlines 5
+  - Federal Reserve issues FOMC statement
+  - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+  - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
+- `ai_semiconductors`: score 14, headlines 5
+  - Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
   - Anthropic soars 12% to close above $2 trillion market cap for the first time
-  - US stocks extend gains after one-day surge
-  - How Carl Icahn’s $25 Billion Fortune Practically Vanished
-- `ethereum`: score 6, headlines 2
+  - Stocks close higher for third day but Micron weighs on chip rally - Reuters
+- `china`: score 9, headlines 3
+  - China pulls first screenings of ‘Dune: Part Three’
+  - Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters
+  - China pulls first screenings of ‘Dune: Part Three’
+- `us_index_flow`: score 5, headlines 2
+  - Anthropic soars 12% to close above $2 trillion market cap for the first time
+  - Why this bond-market indicator suggests the stock market’s selloff has further to go
+- `ethereum`: score 3, headlines 1
   - Ethereum Climbs 10% In Bullish Trade
-  - Ethereum Climbs 10% In Bullish Trade
-- `treasury_yields`: score 6, headlines 2
-  - Trump holds meeting with feuding cabinet members Lutnick and Bessent
-  - Trump holds meeting with feuding cabinet members Lutnick and Bessent
-- `us_big_tech`: score 6, headlines 2
-  - Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning
-  - Amazon signs deal with rival Zipline to boost drone deliveries
-- `china`: score 5, headlines 2
-  - Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing
-  - Who Should Have Stopped Nvidia Chips From Reaching China?
-- `oil`: score 4, headlines 2
+- `cpi`: score 2, headlines 1
+  - The economy is beset by high inflation and an AI backlash. Will the new year be better?
+- `oil`: score 2, headlines 1
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
-  - How Carl Icahn’s $25 Billion Fortune Practically Vanished
-- `cpi`: score 3, headlines 1
-  - Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street
+- `tariffs_trade`: score 2, headlines 1
+  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
+- `treasury_yields`: score 2, headlines 1
+  - Why this bond-market indicator suggests the stock market’s selloff has further to go
