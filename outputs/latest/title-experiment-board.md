@@ -84,7 +84,7 @@
 - current_title: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
 - recommended_title: 중국 변수와 시장 영향, 환율과 원자재까지 같이 봐야 하는 이유
 - recommended_angle: `macro-link`
-- demand_signal_score: `2100`
+- demand_signal_score: `0`
 - public_url: https://gimu-economy-insight.blogspot.com/2026/06/blog-post_510.html
 
 ### Variants

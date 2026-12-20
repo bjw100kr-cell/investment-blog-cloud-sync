@@ -1,7 +1,7 @@
 # Daily Traffic Goal
 
 - 목표: 하루 최소 `200`명 방문
-- 현재 예상 합계: `343`명
+- 현재 예상 합계: `323`명
 - 목표까지 부족분: `0`명
 - 상태: `estimated_on_track_measurement_missing`
 
@@ -13,7 +13,7 @@
    - action: 금리·달러·주식·코인 영향까지 한 번에 설명하는 evergreen 허브로 연결
 3. `ai_semiconductors` AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지 / 예상 `82`명 / 수요 `2600` / 품질 `pass`
    - action: 대표 종목/실적/지수 흐름 후속 글로 페이지뷰 확장
-4. `china` 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유 / 예상 `72`명 / 수요 `2100` / 품질 `pass`
+4. `china` 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유 / 예상 `52`명 / 수요 `0` / 품질 `pass`
    - action: 세계 흐름 해설 뒤 관련 섹터/환율 글로 연결
 
 ## 병목
@@ -31,8 +31,8 @@
 ## 후보 전체
 
 - `bitcoin` lane `crypto` / 예상 `95`명 / ready `True` / quality `pass`
-  - crypto signal: BTCUSDT 24h change 3.44%; Fear/Greed 12: Extreme Fear zone
+  - crypto signal: Fear/Greed 13: Extreme Fear zone
 - `fomc` lane `macro` / 예상 `94`명 / ready `True` / quality `pass`
 - `ai_semiconductors` lane `us-stocks` / 예상 `82`명 / ready `True` / quality `pass`
-- `china` lane `world-flow` / 예상 `72`명 / ready `True` / quality `pass`
+- `china` lane `world-flow` / 예상 `52`명 / ready `True` / quality `pass`
 - `us_index_flow` lane `us-stocks` / 예상 `0`명 / ready `False` / quality `unknown`

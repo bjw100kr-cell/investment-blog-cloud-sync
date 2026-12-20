@@ -1,9 +1,9 @@
 # 오늘의 키워드 기회판
 
-- 생성 시각: `2026-12-19T16:53:38.149903+00:00`
+- 생성 시각: `2026-12-20T04:30:45.187203+00:00`
 - 당일 브레이킹 후보: `5`
 - SEO 후속 후보: `6`
-- 검색어 워치리스트: `4`
+- 검색어 워치리스트: `3`
 
 ## 오늘 바로 볼 브레이킹 후보
 
@@ -13,7 +13,7 @@
 - urgency: publish_now
 - score: 91.0 / search 23 / demand 3500
 - ready_to_upload: True
-- queue_publish: 2026-12-19 (today_or_overdue)
+- queue_publish: 2026-12-20 (today_or_overdue)
 - reason: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
 - action: 오늘 메인 글로 바로 발행하고, 후속 SEO 글 1~2개로 내부링크를 같이 준비합니다.
 
@@ -21,9 +21,9 @@
 
 - keyword: bitcoin
 - urgency: prep_today
-- score: 84.0 / search 26 / demand 3900
+- score: 82.0 / search 26 / demand 3900
 - ready_to_upload: True
-- queue_publish: 2026-12-20 (tomorrow)
+- queue_publish: 2026-12-21 (tomorrow)
 - reason: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
 - action: 초안과 메타 설명을 오늘 마무리해 두고 다음 발행 슬롯에 올립니다.
 
@@ -33,7 +33,7 @@
 - urgency: watch
 - score: 75.0 / search 18 / demand 2600
 - ready_to_upload: True
-- queue_publish: 2026-12-21 (this_week)
+- queue_publish: 2026-12-22 (this_week)
 - reason: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
 - action: 카테고리 보강용 후보로 계속 추적합니다.
 
@@ -41,20 +41,20 @@
 
 - keyword: china
 - urgency: watch
-- score: 67.0 / search 14 / demand 2100
+- score: 55.0 / search 8 / demand 0
 - ready_to_upload: True
-- queue_publish: 2026-12-22 (this_week)
-- reason: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
+- queue_publish: 2026-12-23 (this_week)
+- reason: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
 - action: 카테고리 보강용 후보로 계속 추적합니다.
 
 ### 5. 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 
 - keyword: us_index_flow
 - urgency: watch
-- score: 59.0 / search 8 / demand 0
+- score: 49.0 / search 4 / demand 0
 - ready_to_upload: False
 - queue_publish: 미정 (queue 없음)
-- reason: 복수 소스 교차 확인 가능 (2개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
+- reason: 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
 - action: 카테고리 보강용 후보로 계속 추적합니다.
 
 ## 검색형 후속 SEO 후보
@@ -90,7 +90,7 @@
 
 - source_keyword: bitcoin
 - role/type: evergreen_seo / evergreen_explainer
-- priority_score: 122.5
+- priority_score: 120.5
 - search_intent: 가격 기사보다 구조와 기본 개념을 먼저 이해하고 싶은 초보 독자
 - monetization_goal: 초보 검색 유입과 긴 체류시간 확보
 - cta_focus: 코인 허브와 규제/ETF 글 연결
@@ -99,7 +99,7 @@
 
 - source_keyword: bitcoin
 - role/type: follow_up / follow_up_analysis
-- priority_score: 119.5
+- priority_score: 117.5
 - search_intent: 뉴스가 복잡해서 규제와 ETF 이슈만 따로 정리해 보고 싶은 독자
 - monetization_goal: 반복 방문과 뉴스형 검색 유입
 - cta_focus: 당일 코인 해설 글과 초보 가이드 연결
@@ -108,7 +108,7 @@
 
 - source_keyword: bitcoin
 - role/type: evergreen_seo / evergreen_explainer
-- priority_score: 116.5
+- priority_score: 114.5
 - search_intent: 짧은 질문 단위로 빠르게 답을 찾고 싶은 독자
 - monetization_goal: 롱테일 검색 키워드 확보
 - cta_focus: 기초 글과 주간 정리 글 연결
@@ -126,8 +126,4 @@
 - `AI 반도체 주식`: type mapped_keyword_demand / mapped ai_semiconductors / demand 2600 / regions unknown
   - reader_search_queries: AI 반도체 주식, 엔비디아 주가 영향, 반도체 사이클 전망, AI 데이터센터 수혜주
   - suggested_title: AI 반도체 주식 왜 검색이 급증했나: 투자자 관점 핵심 정리
-  - note: 기존 핵심 키워드와 연결된 사람 검색형 문구입니다. 제목, 소제목, 배포문구, 내부링크 앵커에 우선 사용합니다.
-- `중국 경기부양 수혜주`: type mapped_keyword_demand / mapped china / demand 2100 / regions unknown
-  - reader_search_queries: 중국 경기부양 수혜주, 중국 증시 영향, 위안화 환율 시장 영향, 중국 부동산 리스크
-  - suggested_title: 중국 경기부양 수혜주 왜 검색이 급증했나: 투자자 관점 핵심 정리
   - note: 기존 핵심 키워드와 연결된 사람 검색형 문구입니다. 제목, 소제목, 배포문구, 내부링크 앵커에 우선 사용합니다.
