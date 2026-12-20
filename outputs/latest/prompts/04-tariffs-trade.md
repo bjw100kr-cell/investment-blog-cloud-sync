@@ -85,11 +85,11 @@
 
 ```json
 {
-  "keyword": "china",
-  "recommended_title": "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유",
+  "keyword": "tariffs_trade",
+  "recommended_title": "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기",
   "alternate_titles": [
-    "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
-    "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유"
+    "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기: 지금 시장이 반응하는 이유",
+    "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기"
   ],
   "summary_angle": "복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능",
   "outline": [
@@ -101,19 +101,19 @@
   ],
   "reference_takeaways": [],
   "fact_checks": [
-    "정책 발표 또는 인터뷰 원문 여부 확인",
-    "중국 관련 2차 해설을 사실처럼 단정하지 않기",
-    "한국/미국 시장 영향은 시나리오형으로 서술"
+    "관세/무역 조치 공식 문서나 발표문 확인",
+    "시장 영향은 조건형 문장으로 서술",
+    "정치적 해석 과잉 여부 점검"
   ],
   "disclaimer": "이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.",
   "cta": "이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.",
   "source_names": [
-    "Financial Times Home",
-    "Financial Times World"
+    "Financial Times YouTube",
+    "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "China pulls first screenings of ‘Dune: Part Three’",
-    "China pulls first screenings of ‘Dune: Part Three’"
+    "Canada slaps tariff on some imports containing Russian steel, aluminum - Reuters",
+    "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
   ],
   "voice_profile": "뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.",
   "human_touch_requirements": [
@@ -178,9 +178,9 @@
   "score_breakdown": {
     "total_score": 55.0,
     "search_score": 8,
-    "timeliness_score": 10,
-    "explanatory_score": 17,
-    "monetization_score": 13,
+    "timeliness_score": 7,
+    "explanatory_score": 19,
+    "monetization_score": 14,
     "risk_score": 7
   },
   "reference_editorial_pattern_name": "news_what_it_means",

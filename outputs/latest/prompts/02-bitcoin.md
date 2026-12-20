@@ -113,11 +113,11 @@
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "Binance restricts KuCoin transactions following EU sanctions",
+    "How the fight against financial crime is helping criminals",
     "Here’s what happened in crypto today",
-    "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-    "Bitget secures Dubai license for spot and margin crypto trading"
+    "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+    "Binance restricts KuCoin transactions following EU sanctions",
+    "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
