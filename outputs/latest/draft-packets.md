@@ -1,12 +1,12 @@
 # 초안 생성 패킷
 
-- 생성 시각: `2026-12-21T04:59:35.701327+00:00`
+- 생성 시각: `2026-12-21T20:59:25.201669+00:00`
 
 ## 1. fomc
 
 - 추천 제목: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
-- 각도: 공식 소스 기반 확인 가능, 거시 해설형 글로 전환 가치 높음
-- 점수: 86.0
+- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 점수: 91.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -70,12 +70,13 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
+  - Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters
 
 ## 2. bitcoin
 
 - 추천 제목: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 - 각도: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 점수: 78.0
+- 점수: 77.0
 - 톤 목표: 흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -135,17 +136,17 @@
 - CTA: 비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
-  - Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
-  - How the fight against financial crime is helping criminals
+  - Bitcoin falls toward $45K as Iran vows to break US naval blockade
   - Here’s what happened in crypto today
-  - Korean crypto investors feeling quantum anxiety as they near retirement: Report
+  - Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
+  - Bitcoin slides below $45k as ETF outflows, security fears weigh
+  - Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?
 
 ## 3. ai_semiconductors
 
 - 추천 제목: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
-- 각도: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 70.0
+- 각도: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 82.0
 - 톤 목표: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
 - 편집 패턴: search_explainer
 - 대체 제목:
@@ -205,17 +206,17 @@
 - CTA: 반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Senate approves AI chip export control bills amid Nvidia scandal, sends to House
-  - Nvidia customer Megaspeed could face further action in Singapore
-  - Anthropic to block Claude from being used to pretrain new AI models
-  - OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?
-  - How Micron morphed into one of America’s biggest moneymakers — in three charts
+  - Anthropic and OpenAI announce new models as safety debate intensifies
+  - AI chip export control bills up for House vote in Nvidia scandal's wake
+  - Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees
+  - Nscale’s $45bn data centre suffered partial collapse days before work halt
+  - Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters
 
 ## 4. china
 
 - 추천 제목: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
-- 각도: 섹터/세계 흐름 연결 해설 가능
-- 점수: 50.0
+- 각도: 복수 소스 교차 확인 가능 (2개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 55.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -275,5 +276,5 @@
 - CTA: 이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Made in China: homegrown luxury brands challenge Europe’s old guard
-  - China’s AI industry is in a dark mood
+  - AI chip export control bills up for House vote in Nvidia scandal's wake
+  - Argentina taps China facility to ease debt repayment concerns

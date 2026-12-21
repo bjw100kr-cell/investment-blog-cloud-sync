@@ -20,9 +20,9 @@
 
 ## Projection Is Not Proof
 
-- projected_daily_visitors: `185`
-- projected_with_amplification: `185`
-- potential_with_manual_amplification: `1385`
+- projected_daily_visitors: `329`
+- projected_with_amplification: `329`
+- potential_with_manual_amplification: `1529`
 - projection_is_proof: `False`
 
 ## Measurement Blockers

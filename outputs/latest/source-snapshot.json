@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T04:59:35.701327+00:00",
+  "generated_at": "2026-12-21T20:59:25.201669+00:00",
   "summary": {
-    "ok_sources": 12,
-    "item_count": 96
+    "ok_sources": 13,
+    "item_count": 104
   },
   "source_status": [
     {
@@ -91,9 +91,9 @@
       "name": "Reuters Markets via Google News RSS",
       "type": "rss",
       "enabled": true,
-      "ok": false,
-      "count": 0,
-      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Areuters.com+markets&hl=en-US&gl=US&ceid=US%3Aen"
+      "ok": true,
+      "count": 8,
+      "error": ""
     },
     {
       "id": "trade_king_youtube",
@@ -153,59 +153,51 @@
   "ranked_keywords": [
     {
       "keyword": "bitcoin",
-      "score": 33,
+      "score": 27,
       "source_count": 2,
       "sources": [
         "Cointelegraph",
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-        "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-        "How the fight against financial crime is helping criminals",
+        "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
         "Here’s what happened in crypto today",
-        "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
+        "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+        "Bitcoin slides below $45k as ETF outflows, security fears weigh",
+        "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?"
       ]
     },
     {
       "keyword": "fomc",
-      "score": 20,
-      "source_count": 1,
+      "score": 23,
+      "source_count": 2,
       "sources": [
-        "Federal Reserve Monetary Policy Press"
+        "Federal Reserve Monetary Policy Press",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters"
       ]
     },
     {
       "keyword": "ai_semiconductors",
-      "score": 13,
-      "source_count": 2,
+      "score": 20,
+      "source_count": 4,
       "sources": [
         "CNBC Top News",
-        "MarketWatch Breaking News"
+        "Financial Times Home",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-        "Nvidia customer Megaspeed could face further action in Singapore",
-        "Anthropic to block Claude from being used to pretrain new AI models",
-        "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-        "How Micron morphed into one of America’s biggest moneymakers — in three charts"
-      ]
-    },
-    {
-      "keyword": "us_big_tech",
-      "score": 6,
-      "source_count": 1,
-      "sources": [
-        "Cointelegraph"
-      ],
-      "sample_titles": [
-        "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-        "Microsoft accelerates post-quantum encryption development: Reuters"
+        "Anthropic and OpenAI announce new models as safety debate intensifies",
+        "AI chip export control bills up for House vote in Nvidia scandal's wake",
+        "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+        "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+        "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters"
       ]
     },
     {
@@ -217,8 +209,60 @@
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Ethereum wallets should be quantum-safe without moving funds in 2027",
+        "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
         "Ethereum Climbs 10% In Bullish Trade"
+      ]
+    },
+    {
+      "keyword": "china",
+      "score": 6,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Financial Times World"
+      ],
+      "sample_titles": [
+        "AI chip export control bills up for House vote in Nvidia scandal's wake",
+        "Argentina taps China facility to ease debt repayment concerns"
+      ]
+    },
+    {
+      "keyword": "cpi",
+      "score": 6,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+        "Wall Street higher as investors eye AI, inflation risks - Reuters"
+      ]
+    },
+    {
+      "keyword": "treasury_yields",
+      "score": 6,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Financial Times World"
+      ],
+      "sample_titles": [
+        "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+        "Argentina taps China facility to ease debt repayment concerns"
+      ]
+    },
+    {
+      "keyword": "us_index_flow",
+      "score": 6,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+        "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters"
       ]
     },
     {
@@ -229,56 +273,43 @@
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+        "Bitcoin slides below $45k as ETF outflows, security fears weigh",
         "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh"
       ]
     },
     {
-      "keyword": "china",
-      "score": 6,
-      "source_count": 1,
-      "sources": [
-        "Financial Times Home"
-      ],
-      "sample_titles": [
-        "Made in China: homegrown luxury brands challenge Europe’s old guard",
-        "China’s AI industry is in a dark mood"
-      ]
-    },
-    {
-      "keyword": "cpi",
-      "score": 6,
-      "source_count": 2,
-      "sources": [
-        "Financial Times Home",
-        "Financial Times World"
-      ],
-      "sample_titles": [
-        "Has Australia’s economic luck finally run out?"
-      ]
-    },
-    {
       "keyword": "oil",
-      "score": 4,
+      "score": 5,
       "source_count": 2,
       "sources": [
-        "Financial Times YouTube",
-        "NYT Business"
+        "Cointelegraph",
+        "Financial Times YouTube"
       ],
       "sample_titles": [
-        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
-        "Venezuela Gave Trump the Control Over Oil He Has Long Coveted"
+        "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
       ]
     },
     {
-      "keyword": "us_index_flow",
-      "score": 2,
+      "keyword": "dollar",
+      "score": 3,
       "source_count": 1,
       "sources": [
-        "MarketWatch Breaking News"
+        "CNBC Top News"
       ],
       "sample_titles": [
-        "How Micron morphed into one of America’s biggest moneymakers — in three charts"
+        "Trader who made $300 million timing March low makes new bullish S&P 500 bet"
+      ]
+    },
+    {
+      "keyword": "us_big_tech",
+      "score": 3,
+      "source_count": 1,
+      "sources": [
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Wall St eyes fourth day of gains as Alphabet, Meta climb - Reuters"
       ]
     },
     {
@@ -296,18 +327,18 @@
   "topic_candidates": [
     {
       "keyword": "bitcoin",
-      "score": 33,
-      "headline_count": 11,
+      "score": 27,
+      "headline_count": 9,
       "sample_titles": [
-        "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-        "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-        "How the fight against financial crime is helping criminals"
+        "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+        "Here’s what happened in crypto today",
+        "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M"
       ]
     },
     {
       "keyword": "fomc",
-      "score": 20,
-      "headline_count": 4,
+      "score": 23,
+      "headline_count": 5,
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -316,12 +347,12 @@
     },
     {
       "keyword": "ai_semiconductors",
-      "score": 13,
-      "headline_count": 5,
+      "score": 20,
+      "headline_count": 7,
       "sample_titles": [
-        "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-        "Nvidia customer Megaspeed could face further action in Singapore",
-        "Anthropic to block Claude from being used to pretrain new AI models"
+        "Anthropic and OpenAI announce new models as safety debate intensifies",
+        "AI chip export control bills up for House vote in Nvidia scandal's wake",
+        "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees"
       ]
     },
     {
@@ -329,8 +360,8 @@
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "Made in China: homegrown luxury brands challenge Europe’s old guard",
-        "China’s AI industry is in a dark mood"
+        "AI chip export control bills up for House vote in Nvidia scandal's wake",
+        "Argentina taps China facility to ease debt repayment concerns"
       ]
     },
     {
@@ -338,8 +369,8 @@
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "Has Australia’s economic luck finally run out?",
-        "Has Australia’s economic luck finally run out?"
+        "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+        "Wall Street higher as investors eye AI, inflation risks - Reuters"
       ]
     },
     {
@@ -347,7 +378,7 @@
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+        "Bitcoin slides below $45k as ETF outflows, security fears weigh",
         "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh"
       ]
     },
@@ -356,26 +387,51 @@
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "Ethereum wallets should be quantum-safe without moving funds in 2027",
+        "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
         "Ethereum Climbs 10% In Bullish Trade"
       ]
     },
     {
-      "keyword": "us_big_tech",
+      "keyword": "treasury_yields",
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-        "Microsoft accelerates post-quantum encryption development: Reuters"
+        "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+        "Argentina taps China facility to ease debt repayment concerns"
+      ]
+    },
+    {
+      "keyword": "us_index_flow",
+      "score": 6,
+      "headline_count": 2,
+      "sample_titles": [
+        "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+        "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters"
       ]
     },
     {
       "keyword": "oil",
-      "score": 4,
+      "score": 5,
       "headline_count": 2,
       "sample_titles": [
-        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
-        "Venezuela Gave Trump the Control Over Oil He Has Long Coveted"
+        "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
+      ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 3,
+      "headline_count": 1,
+      "sample_titles": [
+        "Trader who made $300 million timing March low makes new bullish S&P 500 bet"
+      ]
+    },
+    {
+      "keyword": "us_big_tech",
+      "score": 3,
+      "headline_count": 1,
+      "sample_titles": [
+        "Wall St eyes fourth day of gains as Alphabet, Meta climb - Reuters"
       ]
     },
     {
@@ -385,34 +441,14 @@
       "sample_titles": [
         "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
       ]
-    },
-    {
-      "keyword": "us_index_flow",
-      "score": 2,
-      "headline_count": 1,
-      "sample_titles": [
-        "How Micron morphed into one of America’s biggest moneymakers — in three charts"
-      ]
     }
   ],
   "naver_datalab": null,
   "items": [
     {
-      "title": "김태희",
+      "title": "유재석",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:50:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "스테픈 커리",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:50:00 -0800",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_kr",
@@ -422,9 +458,21 @@
       "source_weight": 5
     },
     {
-      "title": "가덕도신공항",
+      "title": "레알 마드리드 cf",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:50:00 -0800",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "opus 5.6",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Mon, 21 Dec 2026 11:20:00 -0800",
       "description": "",
       "approx_traffic": "100+",
       "source_id": "google_trends_kr",
@@ -434,57 +482,9 @@
       "source_weight": 5
     },
     {
-      "title": "경향신문",
+      "title": "첼시 대 애스턴 빌라",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "신인감독 김연경 2",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "ai 버블",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:30:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "미국 증권거래위원회",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 19:20:00 -0800",
-      "description": "",
-      "approx_traffic": "100+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "nep vs kuw",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Sun, 20 Dec 2026 18:50:00 -0800",
+      "published": "Mon, 21 Dec 2026 11:10:00 -0800",
       "description": "",
       "approx_traffic": "2000+",
       "source_id": "google_trends_kr",
@@ -494,95 +494,143 @@
       "source_weight": 5
     },
     {
-      "title": "baba miller",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:40:00 -0800",
+      "title": "억만장자",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Mon, 21 Dec 2026 10:00:00 -0800",
       "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "prescott historic nfl touchdown milestone",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:30:00 -0800",
+      "title": "광화문 마켓",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Mon, 21 Dec 2026 09:10:00 -0800",
       "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "pascal siakam",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:30:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "seattle kraken vs colorado avalanche",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:20:00 -0800",
-      "description": "",
-      "approx_traffic": "5000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "tommy lee jones",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:20:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "bears schedule 2026",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:20:00 -0800",
-      "description": "",
-      "approx_traffic": "10000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "lions record",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:20:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "trump administration name change website",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Sun, 20 Dec 2026 20:10:00 -0800",
+      "title": "대진연",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Mon, 21 Dec 2026 07:50:00 -0800",
       "description": "",
       "approx_traffic": "500+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "시장",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Mon, 21 Dec 2026 06:40:00 -0800",
+      "description": "",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "epl",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "approx_traffic": "2000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "ben affleck",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "payton gendron",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "post office closed federal holidays",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "will howard steelers",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "kanye west",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "49ers chiefs week 16 preview",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "mls draft",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 21 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
       "source_id": "google_trends_us",
       "source_name": "Google Trends US",
       "source_category": "keyword_trends",
@@ -686,10 +734,10 @@
       "source_weight": 5
     },
     {
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 03:52:03 +0000",
-      "description": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 20:38:35 +0000",
+      "description": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -698,10 +746,10 @@
       "source_weight": 3
     },
     {
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 01:32:03 +0000",
-      "description": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 19:25:26 +0000",
+      "description": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -710,10 +758,10 @@
       "source_weight": 3
     },
     {
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 19:00:00 +0000",
-      "description": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 18:26:41 +0000",
+      "description": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -722,10 +770,22 @@
       "source_weight": 3
     },
     {
-      "title": "How the fight against financial crime is helping criminals",
-      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 14:00:00 +0000",
-      "description": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 17:42:56 +0000",
+      "description": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+      "approx_traffic": "",
+      "source_id": "cointelegraph_rss",
+      "source_name": "Cointelegraph",
+      "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 16:48:15 +0000",
+      "description": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -736,7 +796,7 @@
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 12:15:00 +0000",
+      "published": "Mon, 21 Dec 2026 14:08:40 +0000",
       "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
@@ -746,10 +806,10 @@
       "source_weight": 3
     },
     {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 11:53:00 +0000",
-      "description": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 13:51:00 +0000",
+      "description": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -758,10 +818,10 @@
       "source_weight": 3
     },
     {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 09:05:00 +0000",
-      "description": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 13:28:07 +0000",
+      "description": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -770,22 +830,10 @@
       "source_weight": 3
     },
     {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 07:43:00 +0000",
-      "description": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-      "approx_traffic": "",
-      "source_id": "cointelegraph_rss",
-      "source_name": "Cointelegraph",
-      "source_category": "crypto_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "published": "Sun, 20 Dec 2026 20:06:14 GMT",
-      "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "published": "Mon, 21 Dec 2026 20:57:21 GMT",
+      "description": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -794,10 +842,10 @@
       "source_weight": 3
     },
     {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "published": "Mon, 21 Dec 2026 01:35:58 GMT",
-      "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "published": "Mon, 21 Dec 2026 19:56:26 GMT",
+      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -806,10 +854,10 @@
       "source_weight": 3
     },
     {
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
-      "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "published": "Mon, 21 Dec 2026 03:38:01 GMT",
-      "description": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "published": "Mon, 21 Dec 2026 20:09:14 GMT",
+      "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -818,10 +866,10 @@
       "source_weight": 3
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "published": "Sun, 20 Dec 2026 19:30:58 GMT",
-      "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "Mon, 21 Dec 2026 19:53:42 GMT",
+      "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -830,10 +878,34 @@
       "source_weight": 3
     },
     {
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "published": "Sun, 20 Dec 2026 22:39:30 GMT",
-      "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published": "Mon, 21 Dec 2026 19:17:13 GMT",
+      "description": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "published": "Mon, 21 Dec 2026 15:09:00 GMT",
+      "description": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "published": "Mon, 21 Dec 2026 14:37:49 GMT",
+      "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -854,33 +926,21 @@
       "source_weight": 3
     },
     {
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-      "published": "Sun, 20 Dec 2026 13:26:34 GMT",
-      "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "published": "Sat, 19 Dec 2026 14:30:01 GMT",
-      "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+      "title": "Bitcoin slides below $45k as ETF outflows, security fears weigh",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
-      "published": "2026-12-21 04:10:44",
+      "published": "2026-12-21 14:55:43",
+      "description": "",
+      "approx_traffic": "",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
+      "link": "https://www.investing.com/news/cryptocurrency-news/ricchezza-coin-ricz-announces-global-trading-debut-on-biconomy-with-privacy-and-encrypted-wallet-messaging-5098316",
+      "published": "2026-12-21 13:41:00",
       "description": "",
       "approx_traffic": "",
       "source_id": "investing_news",
@@ -962,122 +1022,269 @@
       "source_weight": 3
     },
     {
-      "title": "ALKN Admitted to Trading on Bitfinex Securities El Salvador",
-      "link": "https://www.investing.com/news/cryptocurrency-news/alkn-admitted-to-trading-on-bitfinex-securities-el-salvador-5093224",
-      "published": "2026-12-17 17:27:26",
+      "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+      "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 05:00:04 GMT",
+      "description": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The perils of not being a superpower",
+      "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 05:00:03 GMT",
+      "description": "Force, not argument, counts in today’s opaque G2 world",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The Trump presidency could implode",
+      "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 12:13:20 GMT",
+      "description": "His control of the Republican Party is slipping away",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Act now to avoid an AI sudden stop to the economy",
+      "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 05:00:13 GMT",
+      "description": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+      "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 05:00:04 GMT",
+      "description": "Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Lebanon arrests top former officials over Beirut port blast",
+      "link": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 17:49:47 GMT",
+      "description": "Move raises hope that justice may finally be served for the families of the more than 200 people killed in 2020",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
+      "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+      "published": "Mon, 21 Dec 2026 09:12:25 GMT",
+      "description": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "The woeful role of AI in Britain’s 10-year plan",
+      "link": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
+      "published": "Mon, 21 Dec 2026 13:37:48 GMT",
+      "description": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+      "published": "Mon, 21 Dec 2026 15:54:45 GMT",
+      "description": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "PODCAST: Deluge of debt in 2027 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT29PX1J4V0VoaktnOFd2RjJIN0JIc29KZm5QQllCajVDb0ZYLU52bUY4OHBCOEZpOXpic0tkeExRUG0wZktYYmxXWjIybUdKa0g4YmVIZV94ZGZWQmxPZXNvNE1nd3FUOFlNZmJLX3ViOGxwejlNSVktN2xCal9Qb3c1Z2drb25v?oc=5",
+      "published": "Mon, 21 Dec 2026 14:01:12 GMT",
+      "description": "PODCAST: Deluge of debt in 2027 &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Another record wave of borrowing could shake global markets in 2027 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+      "published": "Mon, 21 Dec 2026 17:02:49 GMT",
+      "description": "Another record wave of borrowing could shake global markets in 2027 &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Wall St eyes fourth day of gains as Alphabet, Meta climb - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+      "published": "Mon, 21 Dec 2026 19:45:34 GMT",
+      "description": "Wall St eyes fourth day of gains as Alphabet, Meta climb &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WnM1YS1uZzFGR04zZFNEdzlCWnVWMVcxZVlFNjlWSW0xOVFWcEJodmhPem1OUVUtOEtjYnM1bVNRWTIwem5HUlJQYU0tT25QOXEyY21uYlZ1MkE3Z1hOY1dwTHp5bkl6REdfeWFidU9NWkxMUXY0NzBzM25tM3M?oc=5",
+      "published": "Mon, 21 Dec 2026 05:34:52 GMT",
+      "description": "Morning Bid: Nvidia aims for sleeper hit of the holidays &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+      "published": "Mon, 21 Dec 2026 20:35:27 GMT",
+      "description": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "European luxury stocks shed $375 billion in bruising 2026 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
+      "published": "Mon, 21 Dec 2026 09:19:51 GMT",
+      "description": "European luxury stocks shed $375 billion in bruising 2026 &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Wall Street higher as investors eye AI, inflation risks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "published": "Mon, 21 Dec 2026 18:51:56 GMT",
+      "description": "Wall Street higher as investors eye AI, inflation risks &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Delivery apps take $5,190 from every $15,000 order | The truth behind the 34.6% fee and 4 things ...",
+      "link": "https://www.youtube.com/watch?v=MQjBaRqim1I",
+      "published": "무역킹 Trade King",
       "description": "",
       "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "MQjBaRqim1I",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=MQjBaRqim1I! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
-      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-      "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 11:00:01 GMT",
-      "description": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+      "title": "1. AI Will Get 10x Faster... Silicon Valley Mogul’s Warning for 2027, What Happens to My Job? (El...",
+      "link": "https://www.youtube.com/watch?v=RxMRgJC08h8",
+      "published": "10h ago",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "RxMRgJC08h8",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=RxMRgJC08h8! This is most likely caused by:\n\nThe video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
-      "title": "Europe warned of threat to tax revenues from AI revolution",
-      "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-      "description": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+      "title": "3. 10 Trillion Won Entry Fee for the Summit… Mar-a-Lago ROK-US Summit, What Trump Wanted Was Mone...",
+      "link": "https://www.youtube.com/watch?v=BlamLID7B6Q",
+      "published": "36K",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
-      "link": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-      "description": "Labels win over Chinese consumers with local designs and lower prices",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Has Australia’s economic luck finally run out?",
-      "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-      "published": "Mon, 21 Dec 2026 00:40:10 GMT",
-      "description": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "China’s AI industry is in a dark mood",
-      "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 18:00:01 GMT",
-      "description": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "US intelligence points to Russia in deadly Serbian blast",
-      "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 18:28:16 GMT",
-      "description": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-      "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 19:36:20 GMT",
-      "description": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Record numbers of people fly home for Christmas",
-      "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 18:00:01 GMT",
-      "description": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "BlamLID7B6Q",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=BlamLID7B6Q! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
       "title": "Noah's Ark and the Lamb Hidden in the Characters 船 and 義 (Binge Watch: Genesis Hidden in Hanja)",
       "link": "https://www.youtube.com/watch?v=7OGTa2dLxdA",
-      "published": "19K",
+      "published": "25K",
       "description": "",
       "approx_traffic": "",
       "video_id": "7OGTa2dLxdA",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7OGTa2dLxdA! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7OGTa2dLxdA! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1093,12 +1300,12 @@
     {
       "title": "2. The G20 South Korea speech snub… The real reason Trump called it Mar-a-Lago (G20 Summary)",
       "link": "https://www.youtube.com/watch?v=PA6s_aftlIs",
-      "published": "87K",
+      "published": "94K",
       "description": "",
       "approx_traffic": "",
       "video_id": "PA6s_aftlIs",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=PA6s_aftlIs! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=PA6s_aftlIs! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1119,7 +1326,7 @@
       "approx_traffic": "",
       "video_id": "Uw3JTKda_B0",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Uw3JTKda_B0! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Uw3JTKda_B0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1135,12 +1342,12 @@
     {
       "title": "1. Who Wrote the G20 Invitations? Trump’s Choice… Why Poland Is In and South Africa Is Out (G20 R...",
       "link": "https://www.youtube.com/watch?v=cvdDYpr1rww",
-      "published": "38K",
+      "published": "39K",
       "description": "",
       "approx_traffic": "",
       "video_id": "cvdDYpr1rww",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=cvdDYpr1rww! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=cvdDYpr1rww! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1161,7 +1368,7 @@
       "approx_traffic": "",
       "video_id": "xz4zgU132fs",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=xz4zgU132fs! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=xz4zgU132fs! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1175,72 +1382,33 @@
       "source_weight": 3
     },
     {
-      "title": "미국에 수십조 공장 지어줬더니 테슬라가 삼성 직원 빼가는 진짜 이유",
-      "link": "https://www.youtube.com/watch?v=RhclkEbh0j8",
-      "published": "무역킹 Trade King",
-      "description": "",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 20:15:00 GMT",
+      "description": "“If they can afford a $1,000 dog, they don’t need my help.”",
       "approx_traffic": "",
-      "video_id": "RhclkEbh0j8",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=RhclkEbh0j8! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
     },
     {
-      "title": "5. Peter Thiel vs. The Pope vs. Amodei: Who Has the Authority to Stop AI?",
-      "link": "https://www.youtube.com/watch?v=-QZq4biJOAQ",
-      "published": "40K",
-      "description": "",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 20:00:00 GMT",
+      "description": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
       "approx_traffic": "",
-      "video_id": "-QZq4biJOAQ",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=-QZq4biJOAQ! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
-    },
-    {
-      "title": "Large Corporations Reduce Hiring While SMEs Expand It",
-      "link": "https://www.youtube.com/watch?v=s9UxEyyXTBE",
-      "published": "무역킹 Trade King",
-      "description": "",
-      "approx_traffic": "",
-      "video_id": "s9UxEyyXTBE",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=s9UxEyyXTBE! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Mon, 21 Dec 2026 04:30:00 GMT",
+      "published": "Mon, 21 Dec 2026 20:00:00 GMT",
       "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
@@ -1252,7 +1420,7 @@
     {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "Mon, 21 Dec 2026 04:15:00 GMT",
+      "published": "Mon, 21 Dec 2026 19:30:00 GMT",
       "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
@@ -1262,10 +1430,10 @@
       "source_weight": 2
     },
     {
-      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-      "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-      "published": "Mon, 21 Dec 2026 04:11:00 GMT",
-      "description": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 19:08:00 GMT",
+      "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1274,10 +1442,10 @@
       "source_weight": 2
     },
     {
-      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 15:01:00 GMT",
-      "description": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:32:00 GMT",
+      "description": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1286,10 +1454,10 @@
       "source_weight": 2
     },
     {
-      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 14:59:00 GMT",
-      "description": "All investors want for Christmas is to break even in December.",
+      "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+      "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:16:00 GMT",
+      "description": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1298,34 +1466,10 @@
       "source_weight": 2
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 14:00:00 GMT",
-      "description": "“I cannot get my head around spending.”",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-      "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 13:00:00 GMT",
-      "description": "Contrarian analysts continue to believe the market’s trend is down",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 23:00:00 GMT",
-      "description": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:15:00 GMT",
+      "description": "“I participate in a 12-step program and enabling is something we don’t do.”",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1336,12 +1480,12 @@
     {
       "title": "The Energy Trilogy | FT Rethink",
       "link": "https://www.youtube.com/watch?v=5smlFqKJlsA",
-      "published": "26K",
+      "published": "28K",
       "description": "",
       "approx_traffic": "",
       "video_id": "5smlFqKJlsA",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=5smlFqKJlsA! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=5smlFqKJlsA! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1357,12 +1501,12 @@
     {
       "title": "How pensions ate everything | FT",
       "link": "https://www.youtube.com/watch?v=jJp5Kb74T2c",
-      "published": "320K",
+      "published": "338K",
       "description": "",
       "approx_traffic": "",
       "video_id": "jJp5Kb74T2c",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=jJp5Kb74T2c! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=jJp5Kb74T2c! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1378,12 +1522,12 @@
     {
       "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
       "link": "https://www.youtube.com/watch?v=Ebi4kSzitKA",
-      "published": "368K",
+      "published": "385K",
       "description": "",
       "approx_traffic": "",
       "video_id": "Ebi4kSzitKA",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Ebi4kSzitKA! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Ebi4kSzitKA! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1399,12 +1543,12 @@
     {
       "title": "The small Swedish town helping power the world | FT Energy Source",
       "link": "https://www.youtube.com/watch?v=kVGVnDR_xTU",
-      "published": "242K",
+      "published": "244K",
       "description": "",
       "approx_traffic": "",
       "video_id": "kVGVnDR_xTU",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=kVGVnDR_xTU! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=kVGVnDR_xTU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1420,12 +1564,12 @@
     {
       "title": "The microorganisms making mighty returns for metal miners | FT Rethink",
       "link": "https://www.youtube.com/watch?v=1ZRVg_br6XI",
-      "published": "17K",
+      "published": "18K",
       "description": "",
       "approx_traffic": "",
       "video_id": "1ZRVg_br6XI",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1ZRVg_br6XI! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1ZRVg_br6XI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1441,12 +1585,12 @@
     {
       "title": "Can you plan for a job that doesn’t exist? | FT Working It",
       "link": "https://www.youtube.com/watch?v=y3vlTh50hEM",
-      "published": "533K",
+      "published": "537K",
       "description": "",
       "approx_traffic": "",
       "video_id": "y3vlTh50hEM",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=y3vlTh50hEM! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=y3vlTh50hEM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1462,12 +1606,12 @@
     {
       "title": "Down but not out: why ESG investing isn’t going away | FT Rethink",
       "link": "https://www.youtube.com/watch?v=fE49-DYK0r8",
-      "published": "50K",
+      "published": "51K",
       "description": "",
       "approx_traffic": "",
       "video_id": "fE49-DYK0r8",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fE49-DYK0r8! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fE49-DYK0r8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1488,7 +1632,7 @@
       "approx_traffic": "",
       "video_id": "U959KG-3QTU",
       "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=U959KG-3QTU! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=U959KG-3QTU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_language": "",
       "transcript_language_code": "",
       "transcript_is_generated": false,
@@ -1502,10 +1646,10 @@
       "source_weight": 2
     },
     {
-      "title": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
-      "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
-      "published": "Mon, 21 Dec 2026 03:31:09 GMT",
-      "description": "More than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state",
+      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 19:28:28 GMT",
+      "description": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1514,10 +1658,10 @@
       "source_weight": 3
     },
     {
-      "title": "Has Australia’s economic luck finally run out?",
-      "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-      "published": "Mon, 21 Dec 2026 00:40:10 GMT",
-      "description": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+      "title": "Do countries need their own AI models?",
+      "link": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 18:26:03 GMT",
+      "description": "Non-US nations should look at sharing technology capabilities",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1526,10 +1670,10 @@
       "source_weight": 3
     },
     {
-      "title": "FirstFT: OpenAI faces harsher demands from lenders",
-      "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 21:59:56 GMT",
-      "description": "Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut",
+      "title": "Lebanon arrests top former officials over Beirut port blast",
+      "link": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 17:49:47 GMT",
+      "description": "Move raises hope that justice may finally be served for the families of the more than 200 people killed in 2020",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1538,10 +1682,10 @@
       "source_weight": 3
     },
     {
-      "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
-      "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 20:30:37 GMT",
-      "description": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "title": "Argentina taps China facility to ease debt repayment concerns",
+      "link": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 17:23:49 GMT",
+      "description": "Economy minister says $17bn bond repayments are covered after prolonged sell-off",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1550,10 +1694,10 @@
       "source_weight": 3
     },
     {
-      "title": "Burnham orders inquiry to find source of briefing against King Charles",
-      "link": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 20:19:24 GMT",
-      "description": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
+      "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
+      "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 16:26:38 GMT",
+      "description": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1562,10 +1706,10 @@
       "source_weight": 3
     },
     {
-      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-      "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 19:36:20 GMT",
-      "description": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "title": "Imperial Brands rejects new £29bn takeover proposal",
+      "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 15:55:36 GMT",
+      "description": "Cigarette maker says fourth bid from Altria and Japan Tobacco ‘significantly’ undervalues group",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1574,10 +1718,10 @@
       "source_weight": 3
     },
     {
-      "title": "Spanish corporate chiefs face uncertain future under new PM",
-      "link": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 19:00:01 GMT",
-      "description": "Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica",
+      "title": "EU and UK approve plan to delay EV tariffs",
+      "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 15:29:39 GMT",
+      "description": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1586,10 +1730,10 @@
       "source_weight": 3
     },
     {
-      "title": "US intelligence points to Russia in deadly Serbian blast",
-      "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-      "published": "Sun, 20 Dec 2026 18:28:16 GMT",
-      "description": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
+      "title": "EU sends officials to aid Serbia arms factory blast inquiry",
+      "link": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1",
+      "published": "Mon, 21 Dec 2026 15:10:02 GMT",
+      "description": "Authorities investigate explosions that destroyed Barič site and killed 16 people",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1598,10 +1742,10 @@
       "source_weight": 3
     },
     {
-      "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-      "link": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-      "published": "Sun, 20 Dec 2026 20:34:38 +0000",
-      "description": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+      "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+      "link": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
+      "published": "Mon, 21 Dec 2026 20:21:18 +0000",
+      "description": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1610,10 +1754,10 @@
       "source_weight": 2
     },
     {
-      "title": "Do My Colleagues Want to Ruin My Health?",
-      "link": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-      "published": "Sun, 20 Dec 2026 10:01:44 +0000",
-      "description": "Plus: Surprise days off and a co-worker who throws herself a party.",
+      "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+      "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+      "published": "Mon, 21 Dec 2026 20:41:49 +0000",
+      "description": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1622,10 +1766,10 @@
       "source_weight": 2
     },
     {
-      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-      "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-      "published": "Sun, 20 Dec 2026 14:15:01 +0000",
-      "description": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+      "published": "Mon, 21 Dec 2026 16:37:18 +0000",
+      "description": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1634,10 +1778,10 @@
       "source_weight": 2
     },
     {
-      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-      "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-      "published": "Sun, 20 Dec 2026 12:13:04 +0000",
-      "description": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "published": "Mon, 21 Dec 2026 16:37:33 +0000",
+      "description": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1646,10 +1790,10 @@
       "source_weight": 2
     },
     {
-      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-      "published": "Sun, 20 Dec 2026 20:59:44 +0000",
-      "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "published": "Mon, 21 Dec 2026 18:19:04 +0000",
+      "description": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1658,10 +1802,10 @@
       "source_weight": 2
     },
     {
-      "title": "Cancer Research Has Been Disrupted Under Trump",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-      "published": "Sun, 20 Dec 2026 18:38:26 +0000",
-      "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "published": "Mon, 21 Dec 2026 16:06:32 +0000",
+      "description": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1670,10 +1814,10 @@
       "source_weight": 2
     },
     {
-      "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
-      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "published": "Sun, 20 Dec 2026 17:48:15 +0000",
-      "description": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
+      "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+      "link": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+      "published": "Mon, 21 Dec 2026 13:18:07 +0000",
+      "description": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
@@ -1682,10 +1826,10 @@
       "source_weight": 2
     },
     {
-      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-      "link": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
-      "published": "Sat, 19 Dec 2026 13:00:05 +0000",
-      "description": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+      "title": "What You Could Get in First Class on Your Domestic Flight",
+      "link": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
+      "published": "Mon, 21 Dec 2026 10:02:09 +0000",
+      "description": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",

@@ -112,11 +112,11 @@
     "Investing.com Crypto News"
   ],
   "reference_headlines": [
-    "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-    "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-    "How the fight against financial crime is helping criminals",
+    "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
     "Here’s what happened in crypto today",
-    "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
+    "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+    "Bitcoin slides below $45k as ETF outflows, security fears weigh",
+    "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
@@ -179,9 +179,9 @@
     "closing_example": "다만 코인 시장은 같은 재료라도 해석이 빠르게 뒤집히는 편입니다. 그래서 강세 논리만 보지 말고, 유동성이 약해질 때 어떤 신호가 먼저 나오는지도 함께 체크하는 편이 안전합니다."
   },
   "score_breakdown": {
-    "total_score": 78.0,
+    "total_score": 77.0,
     "search_score": 24,
-    "timeliness_score": 16,
+    "timeliness_score": 13,
     "explanatory_score": 17,
     "monetization_score": 15,
     "risk_score": 3
