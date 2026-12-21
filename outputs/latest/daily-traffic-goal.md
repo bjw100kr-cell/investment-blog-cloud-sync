@@ -18,7 +18,6 @@
 - GA4/Search Console 연결 전이라 실제 200명 달성 여부를 자동 측정하기 어렵습니다.
 - 코인 시장이 Extreme Fear 상태라 단순 가격 전망보다 ETF 자금·달러·리스크 관리형 제목이 더 유리합니다.
 - 뉴스레터/텔레그램 재방문 동선이 없어 첫 방문자를 반복 방문으로 쌓기 어렵습니다.
-- 품질 게이트 needs_fix 글이 있어 발행 후보가 줄어듭니다.
 
 ## 다음 액션
 
@@ -30,8 +29,8 @@
 ## 후보 전체
 
 - `bitcoin` lane `crypto` / 예상 `95`명 / ready `True` / quality `pass`
-  - crypto signal: Fear/Greed 13: Extreme Fear zone
+  - crypto signal: Fear/Greed 14: Extreme Fear zone
 - `fomc` lane `macro` / 예상 `90`명 / ready `True` / quality `pass`
-- `us_index_flow` lane `us-stocks` / 예상 `0`명 / ready `True` / quality `needs_fix`
-- `ai_semiconductors` lane `us-stocks` / 예상 `0`명 / ready `False` / quality `unknown`
-- `tariffs_trade` lane `world-flow` / 예상 `0`명 / ready `True` / quality `review_before_publish`
+- `ai_semiconductors` lane `us-stocks` / 예상 `0`명 / ready `True` / quality `review_before_publish`
+- `cpi` lane `macro` / 예상 `0`명 / ready `False` / quality `unknown`
+- `china` lane `world-flow` / 예상 `0`명 / ready `True` / quality `review_before_publish`
