@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T20:59:25.201669+00:00",
+  "generated_at": "2026-12-22T06:14:50.495106+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 3,
+    "matched_keyword_count": 4,
     "unmatched_market_trend_count": 0,
-    "weak_trend_fallback_count": 3
+    "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
     {
@@ -14,20 +14,46 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3900,
+      "demand_signal_score": 3600,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 27,
+      "source_snapshot_score": 24,
       "source_count": 2,
       "source_names": [
         "Cointelegraph",
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
         "Here’s what happened in crypto today",
-        "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M"
+        "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+        "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 3600,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 24,
+      "source_count": 6,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times Home",
+        "Financial Times World",
+        "MarketWatch Breaking News",
+        "NYT Business"
+      ],
+      "sample_titles": [
+        "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+        "US lawmakers vote for sweeping controls on AI chip exports to China",
+        "What US chip export controls will mean for Nvidia and the world"
       ]
     },
     {
@@ -37,15 +63,14 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3500,
+      "demand_signal_score": 3200,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 23,
-      "source_count": 2,
+      "source_snapshot_score": 20,
+      "source_count": 1,
       "source_names": [
-        "Federal Reserve Monetary Policy Press",
-        "Reuters Markets via Google News RSS"
+        "Federal Reserve Monetary Policy Press"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
@@ -54,7 +79,7 @@
       ]
     },
     {
-      "keyword": "ai_semiconductors",
+      "keyword": "china",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
@@ -69,13 +94,13 @@
       "source_names": [
         "CNBC Top News",
         "Financial Times Home",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "Financial Times World",
+        "MarketWatch Breaking News"
       ],
       "sample_titles": [
-        "Anthropic and OpenAI announce new models as safety debate intensifies",
-        "AI chip export control bills up for House vote in Nvidia scandal's wake",
-        "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees"
+        "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+        "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "US lawmakers vote for sweeping controls on AI chip exports to China"
       ]
     }
   ],

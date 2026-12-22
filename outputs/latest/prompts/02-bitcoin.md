@@ -112,10 +112,10 @@
     "Investing.com Crypto News"
   ],
   "reference_headlines": [
-    "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
     "Here’s what happened in crypto today",
-    "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-    "Bitcoin slides below $45k as ETF outflows, security fears weigh",
+    "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment",
     "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
