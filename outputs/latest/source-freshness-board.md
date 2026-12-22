@@ -1,53 +1,54 @@
 # Source Freshness Board
 
 사용자에게 초안을 보여주기 전에, 근거 소스가 지금 시점에도 충분히 신선한지 확인하는 보드입니다.
-- generated_at: `2026-12-22T06:14:55.131083+00:00`
-- snapshot_generated_at: `2026-12-22T06:14:50.495106+00:00`
+- generated_at: `2026-12-22T19:05:57.692609+00:00`
+- snapshot_generated_at: `2026-12-22T19:05:53.586438+00:00`
 - snapshot_age_days: `0.0`
 - snapshot_status: `fresh`
-- counts: fresh `3` / aging `0` / stale `0` / unknown `0`
+- counts: fresh `2` / aging `0` / stale `1` / unknown `0`
 
-## 1. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
+## 1. FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
+
+- keyword: `fomc`
+- freshness_status: `stale`
+- newest_evidence_age_days: `13.0`
+- newest_evidence_iso: `2026-12-09T19:00:00+00:00`
+- quality_status: `pass` / ready_now `True`
+- summary: 핵심 근거가 이미 오래돼 그대로 올리기에는 위험합니다. 마지막 대표 근거: Federal Reserve issues FOMC statement
+- recommendation: 지금 상태로는 데일리 뉴스형 게시보다 refresh 후 재작성 또는 evergreen 해설형 전환이 더 안전합니다.
+- recovery_mode: `full_refresh_needed`
+- recovery_summary: 현재 fresh 근거가 없어서 먼저 전체 파이프라인을 다시 돌려 새 소스가 들어오는지 확인해야 합니다.
+- recovery_command: `bash scripts/run_pipeline.sh`
+- evidence: Federal Reserve Monetary Policy Press / 2026-12-09T19:00:00+00:00 / Federal Reserve issues FOMC statement
+- evidence: Federal Reserve Monetary Policy Press / 2026-12-09T19:00:00+00:00 / Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+- evidence: Federal Reserve Monetary Policy Press / 2026-10-28T18:00:00+00:00 / Federal Reserve issues FOMC statement
+
+## 2. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 
 - keyword: `bitcoin`
 - freshness_status: `fresh`
-- newest_evidence_age_days: `0.2`
-- newest_evidence_iso: `2026-12-22T00:25:54+00:00`
+- newest_evidence_age_days: `0.1`
+- newest_evidence_iso: `2026-12-22T17:15:35+00:00`
 - quality_status: `pass` / ready_now `True`
-- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Bitcoin wallet provider Casa warns of phishing after customer data breach
+- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
 - recommendation: 사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.
 - recovery_mode: `publish_direct`
 - recovery_summary: 현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.
-- evidence: Cointelegraph / 2026-12-22T00:25:54+00:00 / Bitcoin wallet provider Casa warns of phishing after customer data breach
-- evidence: Investing.com Crypto News / 2026-12-21 22:20:14 / Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment
-- evidence: Investing.com Crypto News / 2026-12-20 07:37:50 / Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?
+- evidence: Cointelegraph / 2026-12-22T17:15:35+00:00 / Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
+- evidence: Cointelegraph / 2026-12-22T13:00:00+00:00 / Bitcoin’s quantum dilemma could split the network in two, Shaulov says
+- evidence: Cointelegraph / 2026-12-22T11:40:44+00:00 / South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
 
-## 2. AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
+## 3. AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 
 - keyword: `ai_semiconductors`
 - freshness_status: `fresh`
 - newest_evidence_age_days: `0.0`
-- newest_evidence_iso: `2026-12-22T05:30:58+00:00`
+- newest_evidence_iso: `2026-12-22T18:25:04+00:00`
 - quality_status: `pass` / ready_now `True`
-- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: FirstFT: US lawmakers back curbs on AI chip exports to China
+- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight
 - recommendation: 사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.
 - recovery_mode: `publish_direct`
 - recovery_summary: 현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.
-- evidence: Financial Times World / 2026-12-22T05:30:58+00:00 / FirstFT: US lawmakers back curbs on AI chip exports to China
-- evidence: Financial Times World / 2026-12-22T05:12:13+00:00 / China summons its chipmakers over threat from new US export controls
-- evidence: Financial Times Home / 2026-12-22T05:12:13+00:00 / China summons its chipmakers over threat from new US controls
-
-## 3. 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
-
-- keyword: `china`
-- freshness_status: `fresh`
-- newest_evidence_age_days: `0.0`
-- newest_evidence_iso: `2026-12-22T05:30:58+00:00`
-- quality_status: `pass` / ready_now `True`
-- summary: 최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: FirstFT: US lawmakers back curbs on AI chip exports to China
-- recommendation: 사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.
-- recovery_mode: `publish_direct`
-- recovery_summary: 현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.
-- evidence: Financial Times World / 2026-12-22T05:30:58+00:00 / FirstFT: US lawmakers back curbs on AI chip exports to China
-- evidence: Financial Times World / 2026-12-22T05:12:13+00:00 / China summons its chipmakers over threat from new US export controls
-- evidence: Financial Times Home / 2026-12-22T05:12:13+00:00 / China summons its chipmakers over threat from new US controls
+- evidence: CNBC Top News / 2026-12-22T18:25:04+00:00 / Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight
+- evidence: Financial Times Home / 2026-12-22T18:25:03+00:00 / Chip stocks fall on US export curbs
+- evidence: MarketWatch Breaking News / 2026-12-22T18:10:00+00:00 / Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.

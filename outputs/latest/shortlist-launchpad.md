@@ -4,59 +4,59 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 - 원칙: 먼저 글을 읽고, 그 다음 confirm command 또는 helper apply command를 실행합니다.
 - item_count: `3`
 
-## 1. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
+## 1. FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
 
-- keyword `bitcoin` / publish `2026-12-23` / verdict `approve` / quality `pass`
+- keyword `fomc` / publish `2026-12-22` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- why_now: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
 - sample_headlines:
-  - Here’s what happened in crypto today
-  - Bitcoin wallet provider Casa warns of phishing after customer data breach
-  - Bank cyber incidents double in Europe as ECB flags AI, crypto risks
+  - Federal Reserve issues FOMC statement
+  - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+  - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
 - recent_evidence:
-  - Cointelegraph | 2026-12-22T00:25:54+00:00 | Bitcoin wallet provider Casa warns of phishing after customer data breach
-  - Investing.com Crypto News | 2026-12-21 22:20:14 | Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment
-  - Investing.com Crypto News | 2026-12-20 07:37:50 | Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?
-- confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
-- next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
-- helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin`
-- helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply`
+  - Federal Reserve Monetary Policy Press | 2026-12-09T19:00:00+00:00 | Federal Reserve issues FOMC statement
+  - Federal Reserve Monetary Policy Press | 2026-12-09T19:00:00+00:00 | Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+  - Federal Reserve Monetary Policy Press | 2026-10-28T18:00:00+00:00 | Federal Reserve issues FOMC statement
+- confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc`
+- next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc`
+- helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword fomc`
+- helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword fomc --apply`
 
 ## 2. AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 
 - keyword `ai_semiconductors` / publish `2026-12-24` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
+- why_now: 복수 소스 교차 확인 가능 (7개), 섹터/세계 흐름 연결 해설 가능
 - sample_headlines:
-  - House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
-  - US lawmakers vote for sweeping controls on AI chip exports to China
-  - What US chip export controls will mean for Nvidia and the world
+  - Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
+  - Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight
+  - Chip stocks fall on US export curbs
 - recent_evidence:
-  - Financial Times World | 2026-12-22T05:30:58+00:00 | FirstFT: US lawmakers back curbs on AI chip exports to China
-  - Financial Times World | 2026-12-22T05:12:13+00:00 | China summons its chipmakers over threat from new US export controls
-  - Financial Times Home | 2026-12-22T05:12:13+00:00 | China summons its chipmakers over threat from new US controls
+  - CNBC Top News | 2026-12-22T18:25:04+00:00 | Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight
+  - Financial Times Home | 2026-12-22T18:25:03+00:00 | Chip stocks fall on US export curbs
+  - MarketWatch Breaking News | 2026-12-22T18:10:00+00:00 | Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.
 - confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors`
 - next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords ai_semiconductors`
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors`
 - helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors --apply`
 
-## 3. 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
+## 3. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 
-- keyword `china` / publish `2026-12-25` / verdict `approve` / quality `pass`
+- keyword `bitcoin` / publish `2026-12-23` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
+- why_now: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
 - sample_headlines:
-  - House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
-  - China's record-low bond yields are stoking worries of a Japan-style stagnation
-  - US lawmakers vote for sweeping controls on AI chip exports to China
+  - Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
+  - Here’s what happened in crypto today
+  - Bitcoin’s quantum dilemma could split the network in two, Shaulov says
 - recent_evidence:
-  - Financial Times World | 2026-12-22T05:30:58+00:00 | FirstFT: US lawmakers back curbs on AI chip exports to China
-  - Financial Times World | 2026-12-22T05:12:13+00:00 | China summons its chipmakers over threat from new US export controls
-  - Financial Times Home | 2026-12-22T05:12:13+00:00 | China summons its chipmakers over threat from new US controls
-- confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china`
-- next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china`
-- helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword china`
-- helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword china --apply`
+  - Cointelegraph | 2026-12-22T17:15:35+00:00 | Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
+  - Cointelegraph | 2026-12-22T13:00:00+00:00 | Bitcoin’s quantum dilemma could split the network in two, Shaulov says
+  - Cointelegraph | 2026-12-22T11:40:44+00:00 | South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+- confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
+- next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
+- helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin`
+- helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply`

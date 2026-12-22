@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-22T06:14:50.495106+00:00`
+- 생성 시각: `2026-12-22T19:05:53.586438+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -8,10 +8,10 @@
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `86.0`
-- 점수 구성: 검색성 19 / 시의성 25 / 설명가치 20 / 수익성 14 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 공식 소스 기반 확인 가능, 거시 해설형 글로 전환 가치 높음
-- 소스: Federal Reserve Monetary Policy Press
+- 총점: `91.0`
+- 점수 구성: 검색성 23 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 소스: Federal Reserve Monetary Policy Press, Financial Times World
 - 제목 후보:
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유
@@ -27,15 +27,16 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
+  - Fed to deliver more tightening in first half of 2027
 
 ## 2. bitcoin
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `77.0`
-- 점수 구성: 검색성 24 / 시의성 13 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 5
+- 총점: `78.0`
+- 점수 구성: 검색성 24 / 시의성 16 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 3
 - 추천 이유: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: BTCUSDT 24h change -2.03%; Fear/Greed 12: Extreme Fear zone
+- 코인 시장 신호: Fear/Greed 12: Extreme Fear zone
 - 소스: Cointelegraph, Investing.com Crypto News
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
@@ -48,20 +49,20 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
+  - Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
   - Here’s what happened in crypto today
-  - Bitcoin wallet provider Casa warns of phishing after customer data breach
-  - Bank cyber incidents double in Europe as ECB flags AI, crypto risks
-  - Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment
-  - Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?
+  - Bitcoin’s quantum dilemma could split the network in two, Shaulov says
+  - Russia passes bill with up to 5 years in prison for illegal crypto mining
+  - Banks vs crypto: Who is more resilient to AI and quantum threats?
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `86.0`
-- 점수 구성: 검색성 26 / 시의성 21 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- 총점: `85.0`
+- 점수 구성: 검색성 26 / 시의성 21 / 설명가치 18 / 수익성 15 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (7개), 섹터/세계 흐름 연결 해설 가능
+- 소스: CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -73,20 +74,20 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
-  - House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
-  - US lawmakers vote for sweeping controls on AI chip exports to China
+  - Bitcoin holds near $45K as chip stocks fall, investors await US inflation data
+  - Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight
+  - Chip stocks fall on US export curbs
   - What US chip export controls will mean for Nvidia and the world
   - Anthropic expects self-improving AI to arrive by next summer
-  - Asian shares drift as US chip curb sours AI mood - Reuters
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `81.0`
-- 점수 구성: 검색성 23 / 시의성 20 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News
+- 총점: `64.0`
+- 점수 구성: 검색성 11 / 시의성 15 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Financial Times Home, MarketWatch Breaking News, NYT Business
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -98,20 +99,18 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout
-  - China's record-low bond yields are stoking worries of a Japan-style stagnation
-  - US lawmakers vote for sweeping controls on AI chip exports to China
   - China summons its chipmakers over threat from new US controls
-  - Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.
+  - Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.
+  - U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan
 
 ## 5. treasury_yields
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `69.0`
-- 점수 구성: 검색성 13 / 시의성 15 / 설명가치 18 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: CNBC Top News, Financial Times Home, Financial Times World
+- 총점: `75.0`
+- 점수 구성: 검색성 15 / 시의성 20 / 설명가치 19 / 수익성 15 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
+- 소스: CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World
 - 제목 후보:
   - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유
   - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유: 지금 시장이 반응하는 이유
@@ -123,6 +122,7 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - China's record-low bond yields are stoking worries of a Japan-style stagnation
+  - South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+  - IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected
   - Euro set for biggest yearly drop in more than a decade
   - Euro set for biggest yearly drop in more than a decade

@@ -112,11 +112,11 @@
     "Investing.com Crypto News"
   ],
   "reference_headlines": [
+    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
     "Here’s what happened in crypto today",
-    "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-    "Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment",
-    "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?"
+    "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+    "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+    "Banks vs crypto: Who is more resilient to AI and quantum threats?"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [
@@ -179,9 +179,9 @@
     "closing_example": "다만 코인 시장은 같은 재료라도 해석이 빠르게 뒤집히는 편입니다. 그래서 강세 논리만 보지 말고, 유동성이 약해질 때 어떤 신호가 먼저 나오는지도 함께 체크하는 편이 안전합니다."
   },
   "score_breakdown": {
-    "total_score": 77.0,
+    "total_score": 78.0,
     "search_score": 24,
-    "timeliness_score": 13,
+    "timeliness_score": 16,
     "explanatory_score": 17,
     "monetization_score": 15,
     "risk_score": 3
