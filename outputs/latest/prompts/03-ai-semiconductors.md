@@ -109,19 +109,19 @@
   "cta": "반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.",
   "source_names": [
     "CNBC Top News",
-    "Cointelegraph",
     "Financial Times Home",
     "Financial Times World",
+    "Investing.com Crypto News",
     "MarketWatch Breaking News",
     "NYT Business",
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-    "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-    "Chip stocks fall on US export curbs",
-    "What US chip export controls will mean for Nvidia and the world",
-    "Anthropic expects self-improving AI to arrive by next summer"
+    "Trump leaves open whether he’ll sign AI chip export control bill",
+    "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+    "Zcash rallies 31% as Anthropic research puts quantum-resistant crypto in focus",
+    "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+    "Stocks stumble as sweeping US chip curbs rattle sentiment - Reuters"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -184,12 +184,12 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 85.0,
+    "total_score": 86.0,
     "search_score": 26,
     "timeliness_score": 21,
-    "explanatory_score": 18,
+    "explanatory_score": 17,
     "monetization_score": 15,
-    "risk_score": 5
+    "risk_score": 7
   },
   "reference_editorial_pattern_name": "search_explainer",
   "reference_editorial_pattern": {
