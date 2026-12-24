@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-24T05:39:57.333486+00:00`
+- 생성 시각: `2026-12-24T18:37:19.263450+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -8,10 +8,10 @@
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `94.0`
-- 점수 구성: 검색성 26 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: Federal Reserve Monetary Policy Press, NYT Business, Reuters Markets via Google News RSS
+- 총점: `91.0`
+- 점수 구성: 검색성 23 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 소스: Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
 - 제목 후보:
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유
@@ -27,17 +27,17 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
-  - Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters
+  - Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters
 
 ## 2. bitcoin
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
 - 총점: `87.0`
-- 점수 구성: 검색성 29 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 3 / 코인시장신호 3
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: Fear/Greed 13: Extreme Fear zone
-- 소스: Cointelegraph, Financial Times Home, Investing.com Crypto News, NYT Business
+- 점수 구성: 검색성 29 / 시의성 18 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 3 / 코인시장신호 5
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 코인 시장 신호: BTCUSDT 24h change 3.88%; Fear/Greed 13: Extreme Fear zone
+- 소스: Cointelegraph, Financial Times Home, Investing.com Crypto News
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유
@@ -49,20 +49,20 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
-  - Over 70% of surveyed Korean banks, brokers eye stablecoin deals
-  - Singapore police, Tether recover $3.8M in stolen crypto in 6 hours
-  - Crypto wallet tracker Cielo to shut down five months after trading bot acquisition
-  - Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits
-  - Bitcoin trades near $47K as US inflation fuels rate hike expectations
+  - Butter Network urges users to revoke token approvals as exploit losses top $3 million
+  - Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+  - Here’s what happened in crypto today
+  - Russia’s largest bank Sberbank rolls out crypto trading
+  - Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `86.0`
-- 점수 구성: 검색성 26 / 시의성 21 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, Investing.com Crypto News, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- 총점: `78.0`
+- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 18 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Investing.com Crypto News, MarketWatch Breaking News, NYT Business, 무역킹 Trade King YouTube
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -74,20 +74,20 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
-  - AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
-  - From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
-  - Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
-  - U.S., China extend trade truce by six months as Trump weighs AI chip export bill
-  - Trump leaves open whether he’ll sign AI chip export control bill
+  - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
+  - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
+  - How Nvidia tumbled from its perch as the world’s most valuable company — in one chart
+  - Singapore to Bring Criminal Charges Against Megaspeed
+  - How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `85.0`
-- 점수 구성: 검색성 26 / 시의성 21 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- 총점: `77.0`
+- 점수 구성: 검색성 18 / 시의성 21 / 설명가치 19 / 수익성 14 / 리스크역점수 5 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
+- 소스: Cointelegraph, Financial Times World, NYT Business, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -99,24 +99,24 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - U.S., China extend trade truce by six months as Trump weighs AI chip export bill
-  - Trump leaves open whether he’ll sign AI chip export control bill
+  - Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+  - Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
+  - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
   - US and China agree 6-month extension to trade truce
-  - Is this the end for Nvidia in China?
-  - US, China trade truce lends Christmas lift to stocks - Reuters
+  - U.S. and China Extend Trade Truce to July
 
-## 5. cpi
+## 5. treasury_yields
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `82.0`
-- 점수 구성: 검색성 22 / 시의성 20 / 설명가치 19 / 수익성 15 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
-- 소스: Cointelegraph, Financial Times Home, NYT Business, Reuters Markets via Google News RSS
+- 총점: `67.0`
+- 점수 구성: 검색성 12 / 시의성 15 / 설명가치 19 / 수익성 15 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
+- 소스: Cointelegraph, Financial Times World, MarketWatch Breaking News
 - 제목 후보:
-  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유
-  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유: 지금 시장이 반응하는 이유
-  - CPI 발표 후 금리와 나스닥, 비트코인이 같이 움직이는 이유: 주식·코인 흐름 함께 보기
+  - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유
+  - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유: 지금 시장이 반응하는 이유
+  - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유: 주식·코인 흐름 함께 보기
 - 글 구조:
   - 왜 지금 이 이슈가 중요한가
   - 실제로 발표되거나 벌어진 일
@@ -124,8 +124,6 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - Bitcoin trades near $47K as US inflation fuels rate hike expectations
-  - Tokyo’s dying nightlife
-  - Indian shares subdued at the open as US inflation data reinforces rate hike bets - Reuters
-  - Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters
-  - Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters
+  - US Treasury finalizes rules for state oversight of stablecoins
+  - Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027
+  - US and China agree 6-month extension to trade truce
