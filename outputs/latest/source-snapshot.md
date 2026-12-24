@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-23T18:55:35.068064+00:00`
+- 생성 시각: `2026-12-24T05:39:57.333486+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -88,54 +88,49 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `fomc`: score 37, source_count 5, sources CNBC Top News, Federal Reserve Monetary Policy Press, Financial Times World, NYT Business, Reuters Markets via Google News RSS
-- `bitcoin`: score 35, source_count 4, sources CNBC Top News, Cointelegraph, Investing.com Crypto News, NYT Business
-- `cpi`: score 23, source_count 5, sources CNBC Top News, Cointelegraph, Financial Times World, NYT Business, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 16, source_count 5, sources CNBC Top News, Financial Times Home, Investing.com Crypto News, MarketWatch Breaking News, NYT Business
-- `dollar`: score 9, source_count 1, sources Reuters Markets via Google News RSS
-- `pce`: score 8, source_count 3, sources CNBC Top News, Financial Times World, NYT Business
-- `us_index_flow`: score 8, source_count 3, sources CNBC Top News, Financial Times Home, MarketWatch Breaking News
-- `oil`: score 7, source_count 3, sources Financial Times Home, Financial Times YouTube, NYT Business
-- `ethereum`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
+- `bitcoin`: score 44, source_count 4, sources Cointelegraph, Financial Times Home, Investing.com Crypto News, NYT Business
+- `ai_semiconductors`: score 33, source_count 6, sources CNBC Top News, Financial Times Home, Investing.com Crypto News, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `fomc`: score 25, source_count 3, sources Federal Reserve Monetary Policy Press, NYT Business, Reuters Markets via Google News RSS
+- `china`: score 24, source_count 6, sources CNBC Top News, Financial Times Home, Financial Times World, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `cpi`: score 20, source_count 4, sources Cointelegraph, Financial Times Home, NYT Business, Reuters Markets via Google News RSS
+- `oil`: score 7, source_count 3, sources Financial Times YouTube, NYT Business, Reuters Markets via Google News RSS
 - `treasury_yields`: score 6, source_count 2, sources Financial Times Home, Financial Times World
+- `crypto_etf`: score 3, source_count 1, sources Cointelegraph
+- `us_big_tech`: score 3, source_count 1, sources CNBC Top News
+- `ethereum`: score 3, source_count 1, sources Investing.com Crypto News
 
 ## 오늘의 글감 후보
 
-- `fomc`: score 37, headlines 10
+- `bitcoin`: score 44, headlines 15
+  - Over 70% of surveyed Korean banks, brokers eye stablecoin deals
+  - Singapore police, Tether recover $3.8M in stolen crypto in 6 hours
+  - Crypto wallet tracker Cielo to shut down five months after trading bot acquisition
+- `ai_semiconductors`: score 33, headlines 12
+  - AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
+  - From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
+  - Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
+- `fomc`: score 25, headlines 6
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `bitcoin`: score 35, headlines 12
-  - Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits
+- `china`: score 24, headlines 9
+  - U.S., China extend trade truce by six months as Trump weighs AI chip export bill
+  - Trump leaves open whether he’ll sign AI chip export control bill
+  - US and China agree 6-month extension to trade truce
+- `cpi`: score 20, headlines 7
   - Bitcoin trades near $47K as US inflation fuels rate hike expectations
-  - How to survive a merry little crypto interrogation this Christmas
-- `cpi`: score 23, headlines 8
-  - Bitcoin trades near $47K as US inflation fuels rate hike expectations
-  - Core inflation accelerated to a three-year high, Fed’s preferred measure shows
-  - Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters
-- `ai_semiconductors`: score 16, headlines 6
-  - Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
-  - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
-  - Zcash rallies 31% as Anthropic research puts quantum-resistant crypto in focus
-- `dollar`: score 9, headlines 3
-  - Dollar may wrong-foot bears again in 2027, investors say - Reuters
-  - Wall Street, dollar higher after US inflation report as AI doubts linger - Reuters
-  - Dollar gains as inflation, growth data back Fed hike bets - Reuters
-- `pce`: score 8, headlines 3
-  - Core inflation accelerated to a three-year high, Fed’s preferred measure shows
-  - High PCE inflation reinforces hawkish Fed stance
-  - Price Increases Kept Pressure on U.S. Consumers in November
-- `us_index_flow`: score 8, headlines 3
-  - UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
-  - The stock market winners and losers of 2026
-  - Why history gives the stock market a 74.1% chance of rising again in 2027
+  - Tokyo’s dying nightlife
+  - Indian shares subdued at the open as US inflation data reinforces rate hike bets - Reuters
 - `oil`: score 7, headlines 3
-  - Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast
+  - Oil falls on Trump comments ruling out immediate Iran action - Reuters
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
   - How the U.S. Blockade Has Crushed Iran’s Oil Exports
-- `ethereum`: score 6, headlines 2
-  - Ethereum devs back PQ Orbit for post-quantum consensus upgrade
-  - Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027
 - `treasury_yields`: score 6, headlines 2
-  - US new home sales fall to four-year low
-  - US new home sales fall to four-year low
+  - US and China agree 6-month extension to trade truce
+  - US and China agree 6-month extension to trade truce
+- `crypto_etf`: score 3, headlines 1
+  - Bitcoin trades near $47K as US inflation fuels rate hike expectations
+- `ethereum`: score 3, headlines 1
+  - Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027
+- `us_big_tech`: score 3, headlines 1
+  - AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
