@@ -109,17 +109,17 @@
   "cta": "반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.",
   "source_names": [
     "Financial Times Home",
+    "Financial Times World",
     "Investing.com Crypto News",
-    "NYT Business",
     "Reuters Markets via Google News RSS",
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
     "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
-    "Trump set to impose export controls on AI chips to China",
+    "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
     "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
     "331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?",
-    "Singapore to Bring Criminal Charges Against Megaspeed"
+    "US chip controls would cause ‘massive shocks’ to supply chains, warns China"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -182,9 +182,9 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 82.0,
-    "search_score": 21,
-    "timeliness_score": 21,
+    "total_score": 77.0,
+    "search_score": 19,
+    "timeliness_score": 18,
     "explanatory_score": 18,
     "monetization_score": 15,
     "risk_score": 7

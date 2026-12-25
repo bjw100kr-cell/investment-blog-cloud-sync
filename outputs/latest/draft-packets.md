@@ -1,6 +1,6 @@
 # 초안 생성 패킷
 
-- 생성 시각: `2026-12-25T05:29:02.003390+00:00`
+- 생성 시각: `2026-12-25T18:37:53.883274+00:00`
 
 ## 1. fomc
 
@@ -76,7 +76,7 @@
 
 - 추천 제목: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 - 각도: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 점수: 86.0
+- 점수: 85.0
 - 톤 목표: 흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -136,17 +136,17 @@
 - CTA: 비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - 6 of the biggest crypto security questions this year
-  - Butter Network urges users to revoke token approvals as exploit losses top $3 million
-  - Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
-  - Russia’s largest bank Sberbank rolls out crypto trading
-  - Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+  - Bitcoin went mainstream, but can it stay revolutionary?
+  - Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
+  - Here’s what happened in crypto today
+  - Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+  - Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
 
 ## 3. ai_semiconductors
 
 - 추천 제목: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 - 각도: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 82.0
+- 점수: 77.0
 - 톤 목표: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
 - 편집 패턴: search_explainer
 - 대체 제목:
@@ -207,16 +207,16 @@
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
   - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
-  - Trump set to impose export controls on AI chips to China
+  - US chip controls would cause ‘massive shocks’ to supply chains, warns China
   - Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters
   - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
-  - Singapore to Bring Criminal Charges Against Megaspeed
+  - US chip controls would cause ‘massive shocks’ to supply chains, warns China
 
 ## 4. china
 
 - 추천 제목: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
 - 각도: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 69.0
+- 점수: 72.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -276,7 +276,7 @@
 - CTA: 이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
-  - Trump set to impose export controls on AI chips to China
+  - US chip controls would cause ‘massive shocks’ to supply chains, warns China
+  - China's central bank vows to maintain financial market stability - Reuters
   - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
-  - U.S. and China Extend Trade Truce to July
+  - US chip controls would cause ‘massive shocks’ to supply chains, warns China
