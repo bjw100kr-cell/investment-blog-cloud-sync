@@ -108,14 +108,14 @@
   "disclaimer": "이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.",
   "cta": "비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.",
   "source_names": [
+    "CNBC Top News",
     "Cointelegraph",
-    "Financial Times Home",
     "Investing.com Crypto News"
   ],
   "reference_headlines": [
+    "6 of the biggest crypto security questions this year",
     "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
     "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-    "Here’s what happened in crypto today",
     "Russia’s largest bank Sberbank rolls out crypto trading",
     "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce"
   ],
@@ -180,8 +180,8 @@
     "closing_example": "다만 코인 시장은 같은 재료라도 해석이 빠르게 뒤집히는 편입니다. 그래서 강세 논리만 보지 말고, 유동성이 약해질 때 어떤 신호가 먼저 나오는지도 함께 체크하는 편이 안전합니다."
   },
   "score_breakdown": {
-    "total_score": 87.0,
-    "search_score": 29,
+    "total_score": 86.0,
+    "search_score": 28,
     "timeliness_score": 18,
     "explanatory_score": 17,
     "monetization_score": 15,

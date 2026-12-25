@@ -116,7 +116,7 @@
     "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "Federal Reserve issues FOMC statement",
-    "Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters"
+    "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters"
   ],
   "voice_profile": "뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.",
   "human_touch_requirements": [
