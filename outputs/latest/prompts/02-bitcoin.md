@@ -113,11 +113,11 @@
     "Investing.com Crypto News"
   ],
   "reference_headlines": [
+    "EU’s MiCA crypto register shows cracks 2 years after rollout",
     "Bitcoin went mainstream, but can it stay revolutionary?",
     "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
     "Here’s what happened in crypto today",
-    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows"
+    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
   ],
   "voice_profile": "흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.",
   "human_touch_requirements": [

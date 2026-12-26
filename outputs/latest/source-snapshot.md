@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-26T05:25:19.743998+00:00`
+- 생성 시각: `2026-12-26T17:36:26.671473+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -25,6 +25,18 @@
 
 ## 유튜브 transcript 포인트
 
+- `무역킹 Trade King YouTube` / 10. Why Did God Create the Tree of Knowledge of Good and Evil? (Sunday School: Antichrist)
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=hlppV8ZuQ6c! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / Free 'AI for All': Never Input This
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=h8kKQcf_Y50! This is most likely caused by:
@@ -33,9 +45,8 @@ YouTube is blocking requests from your IP. This usually is due to one of the fol
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / Christmas Special: Is Jesus Not One of the Four Great Sages? His Own Words on His True Identity
@@ -46,9 +57,8 @@ YouTube is blocking requests from your IP. This usually is due to one of the fol
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
@@ -59,9 +69,8 @@ YouTube is blocking requests from your IP. This usually is due to one of the fol
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / 174 Public Institutions to Relocate: Why is the Bank of Korea Being Singled Out for a Move to Sej...
@@ -72,9 +81,8 @@ YouTube is blocking requests from your IP. This usually is due to one of the fol
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / 3. AI Will Even Develop Drugs… In 2027, Will Korea Just Be a Consumer? (Elad Gil Part 3)
@@ -85,65 +93,55 @@ YouTube is blocking requests from your IP. This usually is due to one of the fol
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two things you can do to work around this:
-1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
-2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
 
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / 12. An AI Jesus Has Appeared, Confessions and All? (Sunday School: The Antichrist)
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=v-CuHXK4ed4! This is most likely caused by:
-
-The video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 
 ## 상위 키워드
 
 - `bitcoin`: score 42, source_count 3, sources CNBC Top News, Cointelegraph, Investing.com Crypto News
+- `ai_semiconductors`: score 23, source_count 4, sources Google Trends US, Investing.com Crypto News, MarketWatch Breaking News, 무역킹 Trade King YouTube
 - `fomc`: score 20, source_count 1, sources Federal Reserve Monetary Policy Press
-- `china`: score 15, source_count 4, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `ai_semiconductors`: score 12, source_count 4, sources Financial Times World, Investing.com Crypto News, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `us_index_flow`: score 9, source_count 3, sources CNBC Top News, Financial Times Home, Financial Times World
-- `us_big_tech`: score 9, source_count 2, sources Financial Times Home, Financial Times World
+- `china`: score 9, source_count 2, sources Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
+- `us_index_flow`: score 8, source_count 3, sources CNBC Top News, Financial Times Home, MarketWatch Breaking News
 - `ethereum`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
-- `oil`: score 5, source_count 2, sources Financial Times World, Financial Times YouTube
-- `dollar`: score 3, source_count 1, sources Reuters Markets via Google News RSS
+- `us_big_tech`: score 5, source_count 2, sources Financial Times Home, MarketWatch Breaking News
+- `cpi`: score 3, source_count 1, sources Reuters Markets via Google News RSS
+- `oil`: score 2, source_count 1, sources Financial Times YouTube
 - `tariffs_trade`: score 2, source_count 1, sources Financial Times YouTube
 
 ## 오늘의 글감 후보
 
 - `bitcoin`: score 42, headlines 14
+  - EU’s MiCA crypto register shows cracks 2 years after rollout
   - Bitcoin went mainstream, but can it stay revolutionary?
   - Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
-  - Here’s what happened in crypto today
+- `ai_semiconductors`: score 23, headlines 4
+  - chip kelly
+  - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
+  - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
 - `fomc`: score 20, headlines 4
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `china`: score 15, headlines 5
-  - China on course for $300bn tax record after crackdown on wealthy
-  - China plans to boost spending next year to prop up economy - Reuters
+- `china`: score 9, headlines 3
+  - China's lab-grown diamond boom, fading demand squeeze global industry - Reuters
   - China's central bank vows to maintain financial market stability - Reuters
-- `ai_semiconductors`: score 12, headlines 4
-  - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
-  - Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters
   - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
-- `us_big_tech`: score 9, headlines 3
-  - Amazon falls further behind Starlink in satellite internet race
-  - Amazon opens door to AI shopping assistants despite ad revenue threat
-  - Amazon opens door to AI shopping assistants despite ad revenue threat
-- `us_index_flow`: score 9, headlines 3
+- `us_index_flow`: score 8, headlines 3
   - UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
   - The wild year in the world’s hottest stock market
-  - The wild year in the world’s hottest stock market
+  - The S&P 500’s earnings growth runs through Nvidia and Micron — for now
 - `ethereum`: score 6, headlines 2
   - Lido operator Launchnodes to exit Ethereum validators following security breach
   - Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027
-- `oil`: score 5, headlines 2
+- `us_big_tech`: score 5, headlines 2
+  - Amazon falls further behind Starlink in satellite internet race
+  - I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?
+- `cpi`: score 3, headlines 1
+  - Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters
+- `oil`: score 2, headlines 1
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
-  - Energy-importing countries paid $680bn extra for fuel in 2026
-- `dollar`: score 3, headlines 1
-  - Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters
 - `tariffs_trade`: score 2, headlines 1
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
