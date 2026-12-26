@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-25T18:37:53.883274+00:00`
+- 생성 시각: `2026-12-26T05:25:19.743998+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -101,15 +101,15 @@ If you are sure that the described cause is not responsible for this error and t
 ## 상위 키워드
 
 - `bitcoin`: score 42, source_count 3, sources CNBC Top News, Cointelegraph, Investing.com Crypto News
-- `fomc`: score 23, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
-- `ai_semiconductors`: score 15, source_count 5, sources Financial Times Home, Financial Times World, Investing.com Crypto News, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `china`: score 12, source_count 4, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
-- `oil`: score 8, source_count 3, sources Financial Times World, Financial Times YouTube, Reuters Markets via Google News RSS
-- `us_big_tech`: score 6, source_count 2, sources Financial Times Home, Financial Times World
-- `dollar`: score 6, source_count 1, sources Reuters Markets via Google News RSS
-- `us_index_flow`: score 5, source_count 2, sources CNBC Top News, MarketWatch Breaking News
-- `tariffs_trade`: score 5, source_count 2, sources Financial Times World, Financial Times YouTube
-- `ethereum`: score 3, source_count 1, sources Investing.com Crypto News
+- `fomc`: score 20, source_count 1, sources Federal Reserve Monetary Policy Press
+- `china`: score 15, source_count 4, sources Financial Times Home, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
+- `ai_semiconductors`: score 12, source_count 4, sources Financial Times World, Investing.com Crypto News, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
+- `us_index_flow`: score 9, source_count 3, sources CNBC Top News, Financial Times Home, Financial Times World
+- `us_big_tech`: score 9, source_count 2, sources Financial Times Home, Financial Times World
+- `ethereum`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
+- `oil`: score 5, source_count 2, sources Financial Times World, Financial Times YouTube
+- `dollar`: score 3, source_count 1, sources Reuters Markets via Google News RSS
+- `tariffs_trade`: score 2, source_count 1, sources Financial Times YouTube
 
 ## 오늘의 글감 후보
 
@@ -117,33 +117,33 @@ If you are sure that the described cause is not responsible for this error and t
   - Bitcoin went mainstream, but can it stay revolutionary?
   - Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
   - Here’s what happened in crypto today
-- `fomc`: score 23, headlines 5
+- `fomc`: score 20, headlines 4
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `ai_semiconductors`: score 15, headlines 5
-  - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
-  - US chip controls would cause ‘massive shocks’ to supply chains, warns China
-  - Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters
-- `china`: score 12, headlines 4
-  - US chip controls would cause ‘massive shocks’ to supply chains, warns China
+- `china`: score 15, headlines 5
+  - China on course for $300bn tax record after crackdown on wealthy
+  - China plans to boost spending next year to prop up economy - Reuters
   - China's central bank vows to maintain financial market stability - Reuters
+- `ai_semiconductors`: score 12, headlines 4
+  - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
+  - Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters
   - 331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?
-- `oil`: score 8, headlines 3
-  - Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters
+- `us_big_tech`: score 9, headlines 3
+  - Amazon falls further behind Starlink in satellite internet race
+  - Amazon opens door to AI shopping assistants despite ad revenue threat
+  - Amazon opens door to AI shopping assistants despite ad revenue threat
+- `us_index_flow`: score 9, headlines 3
+  - UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
+  - The wild year in the world’s hottest stock market
+  - The wild year in the world’s hottest stock market
+- `ethereum`: score 6, headlines 2
+  - Lido operator Launchnodes to exit Ethereum validators following security breach
+  - Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027
+- `oil`: score 5, headlines 2
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
   - Energy-importing countries paid $680bn extra for fuel in 2026
-- `dollar`: score 6, headlines 2
+- `dollar`: score 3, headlines 1
   - Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters
-  - Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters
-- `us_big_tech`: score 6, headlines 2
-  - Amazon opens door to AI shopping assistants despite ad revenue threat
-  - Amazon opens door to AI shopping assistants despite ad revenue threat
-- `tariffs_trade`: score 5, headlines 2
+- `tariffs_trade`: score 2, headlines 1
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
-  - Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
-- `us_index_flow`: score 5, headlines 2
-  - UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
-  - Is the stock market open on Christmas? Will the post office deliver mail?
-- `ethereum`: score 3, headlines 1
-  - Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027

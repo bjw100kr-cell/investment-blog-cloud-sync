@@ -114,7 +114,8 @@
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+    "China on course for $300bn tax record after crackdown on wealthy",
+    "China plans to boost spending next year to prop up economy - Reuters",
     "China's central bank vows to maintain financial market stability - Reuters",
     "331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?",
     "US chip controls would cause ‘massive shocks’ to supply chains, warns China"
@@ -180,9 +181,9 @@
     "closing_example": "여기서 진짜 봐야 할 건 다음 이벤트입니다. 이번 발표가 끝이 아니라, 다음 CPI나 고용지표에서 같은 방향이 확인되는지가 더 중요할 수 있습니다."
   },
   "score_breakdown": {
-    "total_score": 72.0,
-    "search_score": 16,
-    "timeliness_score": 17,
+    "total_score": 78.0,
+    "search_score": 19,
+    "timeliness_score": 20,
     "explanatory_score": 18,
     "monetization_score": 14,
     "risk_score": 7
