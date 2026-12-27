@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T05:12:10+00:00",
+  "generated_at": "2026-12-27T17:57:38+00:00",
   "status": "ok",
   "providers": {
     "binance_plugin": false,
-    "binance_public_api": true,
-    "coingecko_public_api": false,
+    "binance_public_api": false,
+    "coingecko_public_api": true,
     "alternative_fear_greed": true
   },
   "market": {
     "sentiment": "extreme_fear",
-    "average_change_percent_24h": 0.43,
-    "tracked_quote_volume_24h": 904432858.49,
+    "average_change_percent_24h": 0.67,
+    "tracked_quote_volume_24h": 21144039187.0,
     "signal_strength": 4
   },
   "fear_greed": {
@@ -23,50 +23,56 @@
     {
       "symbol": "BTCUSDT",
       "keyword": "bitcoin",
-      "last_price": 49231.91,
-      "price_change_percent_24h": 0.563,
-      "quote_volume_24h": 536278230.8596164,
-      "trade_count_24h": 1764921
+      "last_price": 49963.0,
+      "price_change_percent_24h": 1.26066,
+      "quote_volume_24h": 14597390870.0,
+      "trade_count_24h": 0,
+      "provider": "coingecko_public_api"
     },
     {
       "symbol": "ETHUSDT",
       "keyword": "ethereum",
-      "last_price": 1578.64,
-      "price_change_percent_24h": 1.279,
-      "quote_volume_24h": 228550450.816986,
-      "trade_count_24h": 983220
+      "last_price": 1600.17,
+      "price_change_percent_24h": 1.47133,
+      "quote_volume_24h": 4594008575.0,
+      "trade_count_24h": 0,
+      "provider": "coingecko_public_api"
     },
     {
       "symbol": "SOLUSDT",
       "keyword": "crypto_etf",
-      "last_price": 59.93,
-      "price_change_percent_24h": 0.284,
-      "quote_volume_24h": 79621447.60636,
-      "trade_count_24h": 191450
+      "last_price": 60.68,
+      "price_change_percent_24h": 1.05245,
+      "quote_volume_24h": 976921860.0,
+      "trade_count_24h": 0,
+      "provider": "coingecko_public_api"
     },
     {
       "symbol": "XRPUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.8022,
-      "price_change_percent_24h": 0.225,
-      "quote_volume_24h": 31838353.47906,
-      "trade_count_24h": 115849
+      "last_price": 0.804036,
+      "price_change_percent_24h": 0.14801,
+      "quote_volume_24h": 516034855.0,
+      "trade_count_24h": 0,
+      "provider": "coingecko_public_api"
     },
     {
       "symbol": "BNBUSDT",
       "keyword": "crypto_etf",
-      "last_price": 468.0,
-      "price_change_percent_24h": 1.474,
-      "quote_volume_24h": 17492488.1256,
-      "trade_count_24h": 109967
+      "last_price": 469.39,
+      "price_change_percent_24h": 0.71728,
+      "quote_volume_24h": 244841390.0,
+      "trade_count_24h": 0,
+      "provider": "coingecko_public_api"
     },
     {
       "symbol": "DOGEUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.04851,
-      "price_change_percent_24h": -1.262,
-      "quote_volume_24h": 10651887.60212,
-      "trade_count_24h": 126610
+      "last_price": 0.04880246,
+      "price_change_percent_24h": -0.62833,
+      "quote_volume_24h": 214841637.0,
+      "trade_count_24h": 0,
+      "provider": "coingecko_public_api"
     }
   ],
   "plugin_overview": {

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T05:12:09.928660+00:00",
+  "generated_at": "2026-12-27T17:57:37.538295+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 3,
+    "matched_keyword_count": 4,
     "unmatched_market_trend_count": 0,
-    "weak_trend_fallback_count": 3
+    "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
     {
@@ -14,21 +14,22 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 5100,
+      "demand_signal_score": 5700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 39,
-      "source_count": 3,
+      "source_snapshot_score": 45,
+      "source_count": 4,
       "source_names": [
         "CNBC Top News",
         "Cointelegraph",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
-        "US crypto regulation: The year in review and what’s at stake in 2027",
-        "EU’s MiCA crypto register shows cracks 2 years after rollout",
-        "Bitcoin went mainstream, but can it stay revolutionary?"
+        "The West is building walls. Build your plan B first",
+        "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "US crypto regulation: The year in review and what’s at stake in 2027"
       ]
     },
     {
@@ -38,14 +39,15 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3200,
+      "demand_signal_score": 3500,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 20,
-      "source_count": 1,
+      "source_snapshot_score": 23,
+      "source_count": 2,
       "source_names": [
-        "Federal Reserve Monetary Policy Press"
+        "Federal Reserve Monetary Policy Press",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
@@ -65,15 +67,40 @@
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
       "source_snapshot_score": 15,
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
+        "CNBC Top News",
         "Reuters Markets via Google News RSS",
         "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
+        "China's lookalike cars are forcing Western automakers into a fight on two fronts",
         "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
-        "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
         "China plans to boost spending next year to prop up economy - Reuters"
+      ]
+    },
+    {
+      "keyword": "us_index_flow",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2000,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 8,
+      "source_count": 3,
+      "source_names": [
+        "CNBC Top News",
+        "MarketWatch Breaking News",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+        "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+        "Why history gives the stock market a 74.1% chance of rising again in 2027"
       ]
     }
   ],
