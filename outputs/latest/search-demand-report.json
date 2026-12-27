@@ -1,28 +1,12 @@
 {
-  "generated_at": "2026-12-26T17:36:26.671473+00:00",
+  "generated_at": "2026-12-27T05:12:09.928660+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 5,
+    "matched_keyword_count": 3,
     "unmatched_market_trend_count": 0,
-    "weak_trend_fallback_count": 4
+    "weak_trend_fallback_count": 3
   },
   "ranked_keyword_demand": [
-    {
-      "keyword": "ai_semiconductors",
-      "trend_count": 1,
-      "traffic_score_sum": 1000,
-      "max_approx_traffic": 1000,
-      "trend_queries": [
-        "chip kelly"
-      ],
-      "regions": [
-        "US"
-      ],
-      "demand_signal_score": 1200,
-      "fallback_source": "trend_match",
-      "confidence": "high",
-      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
-    },
     {
       "keyword": "bitcoin",
       "trend_count": 0,
@@ -30,11 +14,11 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 5400,
+      "demand_signal_score": 5100,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 42,
+      "source_snapshot_score": 39,
       "source_count": 3,
       "source_names": [
         "CNBC Top News",
@@ -42,9 +26,9 @@
         "Investing.com Crypto News"
       ],
       "sample_titles": [
+        "US crypto regulation: The year in review and what’s at stake in 2027",
         "EU’s MiCA crypto register shows cracks 2 years after rollout",
-        "Bitcoin went mainstream, but can it stay revolutionary?",
-        "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in"
+        "Bitcoin went mainstream, but can it stay revolutionary?"
       ]
     },
     {
@@ -76,44 +60,20 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2100,
+      "demand_signal_score": 2700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 9,
+      "source_snapshot_score": 15,
       "source_count": 2,
       "source_names": [
         "Reuters Markets via Google News RSS",
         "무역킹 Trade King YouTube"
       ],
       "sample_titles": [
+        "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
         "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-        "China's central bank vows to maintain financial market stability - Reuters",
-        "331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?"
-      ]
-    },
-    {
-      "keyword": "us_index_flow",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 2000,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 8,
-      "source_count": 3,
-      "source_names": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "MarketWatch Breaking News"
-      ],
-      "sample_titles": [
-        "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-        "The wild year in the world’s hottest stock market",
-        "The S&P 500’s earnings growth runs through Nvidia and Micron — for now"
+        "China plans to boost spending next year to prop up economy - Reuters"
       ]
     }
   ],

@@ -112,7 +112,9 @@
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
+    "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
     "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
+    "China plans to boost spending next year to prop up economy - Reuters",
     "China's central bank vows to maintain financial market stability - Reuters",
     "331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?"
   ],
@@ -177,9 +179,9 @@
     "closing_example": "여기서 진짜 봐야 할 건 다음 이벤트입니다. 이번 발표가 끝이 아니라, 다음 CPI나 고용지표에서 같은 방향이 확인되는지가 더 중요할 수 있습니다."
   },
   "score_breakdown": {
-    "total_score": 60.0,
-    "search_score": 12,
-    "timeliness_score": 10,
+    "total_score": 71.0,
+    "search_score": 17,
+    "timeliness_score": 16,
     "explanatory_score": 18,
     "monetization_score": 13,
     "risk_score": 7
