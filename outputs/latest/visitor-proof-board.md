@@ -20,15 +20,14 @@
 
 ## Projection Is Not Proof
 
-- projected_daily_visitors: `276`
-- projected_with_amplification: `276`
-- potential_with_manual_amplification: `1476`
+- projected_daily_visitors: `360`
+- projected_with_amplification: `360`
+- potential_with_manual_amplification: `1560`
 - projection_is_proof: `False`
 
 ## Measurement Blockers
 
-- Search Console 실측 데이터 없음: no_accessible_search_console_sites
-- Search Console 접근 가능 사이트가 0개입니다. 블로그 속성 등록/검증 또는 계정 권한 연결이 필요합니다.
+- Search Console 실측 데이터 없음: 400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token
 
 ## Top Verified Queries
 

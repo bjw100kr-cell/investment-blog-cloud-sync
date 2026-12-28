@@ -55,8 +55,7 @@
 
 ## Blockers
 
-- Search Console 실측 데이터 없음: no_accessible_search_console_sites
-- Search Console 접근 가능 사이트가 0개입니다. 블로그 속성 등록/검증 또는 계정 권한 연결이 필요합니다.
+- Search Console 실측 데이터 없음: 400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token
 
 ## After Setup
 

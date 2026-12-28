@@ -2,15 +2,15 @@
 
 GitHub Actions의 `Run workflow`를 눌러도 되는지 사전에 확인하는 점검 카드입니다.
 
-- ready_to_click_run_workflow: `True`
-- blocker_count: `0`
+- ready_to_click_run_workflow: `False`
+- blocker_count: `1`
 - repo_connected: `True`
 - github_status: `needs_gh_cli`
 - has_commit: `True`
 - approved_ready_count: `1`
-- quality_ready_count: `5`
+- quality_ready_count: `7`
 - review_approval_state: `{"user_confirmed_all": false, "user_confirmed_keywords": ["bitcoin"]}`
-- next_action: `GitHub Actions -> Daily Investment Intake -> Run workflow`
+- next_action: `python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state`
 
 ## Core Gates
 
@@ -27,8 +27,9 @@ GitHub Actions의 `Run workflow`를 눌러도 되는지 사전에 확인하는 �
 - `review_state_safe_before_first_cloud_run`: `True`
   - why: 첫 클라우드 실행 전에는 승인 목록이 비어 있어야 의도치 않은 게시가 나가지 않습니다.
   - next_action: `python3 scripts/set_review_approvals.py --clear`
-- `first_cloud_safety_checks_green`: `True`
+- `first_cloud_safety_checks_green`: `False`
   - why: 현재 업로드 차단/승인 게이트/보고서 정합성이 초록 상태여야 첫 GitHub Actions 검증이 안전합니다.
+  - next_action: `python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state`
 
 ## References
 

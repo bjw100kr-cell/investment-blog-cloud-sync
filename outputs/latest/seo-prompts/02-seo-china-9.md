@@ -85,7 +85,7 @@
 
 ```json
 {
-  "keyword": "seo_china_8",
+  "keyword": "seo_china_9",
   "source_keyword": "china",
   "recommended_title": "중국 변수와 시장 영향 공급망 정리: 누가 수혜를 보나",
   "alternate_titles": [
@@ -118,8 +118,9 @@
     "CNBC Top News",
     "Financial Times Home",
     "Financial Times World",
-    "Reuters Markets via Google News RSS",
-    "무역킹 Trade King YouTube"
+    "Investing.com Crypto News",
+    "MarketWatch Breaking News",
+    "NYT Business"
   ],
   "reference_headlines": [
     "중국 변수와 시장 영향 공급망 정리: 누가 수혜를 보나"
@@ -185,8 +186,8 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 113.5,
-    "search_score": 113.5,
+    "total_score": 111.5,
+    "search_score": 111.5,
     "timeliness_score": 0,
     "explanatory_score": 0,
     "monetization_score": 0,

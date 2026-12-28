@@ -1,6 +1,6 @@
 {
-  "ready_to_click_run_workflow": true,
-  "blocker_count": 0,
+  "ready_to_click_run_workflow": false,
+  "blocker_count": 1,
   "repo_connected": true,
   "github_status": "needs_gh_cli",
   "has_commit": true,
@@ -18,7 +18,7 @@
   ],
   "required_variables_count": 8,
   "approved_ready_count": 1,
-  "quality_ready_count": 5,
+  "quality_ready_count": 7,
   "review_approval_state": {
     "user_confirmed_all": false,
     "user_confirmed_keywords": [
@@ -64,13 +64,20 @@
     },
     {
       "name": "first_cloud_safety_checks_green",
-      "passed": true,
+      "passed": false,
       "why": "현재 업로드 차단/승인 게이트/보고서 정합성이 초록 상태여야 첫 GitHub Actions 검증이 안전합니다.",
-      "next_action": ""
+      "next_action": "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
     }
   ],
-  "blockers": [],
-  "next_action": "GitHub Actions -> Daily Investment Intake -> Run workflow",
+  "blockers": [
+    {
+      "name": "first_cloud_safety_checks_green",
+      "passed": false,
+      "why": "현재 업로드 차단/승인 게이트/보고서 정합성이 초록 상태여야 첫 GitHub Actions 검증이 안전합니다.",
+      "next_action": "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
+    }
+  ],
+  "next_action": "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state",
   "references": {
     "github_minimum_launch_card_md": "/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/github-minimum-launch-card.md",
     "pipeline_workflow_parity_md": "/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/pipeline-workflow-parity.md",

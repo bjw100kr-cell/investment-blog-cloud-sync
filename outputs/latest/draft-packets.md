@@ -1,11 +1,11 @@
 # 초안 생성 패킷
 
-- 생성 시각: `2026-12-28T05:43:17.980024+00:00`
+- 생성 시각: `2026-12-28T22:16:46.264611+00:00`
 
 ## 1. fomc
 
 - 추천 제목: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
-- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
+- 각도: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
 - 점수: 94.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
@@ -75,8 +75,8 @@
 ## 2. bitcoin
 
 - 추천 제목: 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
-- 각도: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 점수: 81.0
+- 각도: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 점수: 87.0
 - 톤 목표: 흥분한 코인방 톤이 아니라 차분한 시장 해설 톤. 가격보다 구조를 설명하는 느낌.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -136,17 +136,17 @@
 - CTA: 비트코인과 이더리움 흐름을 계속 추적하고 싶다면 다음 코인 해설 글도 함께 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - No ‘Merry Christmas’ for crypto as holiday hacks hit record high
-  - Bitcoin slips to $48.5K as Christmas rally loses steam again
-  - Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
-  - The $10B question: Where is crypto safe after 2026?
-  - The West is building walls. Build your plan B first
+  - Here’s what happened in crypto today
+  - Bitget Wallet denies breach after discovery of fake AI agent tools
+  - Ethereum L2 HPP to shut down mainnet, migrate to Base
+  - Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
+  - Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks
 
 ## 3. ai_semiconductors
 
 - 추천 제목: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 - 각도: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 76.0
+- 점수: 79.0
 - 톤 목표: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
 - 편집 패턴: search_explainer
 - 대체 제목:
@@ -206,17 +206,17 @@
 - CTA: 반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
-  - Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
-  - Trump says he will let export-control bill become law without his signature
+  - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
-  - Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters
-  - 331대 0, 중국 가는 AI 칩 막혔다… 삼성·SK 중국 공장은?
+  - Dollar climbs on chip curbs, Cuba strikes - Reuters
+  - The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.
+  - It’s not just chips — how new controls on exports to China could hit the broader AI trade
 
 ## 4. china
 
 - 추천 제목: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
-- 각도: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
-- 점수: 83.0
+- 각도: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
+- 점수: 81.0
 - 톤 목표: 뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.
 - 편집 패턴: news_what_it_means
 - 대체 제목:
@@ -277,7 +277,7 @@
 - 면책문구: 이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.
 - 참고 헤드라인:
   - The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
+  - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - China puts brakes on infrastructure spending splurge
-  - Trump says China export controls bill will become law without his signature
-  - Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters
-  - China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters
+  - Trump will not sign China export controls bill but says it will become law
+  - It’s not just chips — how new controls on exports to China could hit the broader AI trade

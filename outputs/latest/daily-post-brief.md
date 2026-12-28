@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-28T05:43:17.980024+00:00`
+- 생성 시각: `2026-12-28T22:16:46.264611+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -10,8 +10,8 @@
 - 브랜드 레인: `macro` (거시경제)
 - 총점: `94.0`
 - 점수 구성: 검색성 26 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: CNBC Top News, Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
+- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
+- 소스: CNBC Top News, Federal Reserve Monetary Policy Press, MarketWatch Breaking News, Reuters Markets via Google News RSS
 - 제목 후보:
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유
@@ -33,11 +33,11 @@
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `81.0`
-- 점수 구성: 검색성 27 / 시의성 16 / 설명가치 17 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 3 / 코인시장신호 3
-- 추천 이유: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: Fear/Greed 13: Extreme Fear zone
-- 소스: Cointelegraph, Investing.com Crypto News
+- 총점: `87.0`
+- 점수 구성: 검색성 28 / 시의성 18 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 5
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 코인 시장 신호: BTCUSDT 24h change -2.40%; Fear/Greed 13: Extreme Fear zone
+- 소스: Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유
@@ -49,20 +49,20 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
-  - No ‘Merry Christmas’ for crypto as holiday hacks hit record high
-  - Bitcoin slips to $48.5K as Christmas rally loses steam again
-  - Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
-  - The $10B question: Where is crypto safe after 2026?
-  - The West is building walls. Build your plan B first
+  - Here’s what happened in crypto today
+  - Bitget Wallet denies breach after discovery of fake AI agent tools
+  - Ethereum L2 HPP to shut down mainnet, migrate to Base
+  - Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
+  - Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `76.0`
-- 점수 구성: 검색성 19 / 시의성 17 / 설명가치 18 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 총점: `79.0`
+- 점수 구성: 검색성 20 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
 - 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Investing.com Crypto News, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
+- 소스: Investing.com Crypto News, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -74,20 +74,20 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
-  - Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
-  - Trump says he will let export-control bill become law without his signature
+  - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment
-  - Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters
-  - 331대 0, 중국 가는 AI 칩 막혔다… 삼성·SK 중국 공장은?
+  - Dollar climbs on chip curbs, Cuba strikes - Reuters
+  - The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.
+  - It’s not just chips — how new controls on exports to China could hit the broader AI trade
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `83.0`
-- 점수 구성: 검색성 23 / 시의성 21 / 설명가치 18 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times Home, Financial Times World, Reuters Markets via Google News RSS, 무역킹 Trade King YouTube
+- 총점: `81.0`
+- 점수 구성: 검색성 22 / 시의성 21 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (6개), 섹터/세계 흐름 연결 해설 가능
+- 소스: CNBC Top News, Financial Times Home, Financial Times World, Investing.com Crypto News, MarketWatch Breaking News, NYT Business
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -100,29 +100,30 @@
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
   - The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
+  - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - China puts brakes on infrastructure spending splurge
-  - Trump says China export controls bill will become law without his signature
-  - Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters
-  - China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters
+  - Trump will not sign China export controls bill but says it will become law
+  - It’s not just chips — how new controls on exports to China could hit the broader AI trade
 
-## 5. us_index_flow
+## 5. treasury_yields
 
-- 카테고리: `global-sector`
-- 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `59.0`
-- 점수 구성: 검색성 8 / 시의성 10 / 설명가치 18 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (2개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
-- 소스: MarketWatch Breaking News, Reuters Markets via Google News RSS
+- 카테고리: `macro`
+- 브랜드 레인: `macro` (거시경제)
+- 총점: `67.0`
+- 점수 구성: 검색성 12 / 시의성 15 / 설명가치 19 / 수익성 15 / 리스크역점수 6 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
+- 소스: CNBC Top News, Cointelegraph, MarketWatch Breaking News
 - 제목 후보:
-  - 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
-  - 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
-  - 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
+  - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유
+  - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유: 지금 시장이 반응하는 이유
+  - 미국채 금리 상승이 나스닥과 코인에 부담이 되는 이유: 주식·코인 흐름 함께 보기
 - 글 구조:
-  - 지금 이 섹터가 왜 움직이는가
-  - 핵심 뉴스와 시장 반응
-  - 대표 종목과 자금 흐름
-  - 거시 변수와 연결
-  - 다음 실적/정책 이벤트
+  - 왜 지금 이 이슈가 중요한가
+  - 실제로 발표되거나 벌어진 일
+  - 주식·코인·달러·금리에 주는 영향
+  - 앞으로 체크할 변수
+  - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters
-  - The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.
+  - Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+  - The housing market is still struggling, but prices keep rising. Here's why
+  - The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.

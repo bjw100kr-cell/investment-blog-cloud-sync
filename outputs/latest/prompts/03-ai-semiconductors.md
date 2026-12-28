@@ -108,17 +108,17 @@
   "disclaimer": "이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.",
   "cta": "반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.",
   "source_names": [
-    "CNBC Top News",
     "Investing.com Crypto News",
-    "Reuters Markets via Google News RSS",
-    "무역킹 Trade King YouTube"
+    "MarketWatch Breaking News",
+    "NYT Business",
+    "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-    "Trump says he will let export-control bill become law without his signature",
+    "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
     "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
-    "Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters",
-    "331대 0, 중국 가는 AI 칩 막혔다… 삼성·SK 중국 공장은?"
+    "Dollar climbs on chip curbs, Cuba strikes - Reuters",
+    "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+    "It’s not just chips — how new controls on exports to China could hit the broader AI trade"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -181,10 +181,10 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 76.0,
-    "search_score": 19,
-    "timeliness_score": 17,
-    "explanatory_score": 18,
+    "total_score": 79.0,
+    "search_score": 20,
+    "timeliness_score": 20,
+    "explanatory_score": 17,
     "monetization_score": 15,
     "risk_score": 7
   },
