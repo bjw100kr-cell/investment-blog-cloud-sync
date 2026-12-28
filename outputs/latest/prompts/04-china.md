@@ -91,7 +91,7 @@
     "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
     "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유"
   ],
-  "summary_angle": "복수 소스 교차 확인 가능 (3개), 섹터/세계 흐름 연결 해설 가능",
+  "summary_angle": "복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능",
   "outline": [
     "왜 지금 이 이슈가 중요한가",
     "실제로 발표되거나 벌어진 일",
@@ -109,15 +109,17 @@
   "cta": "이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.",
   "source_names": [
     "CNBC Top News",
+    "Financial Times Home",
+    "Financial Times World",
     "Reuters Markets via Google News RSS",
     "무역킹 Trade King YouTube"
   ],
   "reference_headlines": [
-    "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-    "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
-    "China plans to boost spending next year to prop up economy - Reuters",
-    "China's central bank vows to maintain financial market stability - Reuters",
-    "331-0, AI Chip Exports to China Blocked... What About Samsung and SK's Chinese Factories?"
+    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "China puts brakes on infrastructure spending splurge",
+    "Trump says China export controls bill will become law without his signature",
+    "Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters",
+    "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters"
   ],
   "voice_profile": "뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.",
   "human_touch_requirements": [
@@ -180,9 +182,9 @@
     "closing_example": "여기서 진짜 봐야 할 건 다음 이벤트입니다. 이번 발표가 끝이 아니라, 다음 CPI나 고용지표에서 같은 방향이 확인되는지가 더 중요할 수 있습니다."
   },
   "score_breakdown": {
-    "total_score": 76.0,
-    "search_score": 19,
-    "timeliness_score": 18,
+    "total_score": 83.0,
+    "search_score": 23,
+    "timeliness_score": 21,
     "explanatory_score": 18,
     "monetization_score": 14,
     "risk_score": 7

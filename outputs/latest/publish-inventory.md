@@ -1,6 +1,6 @@
 # 발행 재고판
 
-- 생성 시각: `2026-12-27T17:57:40.760541+00:00`
+- 생성 시각: `2026-12-28T05:43:20.981992+00:00`
 - 전체 발행 후보: `7`
 - 업로드 가능 글 수: `7`
 - 메인 글 수: `4`
@@ -13,8 +13,8 @@
 - source_keyword: fomc
 - role/type: lane_focus_macro / breaking_explainer
 - ready_to_upload: True
-- publish_date: 2026-12-27 / bucket: today_or_overdue
-- priority_score: 134.0
+- publish_date: 2026-12-28 / bucket: today_or_overdue
+- priority_score: 137.0
 - revenue_objective: 페이지뷰와 체류시간 균형 확보
 - search_intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - cta_focus: 환율·금리·미국증시 evergreen 글로 연결
@@ -26,8 +26,8 @@
 - source_keyword: bitcoin
 - role/type: lane_focus_crypto / breaking_explainer
 - ready_to_upload: True
-- publish_date: 2026-12-28 / bucket: tomorrow
-- priority_score: 127.0
+- publish_date: 2026-12-29 / bucket: tomorrow
+- priority_score: 120.0
 - revenue_objective: 페이지뷰와 체류시간 균형 확보
 - search_intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - cta_focus: ETF·규제·초보 가이드 글로 연결
@@ -39,34 +39,33 @@
 - source_keyword: china
 - role/type: lane_focus_world-flow / breaking_explainer
 - ready_to_upload: True
-- publish_date: 2026-12-30 / bucket: this_week
-- priority_score: 110.0
+- publish_date: 2026-12-31 / bucket: this_week
+- priority_score: 117.0
 - revenue_objective: 페이지뷰와 체류시간 균형 확보
 - search_intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - cta_focus: 실적·공급망·대표 종목 글로 연결
 
-## 4. 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
+## 4. AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 
 - inventory_type: main_post
-- keyword: us_index_flow
-- source_keyword: us_index_flow
-- role/type: lane_focus_us-stocks / breaking_explainer
+- keyword: ai_semiconductors
+- source_keyword: ai_semiconductors
+- role/type: unplanned / breaking_explainer
 - ready_to_upload: True
-- publish_date: 2026-12-29 / bucket: this_week
-- priority_score: 104.0
+- publish_date: 미정 / bucket: later
+- priority_score: 108.0
 - revenue_objective: 페이지뷰와 체류시간 균형 확보
-- search_intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - cta_focus: 실적·공급망·대표 종목 글로 연결
 
 ## 5. 중국 변수와 시장 영향 관련 대표 종목 한눈에 보기
 
 - inventory_type: seo_followup
-- keyword: seo_china_7
+- keyword: seo_china_6
 - source_keyword: china
 - role/type: evergreen_seo / evergreen_sector_guide
 - ready_to_upload: True
-- publish_date: 2026-12-30 / bucket: seo_backlog
-- priority_score: 109.5
+- publish_date: 2026-12-31 / bucket: seo_backlog
+- priority_score: 116.5
 - revenue_objective: 섹터형 검색 유입 누적
 - search_intent: 섹터 뉴스는 봤지만 실제 어떤 기업을 같이 봐야 하는지 알고 싶은 독자
 - cta_focus: 대표 종목 글과 허브 글 연결
@@ -78,8 +77,8 @@
 - source_keyword: china
 - role/type: follow_up / follow_up_analysis
 - ready_to_upload: True
-- publish_date: 2026-12-30 / bucket: seo_backlog
-- priority_score: 106.5
+- publish_date: 2026-12-31 / bucket: seo_backlog
+- priority_score: 113.5
 - revenue_objective: 체류시간과 페이지뷰 확대
 - search_intent: 테마가 실제 공급망과 실적에 어떻게 연결되는지 알고 싶은 독자
 - cta_focus: 실적 해설과 글로벌 섹터 허브 연결
@@ -91,8 +90,8 @@
 - source_keyword: china
 - role/type: evergreen_seo / evergreen_sector_guide
 - ready_to_upload: True
-- publish_date: 2026-12-30 / bucket: seo_backlog
-- priority_score: 103.5
+- publish_date: 2026-12-31 / bucket: seo_backlog
+- priority_score: 110.5
 - revenue_objective: 광고 노출과 장기 검색 유입 확보
 - search_intent: 개별 종목보다 묶음으로 섹터를 이해하고 싶은 독자
 - cta_focus: 섹터 허브와 후속 비교 글 연결
