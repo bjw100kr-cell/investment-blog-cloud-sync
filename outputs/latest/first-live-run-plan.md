@@ -2,7 +2,7 @@
 
 - status: `ready_for_draft_test`
 - missing_credentials_count: `0`
-- manifest_candidate_count: `0`
+- manifest_candidate_count: `7`
 - max_posts_per_run: `3`
 
 ## Missing Credentials
@@ -28,7 +28,7 @@
 - title: `비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트`
 - inventory_type: `main_post`
 - publish_date: ``
-- priority_score: `120.0`
+- priority_score: `126.0`
 - cta_focus: ETF·규제·초보 가이드 글로 연결
 
 ## Next Candidates
@@ -37,8 +37,8 @@
 
 ## Dry Run Snapshot
 
-- blogger_reason: ``
-- blogger_first_item_reason: ``
+- blogger_reason: `400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token`
+- blogger_first_item_reason: `credentials_missing_dry_run`
 - wordpress_reason: `WORDPRESS_SITE_URL is not set`
 - wordpress_first_item_reason: `credentials_missing_dry_run`
 
