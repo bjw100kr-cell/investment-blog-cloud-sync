@@ -1,8 +1,63 @@
 {
   "item_count": 3,
-  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
-  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
+  "single_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+  "batch_approval_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc bitcoin",
   "cards": [
+    {
+      "keyword": "fomc",
+      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
+      "publish_date": "2026-12-29",
+      "review_verdict": "approve",
+      "quality_status": "pass",
+      "ready_now": true,
+      "hero_image_selected": true,
+      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음",
+      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
+      "sample_headlines": [
+        "Federal Reserve issues FOMC statement",
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
+      ],
+      "recent_evidence": [
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_iso": "2026-12-09T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_iso": "2026-12-09T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "source_type": "rss"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+          "published_iso": "2026-10-28T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "source_type": "rss"
+        }
+      ],
+      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/01-fomc.md",
+      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/01-fomc-%EC%9D%B4%ED%9B%84-%EC%8B%9C%EC%9E%A5-%ED%95%B4%EC%84%A4.html",
+      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
+      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords fomc",
+      "followup_commands": [
+        "python3 scripts/build_platform_publish_plan.py",
+        "python3 scripts/upload_blogger_drafts.py",
+        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
+      ],
+      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc",
+      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword fomc --apply",
+      "hard_blocking_checks": []
+    },
     {
       "keyword": "bitcoin",
       "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
@@ -11,36 +66,36 @@
       "quality_status": "pass",
       "ready_now": true,
       "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "reason": "복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Coinbase hacker probed crypto exchanges for 19 months before attack",
-        "Here’s what happened in crypto today",
-        "Bitget Wallet denies breach after discovery of fake AI agent tools"
+        "Argentina rules out crypto payments for citizenship amid economic recession",
+        "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "Bitcoin faces $45K downside risk as US Treasury yields climb"
       ],
       "recent_evidence": [
         {
-          "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-          "source_name": "CNBC Top News",
-          "published": "Tue, 29 Dec 2026 03:44:43 GMT",
-          "published_iso": "2026-12-29T03:44:43+00:00",
-          "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin climbs above $49,000 as Asia stocks rebound, but spot demand lags",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-12-29 05:53:50",
-          "published_iso": "2026-12-29 05:53:50",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
-          "source_type": "rss"
-        },
-        {
-          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+          "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
           "source_name": "Cointelegraph",
-          "published": "Mon, 28 Dec 2026 19:17:10 +0000",
-          "published_iso": "2026-12-28T19:17:10+00:00",
-          "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 29 Dec 2026 17:41:49 +0000",
+          "published_iso": "2026-12-29T17:41:49+00:00",
+          "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 29 Dec 2026 16:52:31 +0000",
+          "published_iso": "2026-12-29T16:52:31+00:00",
+          "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 29 Dec 2026 13:46:45 +0000",
+          "published_iso": "2026-12-29T13:46:45+00:00",
+          "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         }
       ],
@@ -69,33 +124,33 @@
       "reason": "복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-        "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite"
+        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+        "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+        "Tech CEOs to testify in Democrats’ first big hearing on AI safety"
       ],
       "recent_evidence": [
         {
-          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-          "source_name": "CNBC Top News",
-          "published": "Tue, 29 Dec 2026 04:42:42 GMT",
-          "published_iso": "2026-12-29T04:42:42+00:00",
-          "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+          "source_name": "Financial Times World",
+          "published": "Tue, 29 Dec 2026 17:50:04 GMT",
+          "published_iso": "2026-12-29T17:50:04+00:00",
+          "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
           "source_type": "rss"
         },
         {
-          "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-          "source_name": "MarketWatch Breaking News",
-          "published": "Mon, 28 Dec 2026 19:31:00 GMT",
-          "published_iso": "2026-12-28T19:31:00+00:00",
-          "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+          "source_name": "Reuters Markets via Google News RSS",
+          "published": "Tue, 29 Dec 2026 17:14:07 GMT",
+          "published_iso": "2026-12-29T17:14:07+00:00",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
           "source_type": "rss"
         },
         {
-          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
           "source_name": "NYT Business",
-          "published": "Mon, 28 Dec 2026 19:03:14 +0000",
-          "published_iso": "2026-12-28T19:03:14+00:00",
-          "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "published": "Tue, 29 Dec 2026 16:48:41 +0000",
+          "published_iso": "2026-12-29T16:48:41+00:00",
+          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
           "source_type": "rss"
         }
       ],
@@ -111,53 +166,6 @@
       ],
       "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors",
       "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword ai_semiconductors --apply",
-      "hard_blocking_checks": []
-    },
-    {
-      "keyword": "china",
-      "title": "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유",
-      "publish_date": "2027-01-01",
-      "review_verdict": "approve",
-      "quality_status": "pass",
-      "ready_now": true,
-      "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능",
-      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
-      "sample_headlines": [
-        "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-        "China has a trade advantage — but not because of subsidies"
-      ],
-      "recent_evidence": [
-        {
-          "title": "China has a trade advantage — but not because of subsidies",
-          "source_name": "Financial Times World",
-          "published": "Tue, 29 Dec 2026 05:00:12 GMT",
-          "published_iso": "2026-12-29T05:00:12+00:00",
-          "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-12-28 22:27:51",
-          "published_iso": "2026-12-28 22:27:51",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
-          "source_type": "rss"
-        }
-      ],
-      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/04-china.md",
-      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/04-%EC%A4%91%EA%B5%AD-%EB%B3%80%EC%88%98%EC%99%80-%EC%8B%9C%EC%9E%A5-%EC%98%81%ED%96%A5-%ED%95%B4%EC%84%A4.html",
-      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china",
-      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
-      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords china",
-      "followup_commands": [
-        "python3 scripts/build_platform_publish_plan.py",
-        "python3 scripts/upload_blogger_drafts.py",
-        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
-      ],
-      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword china",
-      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword china --apply",
       "hard_blocking_checks": []
     }
   ]

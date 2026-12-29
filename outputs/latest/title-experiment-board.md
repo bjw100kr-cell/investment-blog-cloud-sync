@@ -18,7 +18,7 @@
 - current_title: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
 - recommended_title: FOMC 이후 시장 체크포인트 3가지: 금리, 달러, 위험자산
 - recommended_angle: `macro-link`
-- demand_signal_score: `4000`
+- demand_signal_score: `3800`
 - public_url: https://gimu-economy-insight.blogspot.com/2026/06/fomc.html
 
 ### Variants
@@ -62,7 +62,7 @@
 - current_title: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 - recommended_title: AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
 - recommended_angle: `stock-market`
-- demand_signal_score: `2700`
+- demand_signal_score: `2600`
 - public_url: `missing`
 
 ### Variants
@@ -84,7 +84,7 @@
 - current_title: 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
 - recommended_title: 중국 변수와 시장 영향, 환율과 원자재까지 같이 봐야 하는 이유
 - recommended_angle: `macro-link`
-- demand_signal_score: `0`
+- demand_signal_score: `2600`
 - public_url: https://gimu-economy-insight.blogspot.com/2026/06/blog-post_510.html
 
 ### Variants
@@ -106,7 +106,7 @@
 - current_title: 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지
 - recommended_title: 유가 상승이 물가와 증시에 번지는 경로 체크포인트 3가지: 금리, 달러, 위험자산
 - recommended_angle: `macro-link`
-- demand_signal_score: `2600`
+- demand_signal_score: `0`
 - public_url: `missing`
 
 ### Variants

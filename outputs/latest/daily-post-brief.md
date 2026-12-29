@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-29T06:43:15.903352+00:00`
+- 생성 시각: `2026-12-29T19:50:40.439496+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -8,10 +8,10 @@
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `94.0`
-- 점수 구성: 검색성 26 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
-- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (4개), 거시 해설형 글로 전환 가치 높음
-- 소스: CNBC Top News, Federal Reserve Monetary Policy Press, MarketWatch Breaking News, Reuters Markets via Google News RSS
+- 총점: `92.0`
+- 점수 구성: 검색성 24 / 시의성 25 / 설명가치 20 / 수익성 15 / 리스크역점수 8 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 0
+- 추천 이유: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 소스: Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
 - 제목 후보:
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
   - FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지: 지금 시장이 반응하는 이유
@@ -27,17 +27,17 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
-  - The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
+  - Gold falls as dollar firms, traders eye Fed minutes - Reuters
 
 ## 2. bitcoin
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `87.0`
-- 점수 구성: 검색성 28 / 시의성 20 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 3
-- 추천 이유: 복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- 총점: `85.0`
+- 점수 구성: 검색성 28 / 시의성 18 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 3
+- 추천 이유: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
 - 코인 시장 신호: Fear/Greed 12: Extreme Fear zone
-- 소스: CNBC Top News, Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
+- 소스: Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트: 지금 시장이 반응하는 이유
@@ -49,20 +49,20 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
-  - Coinbase hacker probed crypto exchanges for 19 months before attack
+  - Argentina rules out crypto payments for citizenship amid economic recession
+  - Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+  - Bitcoin faces $45K downside risk as US Treasury yields climb
+  - Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card
   - Here’s what happened in crypto today
-  - Bitget Wallet denies breach after discovery of fake AI agent tools
-  - Ethereum L2 HPP to shut down mainnet, migrate to Base
-  - Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `78.0`
-- 점수 구성: 검색성 19 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 총점: `77.0`
+- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
 - 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Investing.com Crypto News, MarketWatch Breaking News, NYT Business
+- 소스: Financial Times World, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -74,20 +74,20 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
-  - From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
-  - Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.
-  - How One Trader Tried to Ride Out the Nvidia Storm
+  - Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters
+  - Tech CEOs to testify in Democrats’ first big hearing on AI safety
+  - Anthropic disables hidden Claude fraud test after spyware accusations
+  - How Megaspeed Became a Conduit for Nvidia Chips to China
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `69.0`
-- 점수 구성: 검색성 14 / 시의성 17 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 총점: `76.0`
+- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
 - 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: CNBC Top News, Financial Times World, Investing.com Crypto News, NYT Business
+- 소스: Financial Times Home, Financial Times World, Investing.com Crypto News, NYT Business
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -99,19 +99,20 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - China has a trade advantage — but not because of subsidies
-  - Singapore Charges Megaspeed in Nvidia Chip Diversion Case
+  - Russia and China condemn US strikes on Cuba
+  - Russia and China condemn US strikes on Cuba
+  - Anthropic disables hidden Claude fraud test after spyware accusations
+  - How Megaspeed Became a Conduit for Nvidia Chips to China
 
 ## 5. oil
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `74.0`
-- 점수 구성: 검색성 18 / 시의성 18 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 총점: `67.0`
+- 점수 구성: 검색성 14 / 시의성 15 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
 - 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: CNBC Top News, Financial Times YouTube, Reuters Markets via Google News RSS
+- 소스: Financial Times YouTube, NYT Business, Reuters Markets via Google News RSS
 - 제목 후보:
   - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지
   - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지: 지금 시장이 반응하는 이유
@@ -123,8 +124,7 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
-  - The Iran war tested crypto. Here's how Dubai and bitcoin fared
-  - Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters
-  - Indian shares muted in thin trade, oil prices in focus - Reuters
+  - Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters
+  - Banks lead losses in Indian shares; elevated oil prices dent sentiment - Reuters
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
+  - Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route

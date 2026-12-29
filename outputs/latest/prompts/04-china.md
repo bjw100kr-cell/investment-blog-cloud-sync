@@ -108,16 +108,17 @@
   "disclaimer": "이 글은 정보 제공 및 학습용 정리이며, 특정 자산에 대한 투자 권유나 자문이 아닙니다. 시장 데이터와 제도는 작성 시점 이후 달라질 수 있으므로 실제 투자 전에는 최신 공식 자료를 다시 확인해야 합니다.",
   "cta": "이런 거시 이벤트 해설을 꾸준히 받고 싶다면 다음 글도 이어서 확인해 보세요.",
   "source_names": [
-    "CNBC Top News",
+    "Financial Times Home",
     "Financial Times World",
     "Investing.com Crypto News",
     "NYT Business"
   ],
   "reference_headlines": [
-    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-    "China has a trade advantage — but not because of subsidies",
-    "Singapore Charges Megaspeed in Nvidia Chip Diversion Case"
+    "Russia and China condemn US strikes on Cuba",
+    "Russia and China condemn US strikes on Cuba",
+    "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "How Megaspeed Became a Conduit for Nvidia Chips to China"
   ],
   "voice_profile": "뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.",
   "human_touch_requirements": [
@@ -180,9 +181,9 @@
     "closing_example": "여기서 진짜 봐야 할 건 다음 이벤트입니다. 이번 발표가 끝이 아니라, 다음 CPI나 고용지표에서 같은 방향이 확인되는지가 더 중요할 수 있습니다."
   },
   "score_breakdown": {
-    "total_score": 69.0,
-    "search_score": 14,
-    "timeliness_score": 17,
+    "total_score": 76.0,
+    "search_score": 18,
+    "timeliness_score": 20,
     "explanatory_score": 17,
     "monetization_score": 14,
     "risk_score": 7

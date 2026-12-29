@@ -1,90 +1,56 @@
 {
-  "generated_at": "2026-12-29T06:43:21.429967+00:00",
-  "snapshot_generated_at": "2026-12-29T06:43:15.903352+00:00",
+  "generated_at": "2026-12-29T19:50:45.333809+00:00",
+  "snapshot_generated_at": "2026-12-29T19:50:40.439496+00:00",
   "snapshot_age_days": 0.0,
   "snapshot_status": "fresh",
   "item_count": 3,
   "counts": {
-    "fresh": 3,
+    "fresh": 2,
     "aging": 0,
-    "stale": 0,
+    "stale": 1,
     "unknown": 0
   },
   "items": [
     {
-      "keyword": "ai_semiconductors",
-      "title": "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
+      "keyword": "fomc",
+      "title": "FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지",
       "quality_status": "pass",
       "ready_now": true,
-      "publish_date": "2026-12-31",
-      "freshness_status": "fresh",
-      "newest_evidence_iso": "2026-12-29T04:42:42+00:00",
-      "oldest_evidence_iso": "2026-12-28T10:01:52+00:00",
-      "newest_evidence_age_days": 0.1,
-      "source_count": 4,
-      "demand_signal_score": 2700,
-      "summary_line": "최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-      "recommendation": "사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.",
-      "recovery_mode": "publish_direct",
-      "recovery_summary": "현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.",
+      "publish_date": "2026-12-29",
+      "freshness_status": "stale",
+      "newest_evidence_iso": "2026-12-09T19:00:00+00:00",
+      "oldest_evidence_iso": "2026-10-28T18:00:00+00:00",
+      "newest_evidence_age_days": 20.0,
+      "source_count": 2,
+      "demand_signal_score": 3800,
+      "summary_line": "핵심 근거가 이미 오래돼 그대로 올리기에는 위험합니다. 마지막 대표 근거: Federal Reserve issues FOMC statement",
+      "recommendation": "지금 상태로는 데일리 뉴스형 게시보다 refresh 후 재작성 또는 evergreen 해설형 전환이 더 안전합니다.",
+      "recovery_mode": "full_refresh_needed",
+      "recovery_summary": "현재 fresh 근거가 없어서 먼저 전체 파이프라인을 다시 돌려 새 소스가 들어오는지 확인해야 합니다.",
+      "recovery_command": "bash scripts/run_pipeline.sh",
       "recent_evidence": [
         {
-          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-          "source_name": "CNBC Top News",
-          "published": "Tue, 29 Dec 2026 04:42:42 GMT",
-          "published_iso": "2026-12-29T04:42:42+00:00",
-          "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_iso": "2026-12-09T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
           "source_type": "rss"
         },
         {
-          "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-          "source_name": "MarketWatch Breaking News",
-          "published": "Mon, 28 Dec 2026 19:31:00 GMT",
-          "published_iso": "2026-12-28T19:31:00+00:00",
-          "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_iso": "2026-12-09T19:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
           "source_type": "rss"
         },
         {
-          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-          "source_name": "NYT Business",
-          "published": "Mon, 28 Dec 2026 19:03:14 +0000",
-          "published_iso": "2026-12-28T19:03:14+00:00",
-          "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-          "source_type": "rss"
-        }
-      ]
-    },
-    {
-      "keyword": "china",
-      "title": "중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유",
-      "quality_status": "pass",
-      "ready_now": true,
-      "publish_date": "2027-01-01",
-      "freshness_status": "fresh",
-      "newest_evidence_iso": "2026-12-29T05:00:12+00:00",
-      "oldest_evidence_iso": "2026-12-28T22:27:51+00:00",
-      "newest_evidence_age_days": 0.1,
-      "source_count": 4,
-      "demand_signal_score": 0,
-      "summary_line": "최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: China has a trade advantage — but not because of subsidies",
-      "recommendation": "사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.",
-      "recovery_mode": "publish_direct",
-      "recovery_summary": "현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.",
-      "recent_evidence": [
-        {
-          "title": "China has a trade advantage — but not because of subsidies",
-          "source_name": "Financial Times World",
-          "published": "Tue, 29 Dec 2026 05:00:12 GMT",
-          "published_iso": "2026-12-29T05:00:12+00:00",
-          "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-12-28 22:27:51",
-          "published_iso": "2026-12-28 22:27:51",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+          "title": "Federal Reserve issues FOMC statement",
+          "source_name": "Federal Reserve Monetary Policy Press",
+          "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+          "published_iso": "2026-10-28T18:00:00+00:00",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
           "source_type": "rss"
         }
       ]
@@ -96,38 +62,81 @@
       "ready_now": true,
       "publish_date": "2026-12-30",
       "freshness_status": "fresh",
-      "newest_evidence_iso": "2026-12-29T05:53:50+00:00",
-      "oldest_evidence_iso": "2026-12-28T16:43:29+00:00",
-      "newest_evidence_age_days": 0.0,
-      "source_count": 4,
+      "newest_evidence_iso": "2026-12-29T17:41:49+00:00",
+      "oldest_evidence_iso": "2026-12-29T10:20:38+00:00",
+      "newest_evidence_age_days": 0.1,
+      "source_count": 3,
       "demand_signal_score": 5100,
-      "summary_line": "최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "summary_line": "최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "recommendation": "사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.",
       "recovery_mode": "publish_direct",
       "recovery_summary": "현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.",
       "recent_evidence": [
         {
-          "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-          "source_name": "CNBC Top News",
-          "published": "Tue, 29 Dec 2026 03:44:43 GMT",
-          "published_iso": "2026-12-29T03:44:43+00:00",
-          "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin climbs above $49,000 as Asia stocks rebound, but spot demand lags",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-12-29 05:53:50",
-          "published_iso": "2026-12-29 05:53:50",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
-          "source_type": "rss"
-        },
-        {
-          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+          "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
           "source_name": "Cointelegraph",
-          "published": "Mon, 28 Dec 2026 19:17:10 +0000",
-          "published_iso": "2026-12-28T19:17:10+00:00",
-          "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "Tue, 29 Dec 2026 17:41:49 +0000",
+          "published_iso": "2026-12-29T17:41:49+00:00",
+          "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 29 Dec 2026 16:52:31 +0000",
+          "published_iso": "2026-12-29T16:52:31+00:00",
+          "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+          "source_name": "Cointelegraph",
+          "published": "Tue, 29 Dec 2026 13:46:45 +0000",
+          "published_iso": "2026-12-29T13:46:45+00:00",
+          "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        }
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "title": "AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지",
+      "quality_status": "pass",
+      "ready_now": true,
+      "publish_date": "2026-12-31",
+      "freshness_status": "fresh",
+      "newest_evidence_iso": "2026-12-29T17:50:04+00:00",
+      "oldest_evidence_iso": "2026-12-28T22:27:51+00:00",
+      "newest_evidence_age_days": 0.1,
+      "source_count": 4,
+      "demand_signal_score": 2600,
+      "summary_line": "최신 근거가 살아 있어 데일리 해설로 다루기 좋은 상태입니다. 대표 근거: Anthropic disables hidden Claude fraud test after spyware accusations",
+      "recommendation": "사용자 검토만 통과하면 바로 게시 후보로 유지해도 됩니다.",
+      "recovery_mode": "publish_direct",
+      "recovery_summary": "현재 신선도가 살아 있어 데일리 해설형으로 바로 검토를 이어가도 됩니다.",
+      "recent_evidence": [
+        {
+          "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+          "source_name": "Financial Times World",
+          "published": "Tue, 29 Dec 2026 17:50:04 GMT",
+          "published_iso": "2026-12-29T17:50:04+00:00",
+          "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+          "source_type": "rss"
+        },
+        {
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+          "source_name": "Reuters Markets via Google News RSS",
+          "published": "Tue, 29 Dec 2026 17:14:07 GMT",
+          "published_iso": "2026-12-29T17:14:07+00:00",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+          "source_type": "rss"
+        },
+        {
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "source_name": "NYT Business",
+          "published": "Tue, 29 Dec 2026 16:48:41 +0000",
+          "published_iso": "2026-12-29T16:48:41+00:00",
+          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
           "source_type": "rss"
         }
       ]
