@@ -1,6 +1,6 @@
 # 오늘의 포스팅 브리프
 
-- 생성 시각: `2026-12-29T19:50:40.439496+00:00`
+- 생성 시각: `2026-12-30T05:47:26.534437+00:00`
 
 - 정체성 규칙: 블로그 정체성은 코인 단일 블로그가 아니라 거시경제, 코인, 미국증시/섹터, 세계 흐름을 함께 해설하는 투자·경제 블로그다.
 
@@ -27,16 +27,16 @@
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
   - Federal Reserve issues FOMC statement
-  - Gold falls as dollar firms, traders eye Fed minutes - Reuters
+  - Asia shares stumble, dollar steady ahead of Fed minutes - Reuters
 
 ## 2. bitcoin
 
 - 카테고리: `crypto`
 - 브랜드 레인: `crypto` (코인)
-- 총점: `85.0`
-- 점수 구성: 검색성 28 / 시의성 18 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 3
+- 총점: `80.0`
+- 점수 구성: 검색성 26 / 시의성 15 / 설명가치 18 / 수익성 15 / 리스크역점수 3 / 성과보너스 0.0 / 트렌드보너스 2 / 코인시장신호 3
 - 추천 이유: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- 코인 시장 신호: Fear/Greed 12: Extreme Fear zone
+- 코인 시장 신호: Fear/Greed 10: Extreme Fear zone
 - 소스: Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
 - 제목 후보:
   - 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
@@ -49,20 +49,20 @@
   - 강세 시나리오와 리스크
   - 내일 확인할 체크포인트
 - 참고 헤드라인:
-  - Argentina rules out crypto payments for citizenship amid economic recession
-  - Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
-  - Bitcoin faces $45K downside risk as US Treasury yields climb
-  - Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card
-  - Here’s what happened in crypto today
+  - 21Shares to shutter 9 US crypto ETFs in January
+  - Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%
+  - BitMart liquidators, founder clash over unauthorized crypto transfers
+  - Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh
+  - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
 
 ## 3. ai_semiconductors
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `us-stocks` (미국주식)
-- 총점: `77.0`
-- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 총점: `71.0`
+- 점수 구성: 검색성 15 / 시의성 17 / 설명가치 17 / 수익성 15 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
 - 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: Financial Times World, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
+- 소스: CNBC Top News, Financial Times Home, Investing.com Crypto News, NYT Business
 - 제목 후보:
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지
   - AI 반도체 주가를 볼 때 실적보다 먼저 확인할 3가지: 지금 시장이 반응하는 이유
@@ -74,20 +74,19 @@
   - 거시 변수와 연결
   - 다음 실적/정책 이벤트
 - 참고 헤드라인:
+  - Claude Desktop privacy backlash tests Anthropic’s safety pitch
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters
-  - Tech CEOs to testify in Democrats’ first big hearing on AI safety
-  - Anthropic disables hidden Claude fraud test after spyware accusations
+  - How China’s illicit Nvidia chip trade intersects with its AI industry
   - How Megaspeed Became a Conduit for Nvidia Chips to China
 
 ## 4. china
 
 - 카테고리: `global-sector`
 - 브랜드 레인: `world-flow` (세계 흐름)
-- 총점: `76.0`
-- 점수 구성: 검색성 18 / 시의성 20 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
+- 총점: `70.0`
+- 점수 구성: 검색성 15 / 시의성 17 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 1 / 코인시장신호 0
 - 추천 이유: 복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능
-- 소스: Financial Times Home, Financial Times World, Investing.com Crypto News, NYT Business
+- 소스: CNBC Top News, Financial Times Home, Investing.com Crypto News, NYT Business
 - 제목 후보:
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유
   - 중국 변수와 시장 영향: 환율, 경기부양, 원자재를 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
@@ -99,20 +98,19 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
+  - China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - Russia and China condemn US strikes on Cuba
-  - Russia and China condemn US strikes on Cuba
-  - Anthropic disables hidden Claude fraud test after spyware accusations
+  - How China’s illicit Nvidia chip trade intersects with its AI industry
   - How Megaspeed Became a Conduit for Nvidia Chips to China
 
 ## 5. oil
 
 - 카테고리: `macro`
 - 브랜드 레인: `macro` (거시경제)
-- 총점: `67.0`
-- 점수 구성: 검색성 14 / 시의성 15 / 설명가치 17 / 수익성 14 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
-- 추천 이유: 복수 소스 교차 확인 가능 (3개), 거시 해설형 글로 전환 가치 높음
-- 소스: Financial Times YouTube, NYT Business, Reuters Markets via Google News RSS
+- 총점: `59.0`
+- 점수 구성: 검색성 10 / 시의성 13 / 설명가치 16 / 수익성 13 / 리스크역점수 7 / 성과보너스 0.0 / 트렌드보너스 0 / 코인시장신호 0
+- 추천 이유: 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
+- 소스: NYT Business, Reuters Markets via Google News RSS
 - 제목 후보:
   - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지
   - 유가 상승이 물가와 증시에 번지는 경로: 투자자가 볼 3가지: 지금 시장이 반응하는 이유
@@ -124,7 +122,6 @@
   - 앞으로 체크할 변수
   - 개인 투자자가 볼 포인트
 - 참고 헤드라인:
-  - Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters
-  - Banks lead losses in Indian shares; elevated oil prices dent sentiment - Reuters
-  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
+  - Oil falls more than 1% as US stockpiles rise - Reuters
+  - Oil prices dip despite Gulf tanker attacks - Reuters
   - Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route

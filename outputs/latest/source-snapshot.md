@@ -1,8 +1,8 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-29T19:50:40.439496+00:00`
+- 생성 시각: `2026-12-30T05:47:26.534437+00:00`
 - 수집 성공 소스: `13`
-- 수집 아이템 수: `104`
+- 수집 아이템 수: `96`
 
 ## 소스 상태
 
@@ -18,7 +18,7 @@
 - `OK` Reuters Markets via Google News RSS (rss): 8 items
 - `OK` 무역킹 Trade King YouTube (youtube_channel): 8 items
 - `OK` MarketWatch Breaking News (rss): 8 items
-- `OK` Financial Times YouTube (youtube_channel): 8 items
+- `OK` Financial Times YouTube (youtube_channel): 0 items
 - `SKIP` CoinNess (manual): Server-side feed not confirmed. Keep as a manual or future reverse-engineering target.
 - `OK` Financial Times World (rss): 8 items
 - `OK` NYT Business (rss): 8 items
@@ -82,49 +82,51 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `bitcoin`: score 39, source_count 3, sources Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
-- `fomc`: score 26, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
-- `china`: score 14, source_count 4, sources Financial Times Home, Financial Times World, Investing.com Crypto News, NYT Business
-- `ai_semiconductors`: score 14, source_count 4, sources Financial Times World, Investing.com Crypto News, NYT Business, Reuters Markets via Google News RSS
-- `oil`: score 10, source_count 3, sources Financial Times YouTube, NYT Business, Reuters Markets via Google News RSS
-- `treasury_yields`: score 6, source_count 2, sources CNBC Top News, Cointelegraph
-- `dollar`: score 6, source_count 1, sources Reuters Markets via Google News RSS
-- `us_index_flow`: score 4, source_count 1, sources MarketWatch Breaking News
-- `us_big_tech`: score 3, source_count 1, sources CNBC Top News
-- `crypto_etf`: score 3, source_count 1, sources Investing.com Crypto News
+- `fomc`: score 32, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
+- `bitcoin`: score 24, source_count 3, sources Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
+- `ai_semiconductors`: score 11, source_count 4, sources CNBC Top News, Financial Times Home, Investing.com Crypto News, NYT Business
+- `china`: score 11, source_count 4, sources CNBC Top News, Financial Times Home, Investing.com Crypto News, NYT Business
+- `dollar`: score 9, source_count 1, sources Reuters Markets via Google News RSS
+- `oil`: score 8, source_count 2, sources NYT Business, Reuters Markets via Google News RSS
+- `ethereum`: score 6, source_count 1, sources Cointelegraph
+- `crypto_etf`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
+- `us_index_flow`: score 5, source_count 2, sources CNBC Top News, MarketWatch Breaking News
+- `us_big_tech`: score 3, source_count 1, sources Cointelegraph
 
 ## 오늘의 글감 후보
 
-- `bitcoin`: score 39, headlines 13
-  - Argentina rules out crypto payments for citizenship amid economic recession
-  - Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
-  - Bitcoin faces $45K downside risk as US Treasury yields climb
-- `fomc`: score 26, headlines 6
+- `fomc`: score 32, headlines 8
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `ai_semiconductors`: score 14, headlines 5
+- `bitcoin`: score 24, headlines 8
+  - 21Shares to shutter 9 US crypto ETFs in January
+  - Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%
+  - BitMart liquidators, founder clash over unauthorized crypto transfers
+- `ai_semiconductors`: score 11, headlines 4
+  - Claude Desktop privacy backlash tests Anthropic’s safety pitch
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters
-  - Tech CEOs to testify in Democrats’ first big hearing on AI safety
-- `china`: score 14, headlines 5
+  - How China’s illicit Nvidia chip trade intersects with its AI industry
+- `china`: score 11, headlines 4
+  - China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - Russia and China condemn US strikes on Cuba
-  - Russia and China condemn US strikes on Cuba
-- `oil`: score 10, headlines 4
-  - Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters
-  - Banks lead losses in Indian shares; elevated oil prices dent sentiment - Reuters
-  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
-- `dollar`: score 6, headlines 2
-  - Gold falls as dollar firms, traders eye Fed minutes - Reuters
-  - Dollar slips in thin trading as Fed minutes loom - Reuters
-- `treasury_yields`: score 6, headlines 2
-  - Bitcoin faces $45K downside risk as US Treasury yields climb
-  - The housing market is still struggling, but prices keep rising. Here's why
-- `us_index_flow`: score 4, headlines 2
-  - Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025
-  - Aptiv investors get more bad news. Wall Street still thinks the stock can take off.
-- `crypto_etf`: score 3, headlines 1
+  - How China’s illicit Nvidia chip trade intersects with its AI industry
+- `dollar`: score 9, headlines 3
+  - Asia shares stumble, dollar steady ahead of Fed minutes - Reuters
+  - Dollar perched near 22-month high ahead of Fed minutes - Reuters
+  - Dollar reaches 22-month high as Fed minutes loom - Reuters
+- `oil`: score 8, headlines 3
+  - Oil falls more than 1% as US stockpiles rise - Reuters
+  - Oil prices dip despite Gulf tanker attacks - Reuters
+  - Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
+- `crypto_etf`: score 6, headlines 2
+  - 21Shares to shutter 9 US crypto ETFs in January
   - Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh
-- `us_big_tech`: score 3, headlines 1
-  - Amazon shares are doing something unusual
+- `ethereum`: score 6, headlines 2
+  - 21Shares to shutter 9 US crypto ETFs in January
+  - Ethereum to pause attester slashing amid AI security concerns
+- `us_index_flow`: score 5, headlines 2
+  - China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
+  - Dow and S&P 500 see their first ‘death crosses’ since April 2025
+- `treasury_yields`: score 3, headlines 1
+  - The housing market is still struggling, but prices keep rising. Here's why
