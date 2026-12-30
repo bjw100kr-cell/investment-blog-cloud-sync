@@ -1,8 +1,8 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-30T05:47:26.534437+00:00`
+- 생성 시각: `2026-12-30T19:21:10.727226+00:00`
 - 수집 성공 소스: `13`
-- 수집 아이템 수: `96`
+- 수집 아이템 수: `104`
 
 ## 소스 상태
 
@@ -18,13 +18,39 @@
 - `OK` Reuters Markets via Google News RSS (rss): 8 items
 - `OK` 무역킹 Trade King YouTube (youtube_channel): 8 items
 - `OK` MarketWatch Breaking News (rss): 8 items
-- `OK` Financial Times YouTube (youtube_channel): 0 items
+- `OK` Financial Times YouTube (youtube_channel): 8 items
 - `SKIP` CoinNess (manual): Server-side feed not confirmed. Keep as a manual or future reverse-engineering target.
 - `OK` Financial Times World (rss): 8 items
 - `OK` NYT Business (rss): 8 items
 
 ## 유튜브 transcript 포인트
 
+- `무역킹 Trade King YouTube` / Why Are AI CEOs Building Bunkers for Themselves?
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=uaX56RN835E! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+- `무역킹 Trade King YouTube` / Bloomberg's 8 Worst-Case Scenarios for 2027: South Korea at the Forefront
+  - transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=YU6N_zaZq2I! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / Trump: Our Election Was Rigged?? The Truth Behind the Classified Election Fraud Report
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=fkFseqoOqHI! This is most likely caused by:
@@ -52,13 +78,6 @@ Could not retrieve a transcript for the video https://www.youtube.com/watch?v=5o
 The video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / Bloomberg's 8 Worst-Case Scenarios for 2027: South Korea at the Forefront
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=YU6N_zaZq2I! This is most likely caused by:
-
-The video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.
-
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 - `무역킹 Trade King YouTube` / Trump to Decide in 2 Weeks? Signs That a Strike on Cuba Is Imminent?
   - transcript unavailable: 
 Could not retrieve a transcript for the video https://www.youtube.com/watch?v=fvYcgAo9z78! This is most likely caused by:
@@ -72,61 +91,54 @@ There are two things you can do to work around this:
 2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
 
 If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
-- `무역킹 Trade King YouTube` / 14. So the Antichrist is... An era where you can't live without the Mark [Final Episode] (Sunday ...
-  - transcript unavailable: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=aw0pwiMvx1A! This is most likely caused by:
-
-The video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.
-
-If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
 
 ## 상위 키워드
 
-- `fomc`: score 32, source_count 2, sources Federal Reserve Monetary Policy Press, Reuters Markets via Google News RSS
-- `bitcoin`: score 24, source_count 3, sources Cointelegraph, Investing.com Crypto News, 무역킹 Trade King YouTube
-- `ai_semiconductors`: score 11, source_count 4, sources CNBC Top News, Financial Times Home, Investing.com Crypto News, NYT Business
-- `china`: score 11, source_count 4, sources CNBC Top News, Financial Times Home, Investing.com Crypto News, NYT Business
-- `dollar`: score 9, source_count 1, sources Reuters Markets via Google News RSS
-- `oil`: score 8, source_count 2, sources NYT Business, Reuters Markets via Google News RSS
-- `ethereum`: score 6, source_count 1, sources Cointelegraph
-- `crypto_etf`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
-- `us_index_flow`: score 5, source_count 2, sources CNBC Top News, MarketWatch Breaking News
-- `us_big_tech`: score 3, source_count 1, sources Cointelegraph
+- `fomc`: score 45, source_count 6, sources CNBC Top News, Cointelegraph, Federal Reserve Monetary Policy Press, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
+- `bitcoin`: score 33, source_count 5, sources CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, Investing.com Crypto News
+- `oil`: score 13, source_count 5, sources CNBC Top News, Financial Times Home, Financial Times World, Financial Times YouTube, NYT Business
+- `china`: score 9, source_count 2, sources Financial Times World, Investing.com Crypto News
+- `ai_semiconductors`: score 7, source_count 2, sources Investing.com Crypto News, NYT Business
+- `us_big_tech`: score 6, source_count 2, sources CNBC Top News, Financial Times Home
+- `crypto_etf`: score 6, source_count 1, sources Investing.com Crypto News
+- `dollar`: score 6, source_count 1, sources Reuters Markets via Google News RSS
+- `treasury_yields`: score 5, source_count 2, sources Investing.com Crypto News, MarketWatch Breaking News
+- `us_index_flow`: score 5, source_count 2, sources Financial Times Home, NYT Business
 
 ## 오늘의 글감 후보
 
-- `fomc`: score 32, headlines 8
+- `fomc`: score 45, headlines 13
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `bitcoin`: score 24, headlines 8
-  - 21Shares to shutter 9 US crypto ETFs in January
-  - Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%
-  - BitMart liquidators, founder clash over unauthorized crypto transfers
-- `ai_semiconductors`: score 11, headlines 4
-  - Claude Desktop privacy backlash tests Anthropic’s safety pitch
+- `bitcoin`: score 33, headlines 11
+  - Ethereum researcher claims AI advance that could weaken crypto wallet security
+  - Why Coinbase may need a new clearinghouse for Bitcoin perpetuals
+  - Bitcoin price tests $49K as markets brace for Fed minutes
+- `oil`: score 13, headlines 5
+  - How Trump is wielding Venezuela's oil to push for regime change in Cuba
+  - Oil shocks, AI jitters and a crypto crash — 2026 in charts
+  - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
+- `china`: score 9, headlines 3
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - How China’s illicit Nvidia chip trade intersects with its AI industry
-- `china`: score 11, headlines 4
-  - China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
+  - Law firm fired lawyer accused of targeting US diplomats for China
+  - China advanced options to assault Taiwan, says Pentagon
+- `ai_semiconductors`: score 7, headlines 3
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - How China’s illicit Nvidia chip trade intersects with its AI industry
-- `dollar`: score 9, headlines 3
-  - Asia shares stumble, dollar steady ahead of Fed minutes - Reuters
-  - Dollar perched near 22-month high ahead of Fed minutes - Reuters
-  - Dollar reaches 22-month high as Fed minutes loom - Reuters
-- `oil`: score 8, headlines 3
-  - Oil falls more than 1% as US stockpiles rise - Reuters
-  - Oil prices dip despite Gulf tanker attacks - Reuters
-  - Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
+  - How Elon Musk Copied Anthropic’s A.I. and Got Caught
+  - A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang
 - `crypto_etf`: score 6, headlines 2
-  - 21Shares to shutter 9 US crypto ETFs in January
+  - Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh
   - Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh
-- `ethereum`: score 6, headlines 2
-  - 21Shares to shutter 9 US crypto ETFs in January
-  - Ethereum to pause attester slashing amid AI security concerns
-- `us_index_flow`: score 5, headlines 2
-  - China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
-  - Dow and S&P 500 see their first ‘death crosses’ since April 2025
-- `treasury_yields`: score 3, headlines 1
-  - The housing market is still struggling, but prices keep rising. Here's why
+- `dollar`: score 6, headlines 2
+  - Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters
+  - Dollar gains before Fed meeting minutes - Reuters
+- `us_big_tech`: score 6, headlines 2
+  - Snap agrees to pay up to $500 million in settlement with state AGs over child social media use
+  - Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street
+- `cpi`: score 5, headlines 2
+  - Fed minutes to detail debate over inflation, longer-term economic changes - Reuters
+  - Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show
+- `treasury_yields`: score 5, headlines 2
+  - Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh
+  - The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.

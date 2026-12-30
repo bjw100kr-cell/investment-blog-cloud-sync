@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T05:47:26.534437+00:00",
+  "generated_at": "2026-12-30T19:21:10.727226+00:00",
   "summary": {
     "ok_sources": 13,
-    "item_count": 96
+    "item_count": 104
   },
   "source_status": [
     {
@@ -119,7 +119,7 @@
       "type": "youtube_channel",
       "enabled": true,
       "ok": true,
-      "count": 0,
+      "count": 8,
       "error": ""
     },
     {
@@ -153,121 +153,137 @@
   "ranked_keywords": [
     {
       "keyword": "fomc",
-      "score": 32,
-      "source_count": 2,
+      "score": 45,
+      "source_count": 6,
       "sources": [
+        "CNBC Top News",
+        "Cointelegraph",
         "Federal Reserve Monetary Policy Press",
+        "MarketWatch Breaking News",
+        "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-        "Asia shares stumble, dollar steady ahead of Fed minutes - Reuters",
-        "Gold hovers near more than one-month low ahead of Fed minutes - Reuters"
+        "Bitcoin price tests $49K as markets brace for Fed minutes",
+        "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
       ]
     },
     {
       "keyword": "bitcoin",
-      "score": 24,
-      "source_count": 3,
+      "score": 33,
+      "source_count": 5,
       "sources": [
+        "CNBC Top News",
         "Cointelegraph",
-        "Investing.com Crypto News",
-        "무역킹 Trade King YouTube"
-      ],
-      "sample_titles": [
-        "21Shares to shutter 9 US crypto ETFs in January",
-        "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "BitMart liquidators, founder clash over unauthorized crypto transfers",
-        "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "score": 11,
-      "source_count": 4,
-      "sources": [
-        "CNBC Top News",
         "Financial Times Home",
-        "Investing.com Crypto News",
-        "NYT Business"
+        "Financial Times World",
+        "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-        "How China’s illicit Nvidia chip trade intersects with its AI industry",
-        "How Megaspeed Became a Conduit for Nvidia Chips to China"
-      ]
-    },
-    {
-      "keyword": "china",
-      "score": 11,
-      "source_count": 4,
-      "sources": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "Investing.com Crypto News",
-        "NYT Business"
-      ],
-      "sample_titles": [
-        "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-        "How China’s illicit Nvidia chip trade intersects with its AI industry",
-        "How Megaspeed Became a Conduit for Nvidia Chips to China"
-      ]
-    },
-    {
-      "keyword": "dollar",
-      "score": 9,
-      "source_count": 1,
-      "sources": [
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Asia shares stumble, dollar steady ahead of Fed minutes - Reuters",
-        "Dollar perched near 22-month high ahead of Fed minutes - Reuters",
-        "Dollar reaches 22-month high as Fed minutes loom - Reuters"
+        "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+        "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+        "Bitcoin price tests $49K as markets brace for Fed minutes",
+        "Here’s what happened in crypto today",
+        "Would Bitcoin survive a zombie apocalypse? Big Questions"
       ]
     },
     {
       "keyword": "oil",
-      "score": 8,
-      "source_count": 2,
+      "score": 13,
+      "source_count": 5,
       "sources": [
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+        "CNBC Top News",
+        "Financial Times Home",
+        "Financial Times World",
+        "Financial Times YouTube",
+        "NYT Business"
       ],
       "sample_titles": [
-        "Oil falls more than 1% as US stockpiles rise - Reuters",
-        "Oil prices dip despite Gulf tanker attacks - Reuters",
+        "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+        "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
         "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
       ]
     },
     {
-      "keyword": "ethereum",
-      "score": 6,
-      "source_count": 1,
+      "keyword": "china",
+      "score": 9,
+      "source_count": 2,
       "sources": [
-        "Cointelegraph"
+        "Financial Times World",
+        "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "21Shares to shutter 9 US crypto ETFs in January",
-        "Ethereum to pause attester slashing amid AI security concerns"
+        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+        "Law firm fired lawyer accused of targeting US diplomats for China",
+        "China advanced options to assault Taiwan, says Pentagon"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "score": 7,
+      "source_count": 2,
+      "sources": [
+        "Investing.com Crypto News",
+        "NYT Business"
+      ],
+      "sample_titles": [
+        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+        "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+        "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
+      ]
+    },
+    {
+      "keyword": "us_big_tech",
+      "score": 6,
+      "source_count": 2,
+      "sources": [
+        "CNBC Top News",
+        "Financial Times Home"
+      ],
+      "sample_titles": [
+        "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+        "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street"
       ]
     },
     {
       "keyword": "crypto_etf",
       "score": 6,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Cointelegraph",
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "21Shares to shutter 9 US crypto ETFs in January",
+        "Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh",
         "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh"
+      ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 6,
+      "source_count": 1,
+      "sources": [
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
+        "Dollar gains before Fed meeting minutes - Reuters"
+      ]
+    },
+    {
+      "keyword": "treasury_yields",
+      "score": 5,
+      "source_count": 2,
+      "sources": [
+        "Investing.com Crypto News",
+        "MarketWatch Breaking News"
+      ],
+      "sample_titles": [
+        "Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh",
+        "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed."
       ]
     },
     {
@@ -275,42 +291,55 @@
       "score": 5,
       "source_count": 2,
       "sources": [
-        "CNBC Top News",
-        "MarketWatch Breaking News"
+        "Financial Times Home",
+        "NYT Business"
       ],
       "sample_titles": [
-        "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "Dow and S&P 500 see their first ‘death crosses’ since April 2025"
+        "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+        "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
       ]
     },
     {
-      "keyword": "us_big_tech",
+      "keyword": "cpi",
+      "score": 5,
+      "source_count": 2,
+      "sources": [
+        "MarketWatch Breaking News",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+        "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show"
+      ]
+    },
+    {
+      "keyword": "ethereum",
       "score": 3,
       "source_count": 1,
       "sources": [
         "Cointelegraph"
       ],
       "sample_titles": [
-        "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents"
+        "Ethereum researcher claims AI advance that could weaken crypto wallet security"
       ]
     },
     {
-      "keyword": "treasury_yields",
-      "score": 3,
+      "keyword": "tariffs_trade",
+      "score": 2,
       "source_count": 1,
       "sources": [
-        "CNBC Top News"
+        "Financial Times YouTube"
       ],
       "sample_titles": [
-        "The housing market is still struggling, but prices keep rising. Here's why"
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
       ]
     }
   ],
   "topic_candidates": [
     {
       "keyword": "fomc",
-      "score": 32,
-      "headline_count": 8,
+      "score": 45,
+      "headline_count": 13,
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -319,52 +348,42 @@
     },
     {
       "keyword": "bitcoin",
-      "score": 24,
-      "headline_count": 8,
+      "score": 33,
+      "headline_count": 11,
       "sample_titles": [
-        "21Shares to shutter 9 US crypto ETFs in January",
-        "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "BitMart liquidators, founder clash over unauthorized crypto transfers"
-      ]
-    },
-    {
-      "keyword": "ai_semiconductors",
-      "score": 11,
-      "headline_count": 4,
-      "sample_titles": [
-        "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-        "How China’s illicit Nvidia chip trade intersects with its AI industry"
-      ]
-    },
-    {
-      "keyword": "china",
-      "score": 11,
-      "headline_count": 4,
-      "sample_titles": [
-        "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-        "How China’s illicit Nvidia chip trade intersects with its AI industry"
-      ]
-    },
-    {
-      "keyword": "dollar",
-      "score": 9,
-      "headline_count": 3,
-      "sample_titles": [
-        "Asia shares stumble, dollar steady ahead of Fed minutes - Reuters",
-        "Dollar perched near 22-month high ahead of Fed minutes - Reuters",
-        "Dollar reaches 22-month high as Fed minutes loom - Reuters"
+        "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+        "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+        "Bitcoin price tests $49K as markets brace for Fed minutes"
       ]
     },
     {
       "keyword": "oil",
-      "score": 8,
+      "score": 13,
+      "headline_count": 5,
+      "sample_titles": [
+        "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+        "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
+      ]
+    },
+    {
+      "keyword": "china",
+      "score": 9,
       "headline_count": 3,
       "sample_titles": [
-        "Oil falls more than 1% as US stockpiles rise - Reuters",
-        "Oil prices dip despite Gulf tanker attacks - Reuters",
-        "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
+        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+        "Law firm fired lawyer accused of targeting US diplomats for China",
+        "China advanced options to assault Taiwan, says Pentagon"
+      ]
+    },
+    {
+      "keyword": "ai_semiconductors",
+      "score": 7,
+      "headline_count": 3,
+      "sample_titles": [
+        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+        "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+        "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
       ]
     },
     {
@@ -372,17 +391,44 @@
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "21Shares to shutter 9 US crypto ETFs in January",
+        "Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh",
         "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh"
       ]
     },
     {
-      "keyword": "ethereum",
+      "keyword": "dollar",
       "score": 6,
       "headline_count": 2,
       "sample_titles": [
-        "21Shares to shutter 9 US crypto ETFs in January",
-        "Ethereum to pause attester slashing amid AI security concerns"
+        "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
+        "Dollar gains before Fed meeting minutes - Reuters"
+      ]
+    },
+    {
+      "keyword": "us_big_tech",
+      "score": 6,
+      "headline_count": 2,
+      "sample_titles": [
+        "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+        "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street"
+      ]
+    },
+    {
+      "keyword": "cpi",
+      "score": 5,
+      "headline_count": 2,
+      "sample_titles": [
+        "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+        "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show"
+      ]
+    },
+    {
+      "keyword": "treasury_yields",
+      "score": 5,
+      "headline_count": 2,
+      "sample_titles": [
+        "Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh",
+        "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed."
       ]
     },
     {
@@ -390,81 +436,33 @@
       "score": 5,
       "headline_count": 2,
       "sample_titles": [
-        "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "Dow and S&P 500 see their first ‘death crosses’ since April 2025"
+        "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+        "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang"
       ]
     },
     {
-      "keyword": "treasury_yields",
+      "keyword": "ethereum",
       "score": 3,
       "headline_count": 1,
       "sample_titles": [
-        "The housing market is still struggling, but prices keep rising. Here's why"
+        "Ethereum researcher claims AI advance that could weaken crypto wallet security"
       ]
     },
     {
-      "keyword": "us_big_tech",
-      "score": 3,
+      "keyword": "tariffs_trade",
+      "score": 2,
       "headline_count": 1,
       "sample_titles": [
-        "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents"
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
       ]
     }
   ],
   "naver_datalab": null,
   "items": [
     {
-      "title": "박건우",
+      "title": "의료",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "판결",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "exo",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "추미애",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:20:00 -0800",
-      "description": "",
-      "approx_traffic": "2000+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "김설현",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:20:00 -0800",
+      "published": "Wed, 30 Dec 2026 08:20:00 -0800",
       "description": "",
       "approx_traffic": "100+",
       "source_id": "google_trends_kr",
@@ -474,9 +472,21 @@
       "source_weight": 5
     },
     {
-      "title": "서인영",
+      "title": "new year's eve",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:10:00 -0800",
+      "published": "Wed, 30 Dec 2026 07:20:00 -0800",
+      "description": "",
+      "approx_traffic": "2000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "새해 전야",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Wed, 30 Dec 2026 07:00:00 -0800",
       "description": "",
       "approx_traffic": "20000+",
       "source_id": "google_trends_kr",
@@ -486,9 +496,9 @@
       "source_weight": 5
     },
     {
-      "title": "메가프로젝트",
+      "title": "사찰",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:10:00 -0800",
+      "published": "Wed, 30 Dec 2026 06:50:00 -0800",
       "description": "",
       "approx_traffic": "500+",
       "source_id": "google_trends_kr",
@@ -498,11 +508,11 @@
       "source_weight": 5
     },
     {
-      "title": "추신수",
+      "title": "시그널",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Tue, 29 Dec 2026 20:10:00 -0800",
+      "published": "Wed, 30 Dec 2026 06:50:00 -0800",
       "description": "",
-      "approx_traffic": "200+",
+      "approx_traffic": "100+",
       "source_id": "google_trends_kr",
       "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
@@ -510,69 +520,45 @@
       "source_weight": 5
     },
     {
-      "title": "utah basketball",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:20:00 -0800",
+      "title": "올리브영",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Wed, 30 Dec 2026 06:50:00 -0800",
       "description": "",
       "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "austin simmons",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:20:00 -0800",
+      "title": "김재명",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Wed, 30 Dec 2026 06:30:00 -0800",
       "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "5000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "philly",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:10:00 -0800",
+      "title": "한양증권",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
       "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "anthony mackie",
+      "title": "bowl game college football",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:10:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "dominick barlow",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:10:00 -0800",
-      "description": "",
-      "approx_traffic": "200+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "ucla football",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:10:00 -0800",
+      "published": "Wed, 30 Dec 2026 11:00:00 -0800",
       "description": "",
       "approx_traffic": "2000+",
       "source_id": "google_trends_us",
@@ -582,9 +568,9 @@
       "source_weight": 5
     },
     {
-      "title": "usc football",
+      "title": "heather thompson day",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:00:00 -0800",
+      "published": "Wed, 30 Dec 2026 10:50:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_us",
@@ -594,14 +580,86 @@
       "source_weight": 5
     },
     {
-      "title": "pepperdine basketball",
+      "title": "man utd vs sunderland",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Tue, 29 Dec 2026 21:00:00 -0800",
+      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "description": "",
+      "approx_traffic": "10000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "fulham vs arsenal",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "description": "",
+      "approx_traffic": "10000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "newcastle vs nottm forest",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "description": "",
+      "approx_traffic": "2000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "palace vs bournemouth",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "coventry vs brentford",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "playoffs",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_us",
       "source_name": "Google Trends US",
       "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+      "description": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "approx_traffic": "",
+      "source_id": "fed_monetary_press",
+      "source_name": "Federal Reserve Monetary Policy Press",
+      "source_category": "macro_official",
       "source_type": "rss",
       "source_weight": 5
     },
@@ -690,22 +748,10 @@
       "source_weight": 5
     },
     {
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-      "description": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "approx_traffic": "",
-      "source_id": "fed_monetary_press",
-      "source_name": "Federal Reserve Monetary Policy Press",
-      "source_category": "macro_official",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 03:58:16 +0000",
-      "description": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 19:09:45 +0000",
+      "description": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -714,10 +760,10 @@
       "source_weight": 3
     },
     {
-      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 01:54:18 +0000",
-      "description": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 18:25:50 +0000",
+      "description": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -726,10 +772,10 @@
       "source_weight": 3
     },
     {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 23:02:40 +0000",
-      "description": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 16:21:32 +0000",
+      "description": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -738,10 +784,10 @@
       "source_weight": 3
     },
     {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 22:12:43 +0000",
-      "description": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "description": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -750,10 +796,10 @@
       "source_weight": 3
     },
     {
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 22:09:54 +0000",
-      "description": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 13:48:57 +0000",
+      "description": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -762,10 +808,10 @@
       "source_weight": 3
     },
     {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 21:59:45 +0000",
-      "description": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 13:20:30 +0000",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -774,10 +820,10 @@
       "source_weight": 3
     },
     {
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 21:25:13 +0000",
-      "description": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 13:07:52 +0000",
+      "description": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
@@ -786,21 +832,105 @@
       "source_weight": 3
     },
     {
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 20:35:54 +0000",
-      "description": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 13:03:00 +0000",
+      "description": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
       "approx_traffic": "",
       "source_id": "cointelegraph_rss",
       "source_name": "Cointelegraph",
       "source_category": "crypto_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "published": "Wed, 30 Dec 2026 19:13:20 GMT",
+      "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "published": "Wed, 30 Dec 2026 17:39:28 GMT",
+      "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "published": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "published": "Wed, 30 Dec 2026 16:35:48 GMT",
+      "description": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "published": "Wed, 30 Dec 2026 13:25:09 GMT",
+      "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "published": "Wed, 30 Dec 2026 13:48:53 GMT",
+      "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "Wed, 30 Dec 2026 18:32:33 GMT",
+      "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
     },
     {
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-      "published": "Wed, 30 Dec 2026 04:09:25 GMT",
+      "published": "Wed, 30 Dec 2026 16:39:00 GMT",
       "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
@@ -810,85 +940,25 @@
       "source_weight": 3
     },
     {
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "published": "Wed, 30 Dec 2026 04:37:33 GMT",
-      "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "title": "ChangeNOW Reports 2026 Milestones: Over 2,000 New Partners and an Expanded Business Platform",
+      "link": "https://www.investing.com/news/cryptocurrency-news/changenow-reports-2026-milestones-over-2000-new-partners-and-an-expanded-business-platform-5107331",
+      "published": "2026-12-30 13:09:49",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
     },
     {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "published": "Wed, 30 Dec 2026 05:42:45 GMT",
-      "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "title": "Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
+      "published": "2026-12-30 10:34:26",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "published": "Tue, 29 Dec 2026 21:08:46 GMT",
-      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "published": "Wed, 30 Dec 2026 04:51:27 GMT",
-      "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "published": "Tue, 29 Dec 2026 21:53:43 GMT",
-      "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "published": "Mon, 28 Dec 2026 19:56:55 GMT",
-      "description": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Here's when it may make sense to reduce your 401(k) contributions",
-      "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-      "published": "Mon, 28 Dec 2026 15:15:10 GMT",
-      "description": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
+      "source_id": "investing_news",
+      "source_name": "Investing.com Crypto News",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
@@ -966,34 +1036,10 @@
       "source_weight": 3
     },
     {
-      "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-      "published": "2026-12-27 10:39:20",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "published": "2026-12-26 08:31:00",
-      "description": "",
-      "approx_traffic": "",
-      "source_id": "investing_news",
-      "source_name": "Investing.com Crypto News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Trump says US in ‘extremely good talks’ with Cuba",
-      "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 02:07:42 GMT",
-      "description": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+      "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+      "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 15:36:20 GMT",
+      "description": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1002,7 +1048,19 @@
       "source_weight": 3
     },
     {
-      "title": "Trump is ravaging the Cuban economy — and making it more reliant on the US",
+      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+      "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 15:27:47 GMT",
+      "description": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "How Trump is ravaging the Cuban economy",
       "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
       "published": "Wed, 30 Dec 2026 05:00:24 GMT",
       "description": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
@@ -1014,10 +1072,10 @@
       "source_weight": 3
     },
     {
-      "title": "Rubio and the political perils of Trump’s Cuba offensive",
-      "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:23 GMT",
-      "description": "The US secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028",
+      "title": "US strikes won’t deliver a brighter future for Cuba",
+      "link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+      "published": "Wed, 30 Dec 2026 15:28:52 GMT",
+      "description": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1026,34 +1084,10 @@
       "source_weight": 3
     },
     {
-      "title": "Data centres are the Mundaneums of the modern age",
-      "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
-      "published": "Wed, 30 Dec 2026 05:00:04 GMT",
-      "description": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-      "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 19:28:17 GMT",
-      "description": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Biggest hedge funds thrive in banner fundraising year for sector",
-      "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+      "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+      "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
       "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-      "description": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+      "description": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&P 500 combined",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1062,10 +1096,10 @@
       "source_weight": 3
     },
     {
-      "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-      "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:04 GMT",
-      "description": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+      "title": "How software groups are gearing up for the AI era",
+      "link": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 05:00:23 GMT",
+      "description": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1074,10 +1108,10 @@
       "source_weight": 3
     },
     {
-      "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
-      "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:04 GMT",
-      "description": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
+      "title": "George Soros gives Open Society Foundations control of family office",
+      "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 14:00:03 GMT",
+      "description": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1086,10 +1120,46 @@
       "source_weight": 3
     },
     {
-      "title": "Asia shares stumble, dollar steady ahead of Fed minutes - Reuters",
+      "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+      "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 05:00:13 GMT",
+      "description": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+      "published": "Wed, 30 Dec 2026 17:47:26 GMT",
+      "description": "Markets in 2026: Bombs, bonds and bots &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "published": "Wed, 30 Dec 2026 17:23:42 GMT",
+      "description": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes - Reuters",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "published": "Wed, 30 Dec 2026 02:36:18 GMT",
-      "description": "Asia shares stumble, dollar steady ahead of Fed minutes &nbsp;&nbsp; Reuters",
+      "published": "Wed, 30 Dec 2026 16:13:43 GMT",
+      "description": "Global, Wall Street shares slip ahead of Federal Reserve minutes &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1098,10 +1168,22 @@
       "source_weight": 3
     },
     {
-      "title": "Gold hovers near more than one-month low ahead of Fed minutes - Reuters",
+      "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "published": "Wed, 30 Dec 2026 11:03:44 GMT",
+      "description": "Fed minutes to detail debate over inflation, longer-term economic changes &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "published": "Wed, 30 Dec 2026 04:13:05 GMT",
-      "description": "Gold hovers near more than one-month low ahead of Fed minutes &nbsp;&nbsp; Reuters",
+      "published": "Wed, 30 Dec 2026 15:28:04 GMT",
+      "description": "Gold nears one-month low as dollar firms ahead of Fed minutes &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1110,10 +1192,10 @@
       "source_weight": 3
     },
     {
-      "title": "Dollar perched near 22-month high ahead of Fed minutes - Reuters",
+      "title": "Dollar gains before Fed meeting minutes - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-      "published": "Wed, 30 Dec 2026 02:06:12 GMT",
-      "description": "Dollar perched near 22-month high ahead of Fed minutes &nbsp;&nbsp; Reuters",
+      "published": "Wed, 30 Dec 2026 15:14:26 GMT",
+      "description": "Dollar gains before Fed meeting minutes &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1122,10 +1204,10 @@
       "source_weight": 3
     },
     {
-      "title": "Oil falls more than 1% as US stockpiles rise - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
-      "published": "Wed, 30 Dec 2026 04:41:48 GMT",
-      "description": "Oil falls more than 1% as US stockpiles rise &nbsp;&nbsp; Reuters",
+      "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnJjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5",
+      "published": "Wed, 30 Dec 2026 05:11:40 GMT",
+      "description": "Sagar Defence Engineering valued at $2.3 billion after India market debut &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1146,45 +1228,51 @@
       "source_weight": 3
     },
     {
-      "title": "Stocks little changed in US, Europe a day after Cuba strike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-      "published": "Tue, 29 Dec 2026 18:55:30 GMT",
-      "description": "Stocks little changed in US, Europe a day after Cuba strike &nbsp;&nbsp; Reuters",
+      "title": "Why Are AI CEOs Building Bunkers for Themselves?",
+      "link": "https://www.youtube.com/watch?v=uaX56RN835E",
+      "published": "무역킹 Trade King",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "uaX56RN835E",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=uaX56RN835E! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
-      "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-      "published": "Tue, 29 Dec 2026 01:44:00 GMT",
-      "description": "Oil prices dip despite Gulf tanker attacks &nbsp;&nbsp; Reuters",
+      "title": "Bloomberg's 8 Worst-Case Scenarios for 2027: South Korea at the Forefront",
+      "link": "https://www.youtube.com/watch?v=YU6N_zaZq2I",
+      "published": "49K",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Dollar reaches 22-month high as Fed minutes loom - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-      "published": "Tue, 29 Dec 2026 19:31:43 GMT",
-      "description": "Dollar reaches 22-month high as Fed minutes loom &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "YU6N_zaZq2I",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=YU6N_zaZq2I! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
       "title": "Trump: Our Election Was Rigged?? The Truth Behind the Classified Election Fraud Report",
       "link": "https://www.youtube.com/watch?v=fkFseqoOqHI",
-      "published": "66K",
+      "published": "79K",
       "description": "",
       "approx_traffic": "",
       "video_id": "fkFseqoOqHI",
@@ -1205,7 +1293,7 @@
     {
       "title": "Japan's Defense Budget Hits 110 Trillion Won... One-Year Increase Equals Half of South Korea's To...",
       "link": "https://www.youtube.com/watch?v=Ph5gaaTx054",
-      "published": "23h ago",
+      "published": "1d ago",
       "description": "",
       "approx_traffic": "",
       "video_id": "Ph5gaaTx054",
@@ -1245,30 +1333,9 @@
       "source_weight": 3
     },
     {
-      "title": "Bloomberg's 8 Worst-Case Scenarios for 2027: South Korea at the Forefront",
-      "link": "https://www.youtube.com/watch?v=YU6N_zaZq2I",
-      "published": "1d ago",
-      "description": "",
-      "approx_traffic": "",
-      "video_id": "YU6N_zaZq2I",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=YU6N_zaZq2I! This is most likely caused by:\n\nThe video is unplayable for the following reason: Join this channel to get access to members-only content like this video, and other exclusive perks.\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
-    },
-    {
       "title": "Trump to Decide in 2 Weeks? Signs That a Strike on Cuba Is Imminent?",
       "link": "https://www.youtube.com/watch?v=fvYcgAo9z78",
-      "published": "69K",
+      "published": "71K",
       "description": "",
       "approx_traffic": "",
       "video_id": "fvYcgAo9z78",
@@ -1289,7 +1356,7 @@
     {
       "title": "14. So the Antichrist is... An era where you can't live without the Mark [Final Episode] (Sunday ...",
       "link": "https://www.youtube.com/watch?v=aw0pwiMvx1A",
-      "published": "1d ago",
+      "published": "2d ago",
       "description": "",
       "approx_traffic": "",
       "video_id": "aw0pwiMvx1A",
@@ -1329,31 +1396,10 @@
       "source_weight": 3
     },
     {
-      "title": "Funeral service company gambles client money on crypto, private equity firm cashes out with 1 tri...",
-      "link": "https://www.youtube.com/watch?v=wCorJg4TWvc",
-      "published": "무역킹 Trade King",
-      "description": "",
-      "approx_traffic": "",
-      "video_id": "wCorJg4TWvc",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wCorJg4TWvc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 01:45:00 GMT",
-      "description": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
+      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 19:10:00 GMT",
+      "description": "The Federal Reserve was so worried about stubborn U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear sign to the public that they were determined to slow the rise in prices.",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1362,10 +1408,10 @@
       "source_weight": 2
     },
     {
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 01:33:00 GMT",
-      "description": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+      "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 19:01:00 GMT",
+      "description": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1376,8 +1422,32 @@
     {
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
       "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "published": "Wed, 30 Dec 2026 19:00:00 GMT",
       "description": "“He has given them until March 2027 to move out.”",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 18:54:00 GMT",
+      "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 18:34:00 GMT",
+      "description": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1388,7 +1458,7 @@
     {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 23:45:00 GMT",
+      "published": "Wed, 30 Dec 2026 18:15:00 GMT",
       "description": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
@@ -1398,10 +1468,10 @@
       "source_weight": 2
     },
     {
-      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 23:11:00 GMT",
-      "description": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 17:15:00 GMT",
+      "description": "“Both of my brothers have struggled with mental illness throughout their lives.”",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1410,10 +1480,10 @@
       "source_weight": 2
     },
     {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 19:33:00 GMT",
-      "description": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 17:02:00 GMT",
+      "description": "“I don’t like the idea of him being retired while I’m still working.”",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1422,124 +1492,340 @@
       "source_weight": 2
     },
     {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 18:43:00 GMT",
-      "description": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+      "title": "The SpaceX moonshot | FT Film",
+      "link": "https://www.youtube.com/watch?v=j7wnU8baEGE",
+      "published": "609K",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
+      "video_id": "j7wnU8baEGE",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=j7wnU8baEGE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "The Energy Trilogy | FT Rethink",
+      "link": "https://www.youtube.com/watch?v=5smlFqKJlsA",
+      "published": "33K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "5smlFqKJlsA",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=5smlFqKJlsA! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "How pensions ate everything | FT",
+      "link": "https://www.youtube.com/watch?v=jJp5Kb74T2c",
+      "published": "449K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "jJp5Kb74T2c",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=jJp5Kb74T2c! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
+      "link": "https://www.youtube.com/watch?v=Ebi4kSzitKA",
+      "published": "460K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "Ebi4kSzitKA",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Ebi4kSzitKA! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "The small Swedish town helping power the world | FT Energy Source",
+      "link": "https://www.youtube.com/watch?v=kVGVnDR_xTU",
+      "published": "251K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "kVGVnDR_xTU",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=kVGVnDR_xTU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "The microorganisms making mighty returns for metal miners | FT Rethink",
+      "link": "https://www.youtube.com/watch?v=1ZRVg_br6XI",
+      "published": "22K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "1ZRVg_br6XI",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=1ZRVg_br6XI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "Can you plan for a job that doesn’t exist? | FT Working It",
+      "link": "https://www.youtube.com/watch?v=y3vlTh50hEM",
+      "published": "587K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "y3vlTh50hEM",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=y3vlTh50hEM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "Down but not out: why ESG investing isn’t going away | FT Rethink",
+      "link": "https://www.youtube.com/watch?v=fE49-DYK0r8",
+      "published": "54K",
+      "description": "",
+      "approx_traffic": "",
+      "video_id": "fE49-DYK0r8",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fE49-DYK0r8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "financial_times_youtube",
+      "source_name": "Financial Times YouTube",
+      "source_category": "youtube_global_media",
+      "source_type": "youtube_channel",
+      "source_weight": 2
+    },
+    {
+      "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+      "link": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 18:43:56 GMT",
+      "description": "WilmerHale says it is co-operating with an official investigation",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+      "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 17:46:45 GMT",
+      "description": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Cuba’s ‘reopening’ trade is not for the faint of heart",
+      "link": "https://www.ft.com/content/63a2e1ad-1f5b-4ed8-b84a-5360de71f20b?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 17:41:05 GMT",
+      "description": "Country’s unpaid debts show how much harder rebuilding its economy will be, despite gestures by the government towards privatisation this year",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+      "link": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+      "published": "Wed, 30 Dec 2026 17:15:26 GMT",
+      "description": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Iran accuses Israel of assassinating scientist",
+      "link": "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 16:46:02 GMT",
+      "description": "Alleged attack would, if confirmed, mark the first known Israeli killing on Iranian soil since April",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "US strikes won’t deliver a brighter future for Cuba",
+      "link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+      "published": "Wed, 30 Dec 2026 15:28:52 GMT",
+      "description": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+      "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 15:27:47 GMT",
+      "description": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "China advanced options to assault Taiwan, says Pentagon",
+      "link": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 15:16:47 GMT",
+      "description": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force",
+      "approx_traffic": "",
+      "source_id": "ft_world_rss",
+      "source_name": "Financial Times World",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "published": "Wed, 30 Dec 2026 18:35:08 +0000",
+      "description": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+      "approx_traffic": "",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 2
     },
     {
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 18:05:00 GMT",
-      "description": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "published": "Wed, 30 Dec 2026 19:02:34 +0000",
+      "description": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
       "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 2
     },
     {
-      "title": "FirstFT: US in ‘extremely good talks’ with Cuba, Trump says",
-      "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:31:01 GMT",
-      "description": "Also in today’s newsletter: banner year for hedge funds and Europe’s attempts at Russia dialogue",
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "published": "Wed, 30 Dec 2026 12:16:46 +0000",
+      "description": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
       "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
-      "source_weight": 3
+      "source_weight": 2
     },
     {
-      "title": "Five simple ways to reset your finances in 2027",
-      "link": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:07:42 GMT",
-      "description": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "published": "Wed, 30 Dec 2026 10:18:27 +0000",
+      "description": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
       "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
-      "source_weight": 3
+      "source_weight": 2
     },
     {
-      "title": "Trump is ravaging the Cuban economy — and making it more reliant on the US",
-      "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:24 GMT",
-      "description": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+      "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+      "published": "Wed, 30 Dec 2026 18:29:29 +0000",
+      "description": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
       "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
-      "source_weight": 3
+      "source_weight": 2
     },
     {
-      "title": "Rubio and the political perils of Trump’s Cuba offensive",
-      "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:23 GMT",
-      "description": "The US secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028",
+      "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
+      "link": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
+      "published": "Wed, 30 Dec 2026 18:51:08 +0000",
+      "description": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
       "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
       "source_category": "global_media",
       "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Dog days for the pet health market",
-      "link": "https://www.ft.com/content/b45dadd4-3830-44a9-9be7-10f61fcddcd0?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:23 GMT",
-      "description": "Rising prices have curtailed demand and made the US industry a target for lawmakers and regulators",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "How software groups are gearing up for the AI era",
-      "link": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:23 GMT",
-      "description": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Northern Ireland’s fast-ageing population to further strain public finances",
-      "link": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-      "description": "Over-65s will outnumber children under 16 in the region by mid-2027, with implications for pensions and healthcare services",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Inside Ura, Miami’s $20,000 omakase club",
-      "link": "https://www.ft.com/content/4273f5ee-c59a-4f30-97b0-cd350a49bca1",
-      "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-      "description": "In an unlikely corner of the Magic City, chef Hidefumi Namba is recreating the rarefied world of Tokyo’s most exclusive sushi counters — for a five-figure membership fee",
-      "approx_traffic": "",
-      "source_id": "ft_world_rss",
-      "source_name": "Financial Times World",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
+      "source_weight": 2
     },
     {
       "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
@@ -1558,78 +1844,6 @@
       "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
       "published": "Tue, 29 Dec 2026 17:31:00 +0000",
       "description": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-      "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-      "published": "Tue, 29 Dec 2026 21:20:59 +0000",
-      "description": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
-      "link": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
-      "published": "Wed, 30 Dec 2026 03:20:30 +0000",
-      "description": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-      "published": "Tue, 29 Dec 2026 21:30:47 +0000",
-      "description": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-      "published": "Mon, 28 Dec 2026 18:52:58 +0000",
-      "description": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-      "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-      "published": "Tue, 29 Dec 2026 01:09:43 +0000",
-      "description": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-      "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-      "published": "Mon, 28 Dec 2026 18:18:04 +0000",
-      "description": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",
