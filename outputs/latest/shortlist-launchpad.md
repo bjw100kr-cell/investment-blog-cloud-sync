@@ -9,7 +9,7 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 - keyword `fomc` / publish `2026-12-31` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (5개), 거시 해설형 글로 전환 가치 높음
+- why_now: 공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음
 - sample_headlines:
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
@@ -23,40 +23,40 @@ shortlist 2개 글만 빠르게 검토하고 바로 다음 실행까지 이어�
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword fomc`
 - helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword fomc --apply`
 
-## 2. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
-
-- keyword `bitcoin` / publish `2027-01-01` / verdict `approve` / quality `pass`
-- ready_now: `True` / hero_image_selected: `True`
-- intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- sample_headlines:
-  - Bitcoin dev stands by Waystone compromise despite NSA warning
-  - Bitcoin briefly tops $51K as $350M in BTC shorts liquidated
-  - Fed officials float larger rate hikes as inflation progress stalls
-- recent_evidence:
-  - Cointelegraph | 2026-12-31T05:09:07+00:00 | Bitcoin dev stands by Waystone compromise despite NSA warning
-  - Cointelegraph | 2026-12-31T02:14:05+00:00 | Bitcoin briefly tops $51K as $350M in BTC shorts liquidated
-  - Investing.com Crypto News | 2026-12-30 22:57:28 | Bitcoin catches a break, climbs over 3% to snap a four-day losing streak
-- confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
-- next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
-- helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin`
-- helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply`
-
-## 3. 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
+## 2. 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 
 - keyword `us_index_flow` / publish `2027-01-02` / verdict `approve` / quality `pass`
 - ready_now: `True` / hero_image_selected: `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
-- why_now: 복수 소스 교차 확인 가능 (3개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
+- why_now: 검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능, 실제 급상승 검색어 반영 (stock market futures)
 - sample_headlines:
-  - Is the stock market open on New Year’s Eve and New Year’s Day?
-  - Stocks got cheaper in 2026 without falling. But don’t get too excited yet.
-  - US stocks slip after Fed minutes hint at further rate rises
+  - stock market futures
+  - Bitcoin battles for $50K as US stocks fall in last 2026 trading session
+  - Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters
 - recent_evidence:
-  - MarketWatch Breaking News | 2026-12-31T05:01:00+00:00 | Is the stock market open on New Year’s Eve and New Year’s Day?
-  - NYT Business | 2026-12-31T02:43:03+00:00 | A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang
-  - Financial Times World | 2026-12-30T21:14:13+00:00 | US stocks slip after Fed minutes hint at further rate rises
+  - MarketWatch Breaking News | 2026-12-31T18:16:00+00:00 | How the stock market has been transformed heading into 2027
+  - Reuters Markets via Google News RSS | 2026-12-31T17:38:19+00:00 | Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters
+  - Cointelegraph | 2026-12-31T17:32:01+00:00 | Bitcoin battles for $50K as US stocks fall in last 2026 trading session
 - confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords us_index_flow`
 - next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords us_index_flow`
 - helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword us_index_flow`
 - helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword us_index_flow --apply`
+
+## 3. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
+
+- keyword `bitcoin` / publish `2027-01-01` / verdict `approve` / quality `pass`
+- ready_now: `True` / hero_image_selected: `True`
+- intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
+- why_now: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- sample_headlines:
+  - Crypto’s New Year’s resolutions: What industry leaders want to see in 2027
+  - Bitcoin battles for $50K as US stocks fall in last 2026 trading session
+  - Here’s what happened in crypto today
+- recent_evidence:
+  - Cointelegraph | 2026-12-31T17:32:01+00:00 | Bitcoin battles for $50K as US stocks fall in last 2026 trading session
+  - Cointelegraph | 2026-12-31T10:25:50+00:00 | Bitcoin active addresses fall 11% in a week to lowest since 2019
+  - Cointelegraph | 2026-12-31T08:38:29+00:00 | Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+- confirm_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
+- next_command: `python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin`
+- helper_preview_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin`
+- helper_apply_command: `python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply`

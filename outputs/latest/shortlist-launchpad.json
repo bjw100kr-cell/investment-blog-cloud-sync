@@ -11,7 +11,7 @@
       "quality_status": "pass",
       "ready_now": true,
       "hero_image_selected": true,
-      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (5개), 거시 해설형 글로 전환 가치 높음",
+      "reason": "공식 소스 기반 확인 가능, 복수 소스 교차 확인 가능 (2개), 거시 해설형 글로 전환 가치 높음",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
         "Federal Reserve issues FOMC statement",
@@ -59,61 +59,6 @@
       "hard_blocking_checks": []
     },
     {
-      "keyword": "bitcoin",
-      "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
-      "publish_date": "2027-01-01",
-      "review_verdict": "approve",
-      "quality_status": "pass",
-      "ready_now": true,
-      "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (3개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
-      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
-      "sample_headlines": [
-        "Bitcoin dev stands by Waystone compromise despite NSA warning",
-        "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-        "Fed officials float larger rate hikes as inflation progress stalls"
-      ],
-      "recent_evidence": [
-        {
-          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-          "source_name": "Cointelegraph",
-          "published": "Thu, 31 Dec 2026 05:09:07 +0000",
-          "published_iso": "2026-12-31T05:09:07+00:00",
-          "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-          "source_name": "Cointelegraph",
-          "published": "Thu, 31 Dec 2026 02:14:05 +0000",
-          "published_iso": "2026-12-31T02:14:05+00:00",
-          "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source_type": "rss"
-        },
-        {
-          "title": "Bitcoin catches a break, climbs over 3% to snap a four-day losing streak",
-          "source_name": "Investing.com Crypto News",
-          "published": "2026-12-30 22:57:28",
-          "published_iso": "2026-12-30 22:57:28",
-          "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
-          "source_type": "rss"
-        }
-      ],
-      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/02-bitcoin.md",
-      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/02-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%ED%95%B5%EC%8B%AC-%ED%9D%90%EB%A6%84-%ED%95%B4%EC%84%A4.html",
-      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
-      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
-      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
-      "followup_commands": [
-        "python3 scripts/build_platform_publish_plan.py",
-        "python3 scripts/upload_blogger_drafts.py",
-        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
-      ],
-      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin",
-      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply",
-      "hard_blocking_checks": []
-    },
-    {
       "keyword": "us_index_flow",
       "title": "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유",
       "publish_date": "2027-01-02",
@@ -121,36 +66,36 @@
       "quality_status": "pass",
       "ready_now": true,
       "hero_image_selected": true,
-      "reason": "복수 소스 교차 확인 가능 (3개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
+      "reason": "검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능, 실제 급상승 검색어 반영 (stock market futures)",
       "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
       "sample_headlines": [
-        "Is the stock market open on New Year’s Eve and New Year’s Day?",
-        "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-        "US stocks slip after Fed minutes hint at further rate rises"
+        "stock market futures",
+        "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters"
       ],
       "recent_evidence": [
         {
-          "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+          "title": "How the stock market has been transformed heading into 2027",
           "source_name": "MarketWatch Breaking News",
-          "published": "Thu, 31 Dec 2026 05:01:00 GMT",
-          "published_iso": "2026-12-31T05:01:00+00:00",
-          "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+          "published": "Thu, 31 Dec 2026 18:16:00 GMT",
+          "published_iso": "2026-12-31T18:16:00+00:00",
+          "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
           "source_type": "rss"
         },
         {
-          "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-          "source_name": "NYT Business",
-          "published": "Thu, 31 Dec 2026 02:43:03 +0000",
-          "published_iso": "2026-12-31T02:43:03+00:00",
-          "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+          "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+          "source_name": "Reuters Markets via Google News RSS",
+          "published": "Thu, 31 Dec 2026 17:38:19 GMT",
+          "published_iso": "2026-12-31T17:38:19+00:00",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
           "source_type": "rss"
         },
         {
-          "title": "US stocks slip after Fed minutes hint at further rate rises",
-          "source_name": "Financial Times World",
-          "published": "Wed, 30 Dec 2026 21:14:13 GMT",
-          "published_iso": "2026-12-30T21:14:13+00:00",
-          "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+          "source_name": "Cointelegraph",
+          "published": "Thu, 31 Dec 2026 17:32:01 +0000",
+          "published_iso": "2026-12-31T17:32:01+00:00",
+          "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "source_type": "rss"
         }
       ],
@@ -166,6 +111,61 @@
       ],
       "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword us_index_flow",
       "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword us_index_flow --apply",
+      "hard_blocking_checks": []
+    },
+    {
+      "keyword": "bitcoin",
+      "title": "비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트",
+      "publish_date": "2027-01-01",
+      "review_verdict": "approve",
+      "quality_status": "pass",
+      "ready_now": true,
+      "hero_image_selected": true,
+      "reason": "복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)",
+      "intent": "당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자",
+      "sample_headlines": [
+        "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+        "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "Here’s what happened in crypto today"
+      ],
+      "recent_evidence": [
+        {
+          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+          "source_name": "Cointelegraph",
+          "published": "Thu, 31 Dec 2026 17:32:01 +0000",
+          "published_iso": "2026-12-31T17:32:01+00:00",
+          "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "source_name": "Cointelegraph",
+          "published": "Thu, 31 Dec 2026 10:25:50 +0000",
+          "published_iso": "2026-12-31T10:25:50+00:00",
+          "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        },
+        {
+          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+          "source_name": "Cointelegraph",
+          "published": "Thu, 31 Dec 2026 08:38:29 +0000",
+          "published_iso": "2026-12-31T08:38:29+00:00",
+          "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source_type": "rss"
+        }
+      ],
+      "draft_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/drafts/02-bitcoin.md",
+      "html_uri": "file:///home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/02-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%ED%95%B5%EC%8B%AC-%ED%9D%90%EB%A6%84-%ED%95%B4%EC%84%A4.html",
+      "confirm_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
+      "next_action": "사용자 최종 확인 후 Blogger draft 업로드",
+      "next_command": "python3 /home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/scripts/set_review_approvals.py --keywords bitcoin",
+      "followup_commands": [
+        "python3 scripts/build_platform_publish_plan.py",
+        "python3 scripts/upload_blogger_drafts.py",
+        "python3 scripts/prepare_first_cloud_run_verification.py --allow-approved-state"
+      ],
+      "helper_preview_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin",
+      "helper_apply_command": "python3 scripts/run_shortlist_keyword_flow.py --keyword bitcoin --apply",
       "hard_blocking_checks": []
     }
   ]

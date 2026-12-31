@@ -1,37 +1,27 @@
 {
-  "generated_at": "2026-12-31T05:49:37.785125+00:00",
+  "generated_at": "2026-12-31T19:44:16.306562+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 4,
+    "matched_keyword_count": 5,
     "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
     {
-      "keyword": "fomc",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 5400,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 42,
-      "source_count": 5,
-      "source_names": [
-        "Cointelegraph",
-        "Federal Reserve Monetary Policy Press",
-        "Financial Times World",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
+      "keyword": "us_index_flow",
+      "trend_count": 1,
+      "traffic_score_sum": 5000,
+      "max_approx_traffic": 5000,
+      "trend_queries": [
+        "stock market futures"
       ],
-      "sample_titles": [
-        "Federal Reserve issues FOMC statement",
-        "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
-      ]
+      "regions": [
+        "US"
+      ],
+      "demand_signal_score": 5200,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
     },
     {
       "keyword": "bitcoin",
@@ -40,45 +30,43 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3900,
+      "demand_signal_score": 4200,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 27,
-      "source_count": 3,
+      "source_snapshot_score": 30,
+      "source_count": 2,
       "source_names": [
-        "CNBC Top News",
         "Cointelegraph",
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Bitcoin dev stands by Waystone compromise despite NSA warning",
-        "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-        "Fed officials float larger rate hikes as inflation progress stalls"
+        "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+        "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "Here’s what happened in crypto today"
       ]
     },
     {
-      "keyword": "china",
+      "keyword": "fomc",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2700,
+      "demand_signal_score": 3400,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 15,
-      "source_count": 3,
+      "source_snapshot_score": 22,
+      "source_count": 2,
       "source_names": [
-        "CNBC Top News",
-        "Financial Times World",
-        "Investing.com Crypto News"
+        "Federal Reserve Monetary Policy Press",
+        "NYT Business"
       ],
       "sample_titles": [
-        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "This tiny Asian country is set to be the first to fly tourists in air taxis",
-        "China's factory activity contracts for a third straight month"
+        "Federal Reserve issues FOMC statement",
+        "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
       ]
     },
     {
@@ -88,22 +76,48 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2600,
+      "demand_signal_score": 3100,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 14,
-      "source_count": 4,
+      "source_snapshot_score": 19,
+      "source_count": 5,
       "source_names": [
         "Financial Times Home",
         "Financial Times World",
         "Financial Times YouTube",
+        "NYT Business",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Oil rises on fears of fresh Iran attack",
-        "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-        "Oil down 3% as US inventories rise, prices still up sharply for year - Reuters"
+        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+        "Oil prices seen easing in 2027 as supply set to grow - Reuters"
+      ]
+    },
+    {
+      "keyword": "china",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 2900,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 17,
+      "source_count": 4,
+      "source_names": [
+        "CNBC Top News",
+        "Financial Times World",
+        "Investing.com Crypto News",
+        "NYT Business"
+      ],
+      "sample_titles": [
+        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "This tiny Asian country is set to be the first to fly tourists in air taxis",
+        "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite"
       ]
     }
   ],

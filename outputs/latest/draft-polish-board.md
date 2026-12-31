@@ -39,8 +39,8 @@
 ## 3. 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 
 - keyword: `us_index_flow`
-- ready_now: `False`
-- quality_status: `review_before_publish`
+- ready_now: `True`
+- quality_status: `pass`
 - human_tone_score: `92`
 - voice_focus: 뉴스를 투자자 언어로 다시 번역해주는 해설 톤
 - warning: 숫자/뉴스의 의미를 풀어주는 해석 문장이 부족함
