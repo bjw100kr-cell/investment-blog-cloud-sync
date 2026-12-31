@@ -1,6 +1,6 @@
 # 투자 블로그 소스 스냅샷
 
-- 생성 시각: `2026-12-30T19:21:10.727226+00:00`
+- 생성 시각: `2026-12-31T05:49:37.785125+00:00`
 - 수집 성공 소스: `13`
 - 수집 아이템 수: `104`
 
@@ -94,51 +94,54 @@ If you are sure that the described cause is not responsible for this error and t
 
 ## 상위 키워드
 
-- `fomc`: score 45, source_count 6, sources CNBC Top News, Cointelegraph, Federal Reserve Monetary Policy Press, MarketWatch Breaking News, NYT Business, Reuters Markets via Google News RSS
-- `bitcoin`: score 33, source_count 5, sources CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, Investing.com Crypto News
-- `oil`: score 13, source_count 5, sources CNBC Top News, Financial Times Home, Financial Times World, Financial Times YouTube, NYT Business
-- `china`: score 9, source_count 2, sources Financial Times World, Investing.com Crypto News
+- `fomc`: score 42, source_count 5, sources Cointelegraph, Federal Reserve Monetary Policy Press, Financial Times World, NYT Business, Reuters Markets via Google News RSS
+- `bitcoin`: score 27, source_count 3, sources CNBC Top News, Cointelegraph, Investing.com Crypto News
+- `china`: score 15, source_count 3, sources CNBC Top News, Financial Times World, Investing.com Crypto News
+- `oil`: score 14, source_count 4, sources Financial Times Home, Financial Times World, Financial Times YouTube, Reuters Markets via Google News RSS
+- `dollar`: score 9, source_count 1, sources Reuters Markets via Google News RSS
+- `us_index_flow`: score 9, source_count 3, sources Financial Times World, MarketWatch Breaking News, NYT Business
+- `tariffs_trade`: score 8, source_count 3, sources Financial Times Home, Financial Times World, Financial Times YouTube
 - `ai_semiconductors`: score 7, source_count 2, sources Investing.com Crypto News, NYT Business
-- `us_big_tech`: score 6, source_count 2, sources CNBC Top News, Financial Times Home
-- `crypto_etf`: score 6, source_count 1, sources Investing.com Crypto News
-- `dollar`: score 6, source_count 1, sources Reuters Markets via Google News RSS
-- `treasury_yields`: score 5, source_count 2, sources Investing.com Crypto News, MarketWatch Breaking News
-- `us_index_flow`: score 5, source_count 2, sources Financial Times Home, NYT Business
+- `ethereum`: score 6, source_count 1, sources Cointelegraph
+- `crypto_etf`: score 6, source_count 2, sources Cointelegraph, Investing.com Crypto News
 
 ## 오늘의 글감 후보
 
-- `fomc`: score 45, headlines 13
+- `fomc`: score 42, headlines 12
   - Federal Reserve issues FOMC statement
   - Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
   - Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
-- `bitcoin`: score 33, headlines 11
-  - Ethereum researcher claims AI advance that could weaken crypto wallet security
-  - Why Coinbase may need a new clearinghouse for Bitcoin perpetuals
-  - Bitcoin price tests $49K as markets brace for Fed minutes
-- `oil`: score 13, headlines 5
-  - How Trump is wielding Venezuela's oil to push for regime change in Cuba
-  - Oil shocks, AI jitters and a crypto crash — 2026 in charts
+- `bitcoin`: score 27, headlines 9
+  - Bitcoin dev stands by Waystone compromise despite NSA warning
+  - Bitcoin briefly tops $51K as $350M in BTC shorts liquidated
+  - Fed officials float larger rate hikes as inflation progress stalls
+- `china`: score 15, headlines 5
+  - China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
+  - This tiny Asian country is set to be the first to fly tourists in air taxis
+  - China's factory activity contracts for a third straight month
+- `oil`: score 14, headlines 5
+  - Oil rises on fears of fresh Iran attack
+  - World shares stay down after hawkish Fed minutes, oil drops - Reuters
+  - Oil down 3% as US inventories rise, prices still up sharply for year - Reuters
+- `us_index_flow`: score 9, headlines 4
+  - Is the stock market open on New Year’s Eve and New Year’s Day?
+  - Stocks got cheaper in 2026 without falling. But don’t get too excited yet.
+  - US stocks slip after Fed minutes hint at further rate rises
+- `dollar`: score 9, headlines 3
+  - Stocks dip, dollar stands tall as AI worries loom over 2027 - Reuters
+  - Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters
+  - Dollar holds gains after Fed meeting minutes - Reuters
+- `tariffs_trade`: score 8, headlines 3
+  - Copper jumps after Trump imposes new tariff
   - Pipeline Politics: Canada's oil and Trump's trade war | FT Film
-- `china`: score 9, headlines 3
-  - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
-  - Law firm fired lawyer accused of targeting US diplomats for China
-  - China advanced options to assault Taiwan, says Pentagon
+  - Copper jumps after Trump imposes new tariff
 - `ai_semiconductors`: score 7, headlines 3
   - Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite
   - How Elon Musk Copied Anthropic’s A.I. and Got Caught
   - A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang
 - `crypto_etf`: score 6, headlines 2
-  - Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh
+  - Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn
   - Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh
-- `dollar`: score 6, headlines 2
-  - Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters
-  - Dollar gains before Fed meeting minutes - Reuters
-- `us_big_tech`: score 6, headlines 2
-  - Snap agrees to pay up to $500 million in settlement with state AGs over child social media use
-  - Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street
-- `cpi`: score 5, headlines 2
-  - Fed minutes to detail debate over inflation, longer-term economic changes - Reuters
-  - Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show
-- `treasury_yields`: score 5, headlines 2
-  - Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh
-  - The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.
+- `ethereum`: score 6, headlines 2
+  - NSA names cryptographic algorithms at risk from AI advances
+  - Ethereum researcher claims AI advance that could weaken crypto wallet security
