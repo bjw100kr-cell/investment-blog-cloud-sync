@@ -1,23 +1,8 @@
 # SEO 후속 글 Draft Packets
 
-- packet_count: `4`
+- packet_count: `3`
 
-## 1. 중국 경기부양 수혜주: 지금 투자자가 확인할 체크포인트 5가지
-
-- source_keyword: china
-- search_intent: `중국 경기부양 수혜주`를 검색한 독자가 시장 영향과 확인 지표를 빠르게 이해하려는 의도
-- monetization_goal: 새 검색 수요를 빠르게 받아내고 내부링크로 기존 핵심 글과 연결
-- voice_profile: 종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.
-- primary_internal_link: site-foundation/hub-global-sector.md
-- secondary_internal_links: site-foundation/about.md, site-foundation/editorial-policy.md, site-foundation/disclosure.md
-- outline:
-  - 이전 메인 글에서 이어지는 핵심 질문
-  - 이번에 추가로 확인된 내용
-  - 개인 투자자가 체크할 숫자와 일정
-  - 강세/약세 시나리오 나눠 보기
-  - 다음 후속 글 연결
-
-## 2. 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기
+## 1. 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기
 
 - source_keyword: tariffs_trade
 - search_intent: 섹터 뉴스는 봤지만 실제 어떤 기업을 같이 봐야 하는지 알고 싶은 독자
@@ -32,7 +17,7 @@
   - 거시 변수와 같이 봐야 할 것
   - 다음 체크포인트
 
-## 3. 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나
+## 2. 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나
 
 - source_keyword: tariffs_trade
 - search_intent: 테마가 실제 공급망과 실적에 어떻게 연결되는지 알고 싶은 독자
@@ -47,7 +32,7 @@
   - 강세/약세 시나리오 나눠 보기
   - 다음 후속 글 연결
 
-## 4. 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리
+## 3. 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리
 
 - source_keyword: tariffs_trade
 - search_intent: 개별 종목보다 묶음으로 섹터를 이해하고 싶은 독자

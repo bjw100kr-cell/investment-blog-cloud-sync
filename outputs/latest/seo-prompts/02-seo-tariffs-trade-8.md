@@ -85,14 +85,14 @@
 
 ```json
 {
-  "keyword": "seo_china_11",
-  "source_keyword": "china",
-  "recommended_title": "중국 경기부양 수혜주: 지금 투자자가 확인할 체크포인트 5가지",
+  "keyword": "seo_tariffs_trade_8",
+  "source_keyword": "tariffs_trade",
+  "recommended_title": "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나",
   "alternate_titles": [
-    "중국 경기부양 수혜주: 지금 투자자가 확인할 체크포인트 5가지: 초보 투자자 기준으로 다시 보기",
-    "중국 경기부양 수혜주: 지금 투자자가 확인할 체크포인트 5가지: 지금 읽어야 하는 이유"
+    "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나: 초보 투자자 기준으로 다시 보기",
+    "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나: 지금 읽어야 하는 이유"
   ],
-  "summary_angle": "중국 경기부양 수혜주에서 이어지는 후속 글로, `중국 경기부양 수혜주`를 검색한 독자가 시장 영향과 확인 지표를 빠르게 이해하려는 의도",
+  "summary_angle": "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기에서 이어지는 후속 글로, 테마가 실제 공급망과 실적에 어떻게 연결되는지 알고 싶은 독자",
   "outline": [
     "이전 메인 글에서 이어지는 핵심 질문",
     "이번에 추가로 확인된 내용",
@@ -101,11 +101,11 @@
     "다음 후속 글 연결"
   ],
   "reference_takeaways": [
-    "메인 연결 글: 중국 경기부양 수혜주",
-    "검색 의도: `중국 경기부양 수혜주`를 검색한 독자가 시장 영향과 확인 지표를 빠르게 이해하려는 의도",
-    "수익화 목표: 새 검색 수요를 빠르게 받아내고 내부링크로 기존 핵심 글과 연결",
-    "검색어 후보: 중국 경기부양 수혜주, 중국 증시 영향, 위안화 환율 시장 영향, 중국 부동산 리스크",
-    "수요 신뢰도: medium_low - Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다."
+    "메인 연결 글: 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기",
+    "검색 의도: 테마가 실제 공급망과 실적에 어떻게 연결되는지 알고 싶은 독자",
+    "수익화 목표: 체류시간과 페이지뷰 확대",
+    "검색어 후보: 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나",
+    "수요 신뢰도: existing_publish_queue - 기존 메인 발행 큐에서 파생된 SEO 후속 글입니다."
   ],
   "fact_checks": [
     "대표 기업명과 티커 재확인",
@@ -116,12 +116,12 @@
   "cta": "대표 종목, 실적 일정, 공급망 글까지 이어서 보면 섹터 흐름이 더 잘 보입니다.",
   "source_names": [
     "CNBC Top News",
-    "Financial Times World",
-    "Investing.com Crypto News",
+    "Financial Times Home",
+    "Financial Times YouTube",
     "NYT Business"
   ],
   "reference_headlines": [
-    "중국 경기부양 수혜주: 지금 투자자가 확인할 체크포인트 5가지"
+    "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
   "human_touch_requirements": [
@@ -184,18 +184,18 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 106.57,
-    "search_score": 106.57,
+    "total_score": 111.5,
+    "search_score": 111.5,
     "timeliness_score": 0,
     "explanatory_score": 0,
     "monetization_score": 0,
     "risk_score": 0
   },
   "internal_link_plan": {
-    "primary": "site-foundation/hub-global-sector.md",
+    "primary": "/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/04-관세와-무역-갈등이-증시에-미치는-영향-환율과-공급망까지-보기.html",
     "secondary": [
+      "site-foundation/hub-global-sector.md",
       "site-foundation/about.md",
-      "site-foundation/editorial-policy.md",
       "site-foundation/disclosure.md"
     ]
   },
@@ -203,17 +203,14 @@
     "투자",
     "경제",
     "시장해설",
-    "중국 경기부양 수혜주"
+    "관세",
+    "무역",
+    "세계흐름"
   ],
-  "search_intent": "`중국 경기부양 수혜주`를 검색한 독자가 시장 영향과 확인 지표를 빠르게 이해하려는 의도",
-  "monetization_goal": "새 검색 수요를 빠르게 받아내고 내부링크로 기존 핵심 글과 연결",
-  "reader_search_queries": [
-    "중국 경기부양 수혜주",
-    "중국 증시 영향",
-    "위안화 환율 시장 영향",
-    "중국 부동산 리스크"
-  ],
-  "demand_confidence": "medium_low",
-  "demand_confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다."
+  "search_intent": "테마가 실제 공급망과 실적에 어떻게 연결되는지 알고 싶은 독자",
+  "monetization_goal": "체류시간과 페이지뷰 확대",
+  "reader_search_queries": [],
+  "demand_confidence": "existing_publish_queue",
+  "demand_confidence_note": "기존 메인 발행 큐에서 파생된 SEO 후속 글입니다."
 }
 ```

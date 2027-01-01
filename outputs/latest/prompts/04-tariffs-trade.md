@@ -91,7 +91,7 @@
     "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기: 지금 시장이 반응하는 이유",
     "관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기"
   ],
-  "summary_angle": "복수 소스 교차 확인 가능 (5개), 섹터/세계 흐름 연결 해설 가능",
+  "summary_angle": "복수 소스 교차 확인 가능 (4개), 섹터/세계 흐름 연결 해설 가능",
   "outline": [
     "왜 지금 이 이슈가 중요한가",
     "실제로 발표되거나 벌어진 일",
@@ -110,16 +110,15 @@
   "source_names": [
     "CNBC Top News",
     "Financial Times Home",
-    "Financial Times World",
     "Financial Times YouTube",
     "NYT Business"
   ],
   "reference_headlines": [
+    "Trump hikes Canada auto tariffs to 35%",
     "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-    "Copper surges after Trump imposes new tariff",
+    "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
     "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
-    "Canada faces looming Trump tariff deadline",
-    "Copper surges after Trump imposes new tariff"
+    "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War"
   ],
   "voice_profile": "뉴스 브리핑보다 가까운 설명형 톤. 거시 이슈를 친구에게 풀어주듯 쓰되 숫자와 출처는 정확하게.",
   "human_touch_requirements": [
@@ -183,8 +182,8 @@
   },
   "score_breakdown": {
     "total_score": 80.0,
-    "search_score": 18,
-    "timeliness_score": 21,
+    "search_score": 19,
+    "timeliness_score": 20,
     "explanatory_score": 19,
     "monetization_score": 15,
     "risk_score": 7

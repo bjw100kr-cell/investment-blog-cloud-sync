@@ -91,7 +91,7 @@
     "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
     "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유"
   ],
-  "summary_angle": "검색 트렌드 반응 존재, 복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능, 실제 급상승 검색어 반영 (stock market futures)",
+  "summary_angle": "복수 소스 교차 확인 가능 (3개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
   "outline": [
     "지금 이 섹터가 왜 움직이는가",
     "핵심 뉴스와 시장 반응",
@@ -109,16 +109,14 @@
   "cta": "반도체와 AI 섹터 흐름이 이어질지 궁금하다면 다음 실적/섹터 글도 참고해 보세요.",
   "source_names": [
     "Cointelegraph",
-    "Google Trends US",
-    "MarketWatch Breaking News",
     "NYT Business",
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
-    "stock market futures",
     "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+    "S&P 500 advances for 2026 despite losses in final four months - Reuters",
+    "US stocks stumble to end 2026, down for fourth straight day - Reuters",
     "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-    "How the stock market has been transformed heading into 2027",
     "Stock Investors Survived 2026, but Few of Their Early Assumptions Did"
   ],
   "voice_profile": "종목 추천글처럼 보이지 않게, 산업 흐름을 이해시키는 애널리스트형 친근 톤.",
@@ -182,10 +180,10 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 92.0,
-    "search_score": 30,
-    "timeliness_score": 21,
-    "explanatory_score": 20,
+    "total_score": 75.0,
+    "search_score": 17,
+    "timeliness_score": 18,
+    "explanatory_score": 19,
     "monetization_score": 15,
     "risk_score": 6
   },

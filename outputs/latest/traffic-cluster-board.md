@@ -2,13 +2,13 @@
 
 메인 글과 후속 글을 묶어 페이지뷰, 내부링크 순환, 재방문을 같이 키우기 위한 운영 보드입니다.
 - board_goal: 메인 글 1개로 끝내지 않고 후속 글과 내부링크로 페이지뷰와 재방문을 늘리는 일일 트래픽 클러스터 우선순위 보드
-- cluster_count: `5`
+- cluster_count: `4`
 
 ## 1. 거시 이벤트 해설 클러스터
 
 - source_keyword: `fomc`
 - revenue_priority_rank: `2`
-- cluster_priority_score: `133.0`
+- cluster_priority_score: `128.0`
 - main_title: `FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지`
 - main_quality_status: `pass`
 - main_ready_to_upload: `True`
@@ -42,31 +42,27 @@
 
 - source_keyword: `tariffs_trade`
 - revenue_priority_rank: `99`
-- cluster_priority_score: `417.5`
+- cluster_priority_score: `449.5`
 - main_title: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기`
-- main_quality_status: `review_before_publish`
-- main_ready_to_upload: `False`
+- main_quality_status: `pass`
+- main_ready_to_upload: `True`
 - followup_count: `3`
 - ready_followup_count: `3`
 - revenue_objective: 페이지뷰와 체류시간 균형 확보
 - cta_focus: 실적·공급망·대표 종목 글로 연결
 - capture_route: `search_entry_to_internal_links`
 - route_description: 검색형 진입 글에서 정의와 기준점을 설명한 뒤 관련 허브 글로 내부링크를 넘깁니다.
-- next_action: 사용자 검토 후 승인 대기
-- blocker: main_quality=review_before_publish
-- blocker: follow_up_posts_present
-- blocker: canonical_url_present
-- blocker: newsletter_ready
+- next_action: 메인 글 승인 후 후속 SEO 글 내부링크 흐름 준비
 - main_html_path: `/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/04-관세와-무역-갈등이-증시에-미치는-영향-환율과-공급망까지-보기.html`
-- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기` / `seo_tariffs_trade_12` / priority `106.5` / 섹터형 검색 유입 누적
-- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나` / `seo_tariffs_trade_13` / priority `103.5` / 체류시간과 페이지뷰 확대
-- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리` / `seo_tariffs_trade_14` / priority `100.5` / 광고 노출과 장기 검색 유입 확보
+- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기` / `seo_tariffs_trade_6` / priority `114.5` / 섹터형 검색 유입 누적
+- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나` / `seo_tariffs_trade_8` / priority `111.5` / 체류시간과 페이지뷰 확대
+- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리` / `seo_tariffs_trade_10` / priority `108.5` / 광고 노출과 장기 검색 유입 확보
 
 ## 4. us_index_flow 클러스터
 
 - source_keyword: `us_index_flow`
 - revenue_priority_rank: `99`
-- cluster_priority_score: `127.0`
+- cluster_priority_score: `102.0`
 - main_title: `미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유`
 - main_quality_status: `pass`
 - main_ready_to_upload: `True`
@@ -78,21 +74,3 @@
 - route_description: 검색형 진입 글에서 정의와 기준점을 설명한 뒤 관련 허브 글로 내부링크를 넘깁니다.
 - next_action: 메인 글 승인 후 후속 SEO 글 내부링크 흐름 준비
 - main_html_path: `/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/03-미국-증시-지수-흐름-해설.html`
-
-## 5. china 클러스터
-
-- source_keyword: `china`
-- revenue_priority_rank: `99`
-- cluster_priority_score: `106.6`
-- main_title: ``
-- main_quality_status: `unknown`
-- main_ready_to_upload: `False`
-- followup_count: `1`
-- ready_followup_count: `1`
-- revenue_objective: 
-- cta_focus: 
-- capture_route: ``
-- route_description: 
-- next_action: 사용자 검토 후 승인 대기
-- blocker: main_quality=unknown
-- followup: `중국 경기부양 수혜주: 지금 투자자가 확인할 체크포인트 5가지` / `seo_china_11` / priority `106.57` / 새 검색 수요를 빠르게 받아내고 내부링크로 기존 핵심 글과 연결

@@ -18,7 +18,7 @@
 - current_title: FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
 - recommended_title: FOMC 이후 시장 체크포인트 3가지: 금리, 달러, 위험자산
 - recommended_angle: `macro-link`
-- demand_signal_score: `3400`
+- demand_signal_score: `3200`
 - public_url: https://gimu-economy-insight.blogspot.com/2026/06/fomc.html
 
 ### Variants
@@ -62,20 +62,20 @@
 - current_title: 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 - recommended_title: 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 - recommended_angle: `macro-link`
-- demand_signal_score: `5200`
+- demand_signal_score: `0`
 - public_url: https://gimu-economy-insight.blogspot.com/2026/06/blog-post_30.html
 
 ### Variants
 
-- `us_index_flow-v1` score `85` angle `macro-link`: 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
+- `us_index_flow-v1` score `77` angle `macro-link`: 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
   - why: 뉴스를 이미 본 독자가 시장 반응의 이유를 확인하려는 검색 의도에 맞습니다.
-- `us_index_flow-v4` score `85` angle `macro-link`: 미국 증시 지수 흐름 체크포인트: 금리, 실적, 섹터 폭을 같이 봐야 하는 이유
+- `us_index_flow-v4` score `77` angle `macro-link`: 미국 증시 지수 흐름 체크포인트: 금리, 실적, 섹터 폭을 같이 봐야 하는 이유
   - why: 독자가 글에서 얻을 정보를 제목에서 바로 알 수 있습니다.
-- `us_index_flow-v2` score `85` angle `macro-link`: 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
+- `us_index_flow-v2` score `77` angle `macro-link`: 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유
   - why: 뉴스를 이미 본 독자가 시장 반응의 이유를 확인하려는 검색 의도에 맞습니다.
-- `us_index_flow-v3` score `73` angle `stock-market`: 미국 증시 지수 흐름, 나스닥과 빅테크가 같이 움직이는 이유
+- `us_index_flow-v3` score `65` angle `stock-market`: 미국 증시 지수 흐름, 나스닥과 빅테크가 같이 움직이는 이유
   - why: 뉴스를 이미 본 독자가 시장 반응의 이유를 확인하려는 검색 의도에 맞습니다.
-- `us_index_flow-v5` score `66` angle `checklist`: 미국 증시 지수 흐름이 내 주식 계좌에 주는 신호 3가지
+- `us_index_flow-v5` score `58` angle `checklist`: 미국 증시 지수 흐름이 내 주식 계좌에 주는 신호 3가지
   - why: 독자가 글에서 얻을 정보를 제목에서 바로 알 수 있습니다.
 
 ## 4. tariffs_trade
@@ -84,7 +84,7 @@
 - current_title: 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기
 - recommended_title: 관세와 무역 갈등이 증시에 미치는 영향, 환율과 원자재까지 같이 봐야 하는 이유
 - recommended_angle: `macro-link`
-- demand_signal_score: `0`
+- demand_signal_score: `2700`
 - public_url: `missing`
 
 ### Variants
