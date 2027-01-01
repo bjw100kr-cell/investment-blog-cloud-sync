@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T06:11:35.375454+00:00",
+  "generated_at": "2027-01-01T19:43:11.118463+00:00",
   "summary": {
     "trend_item_count": 16,
     "matched_keyword_count": 4,
-    "unmatched_market_trend_count": 0,
+    "unmatched_market_trend_count": 1,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
@@ -14,20 +14,20 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4200,
+      "demand_signal_score": 4500,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 30,
+      "source_snapshot_score": 33,
       "source_count": 2,
       "source_names": [
         "Cointelegraph",
         "Investing.com Crypto News"
       ],
       "sample_titles": [
-        "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-        "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-        "Here’s what happened in crypto today"
+        "Where crypto’s biggest predictions went wrong in 2026",
+        "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
       ]
     },
     {
@@ -37,19 +37,46 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3200,
+      "demand_signal_score": 3800,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 20,
-      "source_count": 1,
+      "source_snapshot_score": 26,
+      "source_count": 2,
       "source_names": [
-        "Federal Reserve Monetary Policy Press"
+        "Federal Reserve Monetary Policy Press",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Federal Reserve issues FOMC statement",
         "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
         "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
+      ]
+    },
+    {
+      "keyword": "us_index_flow",
+      "trend_count": 0,
+      "traffic_score_sum": 0,
+      "max_approx_traffic": 0,
+      "trend_queries": [],
+      "regions": [],
+      "demand_signal_score": 3000,
+      "fallback_source": "source_snapshot_rank",
+      "confidence": "medium_low",
+      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
+      "source_snapshot_score": 18,
+      "source_count": 5,
+      "source_names": [
+        "CNBC Top News",
+        "Cointelegraph",
+        "Financial Times Home",
+        "Financial Times World",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+        "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes"
       ]
     },
     {
@@ -59,50 +86,33 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3100,
+      "demand_signal_score": 2200,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 19,
-      "source_count": 6,
+      "source_snapshot_score": 10,
+      "source_count": 3,
       "source_names": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "Financial Times World",
         "Financial Times YouTube",
-        "NYT Business"
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-        "Trump says ‘nothing imminent’ on Iran"
-      ]
-    },
-    {
-      "keyword": "tariffs_trade",
-      "trend_count": 0,
-      "traffic_score_sum": 0,
-      "max_approx_traffic": 0,
-      "trend_queries": [],
-      "regions": [],
-      "demand_signal_score": 2700,
-      "fallback_source": "source_snapshot_rank",
-      "confidence": "medium_low",
-      "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 15,
-      "source_count": 4,
-      "source_names": [
-        "CNBC Top News",
-        "Financial Times Home",
-        "Financial Times YouTube",
-        "NYT Business"
-      ],
-      "sample_titles": [
-        "Trump hikes Canada auto tariffs to 35%",
-        "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-        "Trump to hit Canadian cars with 35% tariff in escalation of trade war"
+        "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+        "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
       ]
     }
   ],
-  "unmatched_market_trends": []
+  "unmatched_market_trends": [
+    {
+      "query": "jeff bezos ai workweek predictions",
+      "region": "US",
+      "approx_traffic": "1000+",
+      "traffic_score": 1000,
+      "market_relevance_score": 1,
+      "brand_identity_match": true,
+      "note": "시장/투자 관련 가능성이 있지만 현재 키워드 묶음에 직접 매핑되지 않음"
+    }
+  ]
 }

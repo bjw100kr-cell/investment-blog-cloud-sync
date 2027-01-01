@@ -68,7 +68,7 @@
 
 ## 출처 체크
 
-- 주요 참고 소스: CNBC Top News, Financial Times Home, Financial Times YouTube, NYT Business
+- 주요 참고 소스: CNBC Top News, Financial Times YouTube, NYT Business
 - 발행 전 재확인: 관세/무역 조치 공식 문서나 발표문 확인
 - 발행 전 재확인: 시장 영향은 조건형 문장으로 서술
 - 발행 전 재확인: 정치적 해석 과잉 여부 점검

@@ -122,7 +122,7 @@
 
 ## 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기
 
-- keyword: `seo_tariffs_trade_6`
+- keyword: `seo_tariffs_trade_11`
 - source_group: `seo`
 - status: `pass`
 - html_path: `/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/seo-publish-ready/01-관세와-무역-갈등이-증시에-미치는-영향-환율과-공급망까지-보기-관련-대표-종목-한눈에-보기.html`
@@ -148,7 +148,7 @@
 
 ## 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나
 
-- keyword: `seo_tariffs_trade_8`
+- keyword: `seo_tariffs_trade_12`
 - source_group: `seo`
 - status: `pass`
 - html_path: `/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/seo-publish-ready/02-관세와-무역-갈등이-증시에-미치는-영향-환율과-공급망까지-보기-공급망-정리-누가-수혜를-보나.html`
@@ -174,7 +174,7 @@
 
 ## 관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리
 
-- keyword: `seo_tariffs_trade_10`
+- keyword: `seo_tariffs_trade_13`
 - source_group: `seo`
 - status: `pass`
 - html_path: `/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/seo-publish-ready/03-관세와-무역-갈등이-증시에-미치는-영향-환율과-공급망까지-보기-etf-지수-대표-기업-정리.html`

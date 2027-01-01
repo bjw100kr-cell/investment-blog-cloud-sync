@@ -2,7 +2,7 @@
 
 - status: `ready_for_draft_test`
 - missing_credentials_count: `0`
-- manifest_candidate_count: `8`
+- manifest_candidate_count: `7`
 - max_posts_per_run: `3`
 
 ## Missing Credentials

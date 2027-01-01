@@ -8,7 +8,7 @@
 
 - source_keyword: `fomc`
 - revenue_priority_rank: `2`
-- cluster_priority_score: `128.0`
+- cluster_priority_score: `135.0`
 - main_title: `FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지`
 - main_quality_status: `pass`
 - main_ready_to_upload: `True`
@@ -25,7 +25,7 @@
 
 - source_keyword: `bitcoin`
 - revenue_priority_rank: `3`
-- cluster_priority_score: `119.0`
+- cluster_priority_score: `117.0`
 - main_title: `비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트`
 - main_quality_status: `pass`
 - main_ready_to_upload: `True`
@@ -42,7 +42,7 @@
 
 - source_keyword: `tariffs_trade`
 - revenue_priority_rank: `99`
-- cluster_priority_score: `449.5`
+- cluster_priority_score: `353.5`
 - main_title: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기`
 - main_quality_status: `pass`
 - main_ready_to_upload: `True`
@@ -54,15 +54,15 @@
 - route_description: 검색형 진입 글에서 정의와 기준점을 설명한 뒤 관련 허브 글로 내부링크를 넘깁니다.
 - next_action: 메인 글 승인 후 후속 SEO 글 내부링크 흐름 준비
 - main_html_path: `/home/runner/work/investment-blog-cloud-sync/investment-blog-cloud-sync/outputs/latest/publish-ready/04-관세와-무역-갈등이-증시에-미치는-영향-환율과-공급망까지-보기.html`
-- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기` / `seo_tariffs_trade_6` / priority `114.5` / 섹터형 검색 유입 누적
-- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나` / `seo_tariffs_trade_8` / priority `111.5` / 체류시간과 페이지뷰 확대
-- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리` / `seo_tariffs_trade_10` / priority `108.5` / 광고 노출과 장기 검색 유입 확보
+- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 관련 대표 종목 한눈에 보기` / `seo_tariffs_trade_11` / priority `90.5` / 섹터형 검색 유입 누적
+- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 공급망 정리: 누가 수혜를 보나` / `seo_tariffs_trade_12` / priority `87.5` / 체류시간과 페이지뷰 확대
+- followup: `관세와 무역 갈등이 증시에 미치는 영향: 환율과 공급망까지 보기 ETF·지수·대표 기업 정리` / `seo_tariffs_trade_13` / priority `84.5` / 광고 노출과 장기 검색 유입 확보
 
 ## 4. us_index_flow 클러스터
 
 - source_keyword: `us_index_flow`
 - revenue_priority_rank: `99`
-- cluster_priority_score: `102.0`
+- cluster_priority_score: `117.0`
 - main_title: `미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유`
 - main_quality_status: `pass`
 - main_ready_to_upload: `True`
