@@ -13,7 +13,7 @@
 
 - keyword: `fomc`
 - brand_lane: `macro` (거시경제)
-- publish_date: `2027-01-01`
+- publish_date: `2027-01-02`
 - priority_score: `135.0`
 - review_verdict: `approve`
 - freshness_status: `fresh`
@@ -31,8 +31,8 @@
 
 - keyword: `bitcoin`
 - brand_lane: `crypto` (코인)
-- publish_date: `2027-01-02`
-- priority_score: `117.0`
+- publish_date: `2027-01-03`
+- priority_score: `127.0`
 - review_verdict: `approve`
 - freshness_status: `fresh`
 - quality_status: `pass`
@@ -49,8 +49,8 @@
 
 - keyword: `us_index_flow`
 - brand_lane: `us-stocks` (미국주식)
-- publish_date: `2027-01-03`
-- priority_score: `117.0`
+- publish_date: `2027-01-04`
+- priority_score: `114.0`
 - review_verdict: `approve`
 - freshness_status: `fresh`
 - quality_status: `pass`

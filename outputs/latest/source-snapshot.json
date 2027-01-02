@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:43:11.118463+00:00",
+  "generated_at": "2027-01-02T05:39:43.301968+00:00",
   "summary": {
     "ok_sources": 13,
     "item_count": 104
@@ -153,11 +153,13 @@
   "ranked_keywords": [
     {
       "keyword": "bitcoin",
-      "score": 33,
-      "source_count": 2,
+      "score": 38,
+      "source_count": 4,
       "sources": [
         "Cointelegraph",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "MarketWatch Breaking News",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Where crypto’s biggest predictions went wrong in 2026",
@@ -185,13 +187,12 @@
     },
     {
       "keyword": "us_index_flow",
-      "score": 18,
-      "source_count": 5,
+      "score": 15,
+      "source_count": 4,
       "sources": [
         "CNBC Top News",
         "Cointelegraph",
         "Financial Times Home",
-        "Financial Times World",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
@@ -203,33 +204,48 @@
       ]
     },
     {
-      "keyword": "oil",
-      "score": 10,
+      "keyword": "china",
+      "score": 12,
       "source_count": 3,
       "sources": [
-        "Financial Times YouTube",
-        "NYT Business",
-        "Reuters Markets via Google News RSS"
-      ],
-      "sample_titles": [
-        "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-        "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
-        "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll"
-      ]
-    },
-    {
-      "keyword": "china",
-      "score": 9,
-      "source_count": 2,
-      "sources": [
         "CNBC Top News",
-        "Financial Times World"
+        "Financial Times Home",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "China calls on AI developers to ‘control extreme risks’"
+        "Western brands confront new reality in China",
+        "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters"
+      ]
+    },
+    {
+      "keyword": "oil",
+      "score": 12,
+      "source_count": 4,
+      "sources": [
+        "Financial Times YouTube",
+        "MarketWatch Breaking News",
+        "NYT Business",
+        "Reuters Markets via Google News RSS"
+      ],
+      "sample_titles": [
+        "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+        "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+        "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
+        "Iran has upended oil markets for months with attacks on ships."
+      ]
+    },
+    {
+      "keyword": "treasury_yields",
+      "score": 7,
+      "source_count": 1,
+      "sources": [
+        "Google Trends KR"
+      ],
+      "sample_titles": [
+        "국채"
       ]
     },
     {
@@ -294,13 +310,24 @@
       "sample_titles": [
         "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh"
       ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 3,
+      "source_count": 1,
+      "sources": [
+        "Financial Times World"
+      ],
+      "sample_titles": [
+        "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war"
+      ]
     }
   ],
   "topic_candidates": [
     {
       "keyword": "bitcoin",
-      "score": 33,
-      "headline_count": 11,
+      "score": 38,
+      "headline_count": 13,
       "sample_titles": [
         "Where crypto’s biggest predictions went wrong in 2026",
         "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
@@ -319,8 +346,8 @@
     },
     {
       "keyword": "us_index_flow",
-      "score": 18,
-      "headline_count": 6,
+      "score": 15,
+      "headline_count": 5,
       "sample_titles": [
         "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
         "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -329,22 +356,22 @@
     },
     {
       "keyword": "oil",
-      "score": 10,
-      "headline_count": 4,
+      "score": 12,
+      "headline_count": 5,
       "sample_titles": [
+        "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
         "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-        "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
+        "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
       ]
     },
     {
       "keyword": "china",
-      "score": 9,
-      "headline_count": 3,
+      "score": 12,
+      "headline_count": 4,
       "sample_titles": [
         "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "China calls on AI developers to ‘control extreme risks’"
+        "Western brands confront new reality in China"
       ]
     },
     {
@@ -355,6 +382,14 @@
         "Trump hikes Canada auto tariffs to 35%",
         "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
         "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War"
+      ]
+    },
+    {
+      "keyword": "treasury_yields",
+      "score": 7,
+      "headline_count": 1,
+      "sample_titles": [
+        "국채"
       ]
     },
     {
@@ -390,38 +425,22 @@
       "sample_titles": [
         "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh"
       ]
+    },
+    {
+      "keyword": "dollar",
+      "score": 3,
+      "headline_count": 1,
+      "sample_titles": [
+        "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war"
+      ]
     }
   ],
   "naver_datalab": null,
   "items": [
     {
-      "title": "엄지성",
+      "title": "한화솔루션",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "al-nassr vs al-hilal",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "종합병원",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_kr",
@@ -431,33 +450,9 @@
       "source_weight": 5
     },
     {
-      "title": "롯데하이마트",
+      "title": "청년",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "알나스르 대 알힐랄",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 08:00:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_kr",
-      "source_name": "Google Trends KR",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "배준호",
-      "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 07:30:00 -0800",
+      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_kr",
@@ -467,11 +462,11 @@
       "source_weight": 5
     },
     {
-      "title": "브리스틀 시티 대 웨스트 햄",
+      "title": "최정훈",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
       "description": "",
-      "approx_traffic": "500+",
+      "approx_traffic": "10000+",
       "source_id": "google_trends_kr",
       "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
@@ -479,9 +474,33 @@
       "source_weight": 5
     },
     {
-      "title": "네옴 sc 대 알아흘리 사우디",
+      "title": "정전",
       "link": "https://trends.google.com/trending/rss?geo=KR",
-      "published": "Fri, 1 Jan 2027 06:20:00 -0800",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "description": "",
+      "approx_traffic": "100+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "moab",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
+      "description": "",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "국채",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
       "description": "",
       "approx_traffic": "200+",
       "source_id": "google_trends_kr",
@@ -491,81 +510,33 @@
       "source_weight": 5
     },
     {
-      "title": "tornado warning near me",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
-      "description": "",
-      "approx_traffic": "5000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "james garner",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
-      "description": "",
-      "approx_traffic": "1000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "bruins vs blackhawks",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:10:00 -0800",
+      "title": "불",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
       "description": "",
       "approx_traffic": "2000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "the pitt season 3",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:10:00 -0800",
+      "title": "자산",
+      "link": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "Fri, 1 Jan 2027 18:10:00 -0800",
       "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
+      "approx_traffic": "5000+",
+      "source_id": "google_trends_kr",
+      "source_name": "Google Trends KR",
       "source_category": "keyword_trends",
       "source_type": "rss",
       "source_weight": 5
     },
     {
-      "title": "ncaa scores",
+      "title": "chris evans",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:10:00 -0800",
-      "description": "",
-      "approx_traffic": "500+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "iowa vs mi state",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:00:00 -0800",
-      "description": "",
-      "approx_traffic": "2000+",
-      "source_id": "google_trends_us",
-      "source_name": "Google Trends US",
-      "source_category": "keyword_trends",
-      "source_type": "rss",
-      "source_weight": 5
-    },
-    {
-      "title": "jeff bezos ai workweek predictions",
-      "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 11:00:00 -0800",
+      "published": "Fri, 1 Jan 2027 21:20:00 -0800",
       "description": "",
       "approx_traffic": "1000+",
       "source_id": "google_trends_us",
@@ -575,11 +546,83 @@
       "source_weight": 5
     },
     {
-      "title": "leeds vs everton",
+      "title": "fundraiser",
       "link": "https://trends.google.com/trending/rss?geo=US",
-      "published": "Fri, 1 Jan 2027 10:50:00 -0800",
+      "published": "Fri, 1 Jan 2027 21:10:00 -0800",
       "description": "",
-      "approx_traffic": "5000+",
+      "approx_traffic": "1000+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "heath ledger",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 1 Jan 2027 21:10:00 -0800",
+      "description": "",
+      "approx_traffic": "500+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "phoenix weather",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 1 Jan 2027 21:10:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "holger rune",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 1 Jan 2027 21:00:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "jumanji cast",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 1 Jan 2027 21:00:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "derrick white",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 1 Jan 2027 21:00:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
+      "source_id": "google_trends_us",
+      "source_name": "Google Trends US",
+      "source_category": "keyword_trends",
+      "source_type": "rss",
+      "source_weight": 5
+    },
+    {
+      "title": "jimmy fallon",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Fri, 1 Jan 2027 20:50:00 -0800",
+      "description": "",
+      "approx_traffic": "200+",
       "source_id": "google_trends_us",
       "source_name": "Google Trends US",
       "source_category": "keyword_trends",
@@ -779,10 +822,10 @@
       "source_weight": 3
     },
     {
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "published": "Fri, 01 Jan 2027 17:22:10 GMT",
-      "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published": "Sat, 02 Jan 2027 01:47:44 GMT",
+      "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -791,10 +834,10 @@
       "source_weight": 3
     },
     {
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "published": "Thu, 31 Dec 2026 23:22:08 GMT",
-      "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "published": "Fri, 01 Jan 2027 17:22:10 GMT",
+      "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -815,10 +858,10 @@
       "source_weight": 3
     },
     {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "published": "Fri, 01 Jan 2027 08:05:30 GMT",
-      "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published": "Thu, 31 Dec 2026 23:22:08 GMT",
+      "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -831,18 +874,6 @@
       "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
       "published": "Thu, 31 Dec 2026 17:03:21 GMT",
       "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-      "approx_traffic": "",
-      "source_id": "cnbc_top_news",
-      "source_name": "CNBC Top News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Energy investing outlook for 2027: Four themes to watch",
-      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "published": "Thu, 31 Dec 2026 17:02:05 GMT",
-      "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
       "approx_traffic": "",
       "source_id": "cnbc_top_news",
       "source_name": "CNBC Top News",
@@ -875,9 +906,21 @@
       "source_weight": 3
     },
     {
-      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
-      "link": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
-      "published": "2027-01-01 12:13:25",
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "published": "Thu, 31 Dec 2026 17:02:05 GMT",
+      "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "approx_traffic": "",
+      "source_id": "cnbc_top_news",
+      "source_name": "CNBC Top News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "published": "2027-01-01 22:47:16",
       "description": "",
       "approx_traffic": "",
       "source_id": "investing_news",
@@ -887,9 +930,9 @@
       "source_weight": 3
     },
     {
-      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 08:52:26",
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "link": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+      "published": "2027-01-01 12:13:25",
       "description": "",
       "approx_traffic": "",
       "source_id": "investing_news",
@@ -971,10 +1014,10 @@
       "source_weight": 3
     },
     {
-      "title": "Hakeem Jeffries calls for pause of advanced AI models",
-      "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 15:45:08 GMT",
-      "description": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "published": "Fri, 01 Jan 2027 23:14:46 GMT",
+      "description": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -983,10 +1026,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-      "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 11:17:08 GMT",
-      "description": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "title": "Trump pins legacy on revival of Iran war",
+      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 04:08:13 GMT",
+      "description": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -995,10 +1038,10 @@
       "source_weight": 3
     },
     {
-      "title": "The world in business for 2027",
-      "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 05:00:09 GMT",
-      "description": "Where power, profits and pressure points are likely to emerge across key sectors",
+      "title": "Congress vs Trump",
+      "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+      "published": "Sat, 02 Jan 2027 03:53:24 GMT",
+      "description": "From Iran to impeachment: the looming disputes between the Democrats and the president",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1007,10 +1050,10 @@
       "source_weight": 3
     },
     {
-      "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
-      "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 05:00:19 GMT",
-      "description": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+      "title": "Western brands confront new reality in China",
+      "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:10 GMT",
+      "description": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1019,10 +1062,10 @@
       "source_weight": 3
     },
     {
-      "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
-      "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 12:30:09 GMT",
-      "description": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+      "title": "Penguin Random House owner targets AI earnings boost",
+      "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:20 GMT",
+      "description": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1031,22 +1074,10 @@
       "source_weight": 3
     },
     {
-      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-      "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 18:47:19 GMT",
-      "description": "Donald Trump has been weighing renewed attacks against the Islamic republic",
-      "approx_traffic": "",
-      "source_id": "ft_home",
-      "source_name": "Financial Times Home",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-      "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 05:00:19 GMT",
-      "description": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:10 GMT",
+      "description": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
@@ -1057,11 +1088,47 @@
     {
       "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
       "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 18:31:22 GMT",
+      "published": "Fri, 01 Jan 2027 21:57:45 GMT",
       "description": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
       "approx_traffic": "",
       "source_id": "ft_home",
       "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Trump, Cuba and a recipe for global conflict",
+      "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+      "published": "Fri, 01 Jan 2027 14:19:19 GMT",
+      "description": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+      "approx_traffic": "",
+      "source_id": "ft_home",
+      "source_name": "Financial Times Home",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "published": "Sat, 02 Jan 2027 04:26:58 GMT",
+      "description": "Renewed attacks on Iran put fresh upward pressure on oil prices &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
+      "published": "Sat, 02 Jan 2027 01:14:45 GMT",
+      "description": "North Korean economy supported by Russia and China ties, but gains are uneven &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
@@ -1103,34 +1170,22 @@
       "source_weight": 3
     },
     {
+      "title": "Binance Wallet suspends crypto relay services after security incident - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+      "published": "Fri, 01 Jan 2027 11:54:25 GMT",
+      "description": "Binance Wallet suspends crypto relay services after security incident &nbsp;&nbsp; Reuters",
+      "approx_traffic": "",
+      "source_id": "reuters_markets_google_news",
+      "source_name": "Reuters Markets via Google News RSS",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 3
+    },
+    {
       "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-      "published": "Fri, 01 Jan 2027 00:46:57 GMT",
+      "published": "Thu, 31 Dec 2026 11:46:00 GMT",
       "description": "US stocks stumble to end 2026, down for fourth straight day &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
-      "published": "Fri, 01 Jan 2027 00:05:03 GMT",
-      "description": "Sovereign funds cut US investments as Asia and AI attract more capital &nbsp;&nbsp; Reuters",
-      "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 3
-    },
-    {
-      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "published": "Thu, 31 Dec 2026 20:03:15 GMT",
-      "description": "Oil surges 7% as Trump weighs resuming Iran strikes &nbsp;&nbsp; Reuters",
       "approx_traffic": "",
       "source_id": "reuters_markets_google_news",
       "source_name": "Reuters Markets via Google News RSS",
@@ -1151,21 +1206,30 @@
       "source_weight": 3
     },
     {
-      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
-      "published": "Thu, 31 Dec 2026 17:40:49 GMT",
-      "description": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist &nbsp;&nbsp; Reuters",
+      "title": "13. Kanye Knelt Before a Robot, A Speaking Idol? (Sunday School: Antichrist)",
+      "link": "https://www.youtube.com/watch?v=cFftX3qwV_8",
+      "published": "21K",
+      "description": "",
       "approx_traffic": "",
-      "source_id": "reuters_markets_google_news",
-      "source_name": "Reuters Markets via Google News RSS",
-      "source_category": "global_media",
-      "source_type": "rss",
+      "video_id": "cFftX3qwV_8",
+      "transcript_available": false,
+      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=cFftX3qwV_8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_language": "",
+      "transcript_language_code": "",
+      "transcript_is_generated": false,
+      "transcript_mode": "",
+      "transcript_excerpt": "",
+      "transcript_digest_points": [],
+      "source_id": "trade_king_youtube",
+      "source_name": "무역킹 Trade King YouTube",
+      "source_category": "youtube_macro",
+      "source_type": "youtube_channel",
       "source_weight": 3
     },
     {
       "title": "12. An AI Jesus Has Appeared, Confessions and All? (Sunday School: The Antichrist)",
       "link": "https://www.youtube.com/watch?v=v-CuHXK4ed4",
-      "published": "22K",
+      "published": "26K",
       "description": "",
       "approx_traffic": "",
       "video_id": "v-CuHXK4ed4",
@@ -1186,7 +1250,7 @@
     {
       "title": "Japan's Defense Budget Hits 110 Trillion Won... One-Year Increase Equals Half of South Korea's To...",
       "link": "https://www.youtube.com/watch?v=Ph5gaaTx054",
-      "published": "21K",
+      "published": "26K",
       "description": "",
       "approx_traffic": "",
       "video_id": "Ph5gaaTx054",
@@ -1228,7 +1292,7 @@
     {
       "title": "Finland shoots down Russian missile for the first time in 82 years... The message Putin sent to E...",
       "link": "https://www.youtube.com/watch?v=5oYlCLkBQW0",
-      "published": "36K",
+      "published": "38K",
       "description": "",
       "approx_traffic": "",
       "video_id": "5oYlCLkBQW0",
@@ -1310,31 +1374,10 @@
       "source_weight": 3
     },
     {
-      "title": "Bloomberg's 8 Worst-Case Scenarios for 2027: South Korea at the Forefront",
-      "link": "https://www.youtube.com/watch?v=YU6N_zaZq2I",
-      "published": "107K",
-      "description": "",
-      "approx_traffic": "",
-      "video_id": "YU6N_zaZq2I",
-      "transcript_available": false,
-      "transcript_reason": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=YU6N_zaZq2I! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_language": "",
-      "transcript_language_code": "",
-      "transcript_is_generated": false,
-      "transcript_mode": "",
-      "transcript_excerpt": "",
-      "transcript_digest_points": [],
-      "source_id": "trade_king_youtube",
-      "source_name": "무역킹 Trade King YouTube",
-      "source_category": "youtube_macro",
-      "source_type": "youtube_channel",
-      "source_weight": 3
-    },
-    {
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
-      "description": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "description": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1345,8 +1388,20 @@
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
+      "published": "Fri, 01 Jan 2027 20:30:00 GMT",
       "description": "“After we married, we both started saving for retirement.”",
+      "approx_traffic": "",
+      "source_id": "marketwatch_breaking_news",
+      "source_name": "MarketWatch Breaking News",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
+    },
+    {
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
+      "description": "January can be a good time for investors to get healthy discounts on quality stocks",
       "approx_traffic": "",
       "source_id": "marketwatch_breaking_news",
       "source_name": "MarketWatch Breaking News",
@@ -1415,21 +1470,9 @@
       "source_weight": 2
     },
     {
-      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 16:01:00 GMT",
-      "description": "“We’re both married, and over the decades we’ve raised children.”",
-      "approx_traffic": "",
-      "source_id": "marketwatch_breaking_news",
-      "source_name": "MarketWatch Breaking News",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
       "title": "The SpaceX moonshot | FT Film",
       "link": "https://www.youtube.com/watch?v=j7wnU8baEGE",
-      "published": "635K",
+      "published": "640K",
       "description": "",
       "approx_traffic": "",
       "video_id": "j7wnU8baEGE",
@@ -1471,7 +1514,7 @@
     {
       "title": "How pensions ate everything | FT",
       "link": "https://www.youtube.com/watch?v=jJp5Kb74T2c",
-      "published": "461K",
+      "published": "463K",
       "description": "",
       "approx_traffic": "",
       "video_id": "jJp5Kb74T2c",
@@ -1492,7 +1535,7 @@
     {
       "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
       "link": "https://www.youtube.com/watch?v=Ebi4kSzitKA",
-      "published": "469K",
+      "published": "471K",
       "description": "",
       "approx_traffic": "",
       "video_id": "Ebi4kSzitKA",
@@ -1513,7 +1556,7 @@
     {
       "title": "The small Swedish town helping power the world | FT Energy Source",
       "link": "https://www.youtube.com/watch?v=kVGVnDR_xTU",
-      "published": "251K",
+      "published": "252K",
       "description": "",
       "approx_traffic": "",
       "video_id": "kVGVnDR_xTU",
@@ -1555,7 +1598,7 @@
     {
       "title": "Can you plan for a job that doesn’t exist? | FT Working It",
       "link": "https://www.youtube.com/watch?v=y3vlTh50hEM",
-      "published": "599K",
+      "published": "601K",
       "description": "",
       "approx_traffic": "",
       "video_id": "y3vlTh50hEM",
@@ -1595,10 +1638,10 @@
       "source_weight": 2
     },
     {
-      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-      "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 18:47:19 GMT",
-      "description": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+      "title": "High earners could pay employers’ legal costs if they reject settlement offer",
+      "link": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:39 GMT",
+      "description": "Contentious plan is among ministers’ proposed reforms to speed up tribunal hearings",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1607,10 +1650,10 @@
       "source_weight": 3
     },
     {
-      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-      "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 18:31:22 GMT",
-      "description": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+      "title": "Australia is losing its love for the British backpacker",
+      "link": "https://www.ft.com/content/3b161aa2-be97-45ca-9307-083b6530b174?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:39 GMT",
+      "description": "If Canberra gets its way, young Poms may have something to actually whinge about when travelling Down Under",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1619,10 +1662,10 @@
       "source_weight": 3
     },
     {
-      "title": "Hakeem Jeffries calls for pause of advanced AI models",
-      "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 15:45:08 GMT",
-      "description": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "title": "Lessons from the manager of a giant active mutual fund",
+      "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+      "published": "Sat, 02 Jan 2027 05:00:39 GMT",
+      "description": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1631,10 +1674,10 @@
       "source_weight": 3
     },
     {
-      "title": "Trump, Cuba and a recipe for global conflict",
-      "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 14:19:19 GMT",
-      "description": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+      "title": "Gen Z at 30: the new economics of growing up",
+      "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "description": "The generation has not given up on traditional money goals — it is finding new ways of pursuing them",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1643,10 +1686,10 @@
       "source_weight": 3
     },
     {
-      "title": "Farage and Badenoch back away from predictions of 2027 election",
-      "link": "https://www.ft.com/content/6a555636-8e3b-464d-ba1b-f69d06aa766b?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 13:48:23 GMT",
-      "description": "Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnham will seek an early mandate from voters",
+      "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+      "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "description": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1655,10 +1698,10 @@
       "source_weight": 3
     },
     {
-      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-      "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 11:17:08 GMT",
-      "description": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "title": "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war",
+      "link": "https://www.ft.com/content/9c535a03-3ae7-450e-8b06-b73bbc6d8f4c?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "description": "Guggenheim is the latest museum opening in UAE’s ambitious cultural development plans. But regional conflict risks deterring would-be visitors",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1667,10 +1710,10 @@
       "source_weight": 3
     },
     {
-      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-      "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 11:00:09 GMT",
-      "description": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+      "title": "How a London school works with employers to avoid pupils becoming Neets",
+      "link": "https://www.ft.com/content/4704bac8-2112-49af-b313-0500426cb7e0?syn-25a6b1a6=1",
+      "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "description": "Specialist design and engineering college involves companies including Thames Water and Costain in its teaching",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
@@ -1679,16 +1722,28 @@
       "source_weight": 3
     },
     {
-      "title": "China calls on AI developers to ‘control extreme risks’",
-      "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-      "published": "Fri, 01 Jan 2027 09:18:00 GMT",
-      "description": "Beijing publishes draft of its first comprehensive law governing the technology",
+      "title": "Germans finally move away from cash payments",
+      "link": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
+      "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+      "description": "Long wary of digital transactions due to privacy concerns, more are now using smartphones to pay",
       "approx_traffic": "",
       "source_id": "ft_world_rss",
       "source_name": "Financial Times World",
       "source_category": "global_media",
       "source_type": "rss",
       "source_weight": 3
+    },
+    {
+      "title": "Iran has upended oil markets for months with attacks on ships.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-war-strait-of-hormuz",
+      "published": "Sat, 02 Jan 2027 05:34:12 +0000",
+      "description": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+      "approx_traffic": "",
+      "source_id": "nyt_business_rss",
+      "source_name": "NYT Business",
+      "source_category": "global_media",
+      "source_type": "rss",
+      "source_weight": 2
     },
     {
       "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
@@ -1717,7 +1772,7 @@
     {
       "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
       "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-      "published": "Fri, 01 Jan 2027 10:01:46 +0000",
+      "published": "Fri, 01 Jan 2027 21:45:26 +0000",
       "description": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
@@ -1767,18 +1822,6 @@
       "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
       "published": "Fri, 01 Jan 2027 02:39:54 +0000",
       "description": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-      "approx_traffic": "",
-      "source_id": "nyt_business_rss",
-      "source_name": "NYT Business",
-      "source_category": "global_media",
-      "source_type": "rss",
-      "source_weight": 2
-    },
-    {
-      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-      "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "published": "Thu, 31 Dec 2026 21:06:10 +0000",
-      "description": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
       "approx_traffic": "",
       "source_id": "nyt_business_rss",
       "source_name": "NYT Business",

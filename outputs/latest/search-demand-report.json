@@ -1,12 +1,28 @@
 {
-  "generated_at": "2027-01-01T19:43:11.118463+00:00",
+  "generated_at": "2027-01-02T05:39:43.301968+00:00",
   "summary": {
     "trend_item_count": 16,
-    "matched_keyword_count": 4,
-    "unmatched_market_trend_count": 1,
+    "matched_keyword_count": 5,
+    "unmatched_market_trend_count": 0,
     "weak_trend_fallback_count": 4
   },
   "ranked_keyword_demand": [
+    {
+      "keyword": "treasury_yields",
+      "trend_count": 1,
+      "traffic_score_sum": 200,
+      "max_approx_traffic": 200,
+      "trend_queries": [
+        "국채"
+      ],
+      "regions": [
+        "KR"
+      ],
+      "demand_signal_score": 400,
+      "fallback_source": "trend_match",
+      "confidence": "high",
+      "confidence_note": "Google Trends RSS query가 설정 키워드 alias와 직접 매칭되었습니다."
+    },
     {
       "keyword": "bitcoin",
       "trend_count": 0,
@@ -14,15 +30,17 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 4500,
+      "demand_signal_score": 5000,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 33,
-      "source_count": 2,
+      "source_snapshot_score": 38,
+      "source_count": 4,
       "source_names": [
         "Cointelegraph",
-        "Investing.com Crypto News"
+        "Investing.com Crypto News",
+        "MarketWatch Breaking News",
+        "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
         "Where crypto’s biggest predictions went wrong in 2026",
@@ -60,17 +78,16 @@
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 3000,
+      "demand_signal_score": 2700,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 18,
-      "source_count": 5,
+      "source_snapshot_score": 15,
+      "source_count": 4,
       "source_names": [
         "CNBC Top News",
         "Cointelegraph",
         "Financial Times Home",
-        "Financial Times World",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
@@ -80,39 +97,29 @@
       ]
     },
     {
-      "keyword": "oil",
+      "keyword": "china",
       "trend_count": 0,
       "traffic_score_sum": 0,
       "max_approx_traffic": 0,
       "trend_queries": [],
       "regions": [],
-      "demand_signal_score": 2200,
+      "demand_signal_score": 2400,
       "fallback_source": "source_snapshot_rank",
       "confidence": "medium_low",
       "confidence_note": "Google Trends 직접 매칭이 아니라 뉴스/소스 빈도 기반 추정입니다.",
-      "source_snapshot_score": 10,
+      "source_snapshot_score": 12,
       "source_count": 3,
       "source_names": [
-        "Financial Times YouTube",
-        "NYT Business",
+        "CNBC Top News",
+        "Financial Times Home",
         "Reuters Markets via Google News RSS"
       ],
       "sample_titles": [
-        "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-        "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-        "Pipeline Politics: Canada's oil and Trump's trade war | FT Film"
+        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+        "Western brands confront new reality in China"
       ]
     }
   ],
-  "unmatched_market_trends": [
-    {
-      "query": "jeff bezos ai workweek predictions",
-      "region": "US",
-      "approx_traffic": "1000+",
-      "traffic_score": 1000,
-      "market_relevance_score": 1,
-      "brand_identity_match": true,
-      "note": "시장/투자 관련 가능성이 있지만 현재 키워드 묶음에 직접 매핑되지 않음"
-    }
-  ]
+  "unmatched_market_trends": []
 }

@@ -91,7 +91,7 @@
     "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유: 지금 시장이 반응하는 이유",
     "미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유"
   ],
-  "summary_angle": "복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
+  "summary_angle": "복수 소스 교차 확인 가능 (4개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능",
   "outline": [
     "지금 이 섹터가 왜 움직이는가",
     "핵심 뉴스와 시장 반응",
@@ -111,7 +111,6 @@
     "CNBC Top News",
     "Cointelegraph",
     "Financial Times Home",
-    "Financial Times World",
     "Reuters Markets via Google News RSS"
   ],
   "reference_headlines": [
@@ -182,9 +181,9 @@
     "closing_example": "반면 테마가 너무 빠르게 달아오른 구간에서는 좋은 뉴스가 나와도 차익실현이 먼저 나올 수 있습니다. 그래서 다음 실적 일정이나 가이던스 변화까지 같이 보는 게 더 현실적인 접근입니다."
   },
   "score_breakdown": {
-    "total_score": 82.0,
-    "search_score": 21,
-    "timeliness_score": 21,
+    "total_score": 79.0,
+    "search_score": 19,
+    "timeliness_score": 20,
     "explanatory_score": 19,
     "monetization_score": 15,
     "risk_score": 6

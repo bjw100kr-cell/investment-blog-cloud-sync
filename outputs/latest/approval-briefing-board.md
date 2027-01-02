@@ -9,7 +9,7 @@
 
 ## 1. FOMC 이후 시장, 주식과 코인이 같이 흔들리는 이유와 확인할 3가지
 
-- keyword `fomc` / publish `2027-01-01` / priority `135.0`
+- keyword `fomc` / publish `2027-01-02` / priority `135.0`
 - review `approve` score `100` / quality `pass` / ready_now `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - CTA focus: 환율·금리·미국증시 evergreen 글로 연결
@@ -45,7 +45,7 @@
 
 ## 도입부
 
-2027년 1월 1일 기준, 이 이슈를 그냥 뉴스 하나로 넘기기엔 아깝습니다.
+2027년 1월 2일 기준, 이 이슈를 그냥 뉴스 하나로 넘기기엔 아깝습니다.
 미국 기준금리 이야기는 멀게 느껴질 수 있습니다. 그런데 막상 시장이 흔들릴 때는 이 이슈가 달러, 나스닥, 비트코인까지 한 번에 건드리는 경우가 많습니다. 투자자 입장에서 보면 결국 중요한 건 발표 그 자체보다, 그 발표가 자금 흐름을 어떻게 바꾸느냐입니다.
 개인 투자자 입장에서는 지금 당장 방향을 맞히는 것보다 `달러 인덱스`, `미국채 2년물/10년물 금리`, `나스닥과 비트코인 동시 반응` 세 가지가 같은 쪽을 가리키는지 확인하는 일입니다.
 쉽게 말해 공식 발표 자료, 해외 주요 매체 보도를 같이 보면 headline 뒤에 있는 자금 흐름과 심리 변화를 더 빨리 잡을 수 있습니다.
@@ -127,23 +127,23 @@
 
 ## 2. 비트코인 가격보다 먼저 봐야 할 것: ETF 자금, 달러, 규제 체크포인트
 
-- keyword `bitcoin` / publish `2027-01-02` / priority `117.0`
+- keyword `bitcoin` / publish `2027-01-03` / priority `127.0`
 - review `approve` score `100` / quality `pass` / ready_now `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - CTA focus: ETF·규제·초보 가이드 글로 연결
-- reason: 복수 소스 교차 확인 가능 (2개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
-- evidence score: demand `4500` / fallback `source_snapshot_rank` / format `crypto_analysis`
-- source_names: Cointelegraph, Investing.com Crypto News
+- reason: 복수 소스 교차 확인 가능 (4개), 코인 독자 유입과 재방문 가능성, 코인 시장 신호 반영 (extreme_fear)
+- evidence score: demand `5000` / fallback `source_snapshot_rank` / format `crypto_analysis`
+- source_names: Cointelegraph, Investing.com Crypto News, MarketWatch Breaking News, Reuters Markets via Google News RSS
 - sample_headlines:
   - Where crypto’s biggest predictions went wrong in 2026
   - Bitcoin mining difficulty posts first annual decline as AI reshapes the industry
   - US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
   - Here’s what happened in crypto today
 - recent_evidence:
+  - MarketWatch Breaking News | 2027-01-02T02:26:00+00:00 | Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran
   - Cointelegraph | 2027-01-01T16:14:13+00:00 | Bitcoin mining difficulty posts first annual decline as AI reshapes the industry
   - Cointelegraph | 2027-01-01T13:33:03+00:00 | US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
   - Cointelegraph | 2027-01-01T12:20:41+00:00 | Bitcoin starts 2027 below $50K as economist warns of familiar risks
-  - Investing.com Crypto News | 2027-01-01 08:52:26 | Bitcoin pinned below $50k as 2027 heralds more rate pain
 - image_slots:
   - 대표 이미지 / Pexels / `bitcoin blockchain abstract blue finance` / Pexels License
   - 본문 보조 이미지 / Unsplash / `crypto market data abstract` / Unsplash License
@@ -163,10 +163,10 @@
 
 ## 도입부
 
-2027년 1월 1일 기준, 이 이슈를 그냥 뉴스 하나로 넘기기엔 아깝습니다.
+2027년 1월 2일 기준, 이 이슈를 그냥 뉴스 하나로 넘기기엔 아깝습니다.
 비트코인이 오르거나 내릴 때 가장 먼저 보이는 건 가격입니다. 그런데 투자자 입장에서 더 중요한 건 왜 그런 움직임이 나왔는지, 그 배경이 하루짜리 잡음인지 구조적인 변화인지를 구분하는 일입니다.
 개인 투자자 입장에서는 지금 당장 방향을 맞히는 것보다 `현물 ETF 순유입/순유출`, `달러 인덱스와 미국채 금리`, `이더리움과 알트코인 확산 여부` 세 가지가 같은 쪽을 가리키는지 확인하는 일입니다.
-쉽게 말해 코인 전문 매체 기사를 같이 보면 headline 뒤에 있는 자금 흐름과 심리 변화를 더 빨리 잡을 수 있습니다.
+쉽게 말해 해외 주요 매체 보도, 코인 전문 매체 기사를 같이 보면 headline 뒤에 있는 자금 흐름과 심리 변화를 더 빨리 잡을 수 있습니다.
 예를 들어 `Where crypto’s biggest predictions went wrong in 2026` 같은 제목은 출발점일 뿐입니다. 중요한 건 이 뉴스가 실제로 어떤 자산을 먼저 움직였는지입니다.
 
 ## 본문
@@ -221,7 +221,7 @@ ETF나 규제 헤드라인 하나를 곧바로 매수 신호로 받아들이는 
 
 ## 출처 체크
 
-- 주요 참고 소스: Cointelegraph, Investing.com Crypto News
+- 주요 참고 소스: Cointelegraph, Investing.com Crypto News, MarketWatch Breaking News, Reuters Markets via Google News RSS
 - 발행 전 재확인: BTC 가격 기준 시각 재확인
 - 발행 전 재확인: ETF 자금 유입 여부 공식/신뢰 소스 재확인
 - 발행 전 재확인: 단정적 가격 전망 문장 제거
@@ -245,23 +245,23 @@ ETF나 규제 헤드라인 하나를 곧바로 매수 신호로 받아들이는 
 
 ## 3. 미국 증시 지수 흐름: 나스닥, 금리, 빅테크 실적을 같이 봐야 하는 이유
 
-- keyword `us_index_flow` / publish `2027-01-03` / priority `117.0`
+- keyword `us_index_flow` / publish `2027-01-04` / priority `114.0`
 - review `approve` score `100` / quality `pass` / ready_now `True`
 - intent: 당일 이슈가 내 투자에 어떤 영향을 주는지 빠르게 이해하고 싶은 독자
 - CTA focus: 실적·공급망·대표 종목 글로 연결
-- reason: 복수 소스 교차 확인 가능 (5개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
-- evidence score: demand `3000` / fallback `source_snapshot_rank` / format `sector_analysis`
-- source_names: CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
+- reason: 복수 소스 교차 확인 가능 (4개), 검색량 높은 미국 증시 키워드를 시장 맥락으로 해설 가능
+- evidence score: demand `2700` / fallback `source_snapshot_rank` / format `sector_analysis`
+- source_names: CNBC Top News, Cointelegraph, Financial Times Home, Reuters Markets via Google News RSS
 - sample_headlines:
   - Bitcoin battles for $50K as US stocks fall in last 2026 trading session
   - China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
   - US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes
   - S&P 500 advances for 2026 despite losses in final four months - Reuters
 - recent_evidence:
-  - Financial Times Home | 2027-01-01T18:31:22+00:00 | US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes
-  - Reuters Markets via Google News RSS | 2027-01-01T00:46:57+00:00 | US stocks stumble to end 2026, down for fourth straight day - Reuters
+  - Financial Times Home | 2027-01-01T21:57:45+00:00 | US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes
   - Reuters Markets via Google News RSS | 2026-12-31T23:47:38+00:00 | S&P 500 advances for 2026 despite losses in final four months - Reuters
   - Cointelegraph | 2026-12-31T17:32:01+00:00 | Bitcoin battles for $50K as US stocks fall in last 2026 trading session
+  - Reuters Markets via Google News RSS | 2026-12-31T11:46:00+00:00 | US stocks stumble to end 2026, down for fourth straight day - Reuters
 - image_slots:
   - 대표 이미지 / Unsplash / `technology stocks office finance abstract` / Unsplash License
   - 본문 보조 이미지 / Pexels / `semiconductor data center abstract` / Pexels License
@@ -281,7 +281,7 @@ ETF나 규제 헤드라인 하나를 곧바로 매수 신호로 받아들이는 
 
 ## 도입부
 
-2027년 1월 1일 기준, 이 이슈를 그냥 뉴스 하나로 넘기기엔 아깝습니다.
+2027년 1월 2일 기준, 이 이슈를 그냥 뉴스 하나로 넘기기엔 아깝습니다.
 반도체나 AI 이야기는 늘 뜨겁지만, 모든 종목이 같은 이유로 움직이는 건 아닙니다. 생각보다 중요한 포인트는 뉴스 제목보다 돈이 어디로 몰리고 있는지, 그리고 그 흐름이 실적으로 이어질 수 있는지입니다.
 개인 투자자 입장에서는 지금 당장 방향을 맞히는 것보다 `나스닥과 S&P500 상대 강도`, `미국채 10년물 금리`, `엔비디아·마이크로소프트 등 빅테크 실적 가이던스` 세 가지가 같은 쪽을 가리키는지 확인하는 일입니다.
 쉽게 말해 해외 주요 매체 보도, 코인 전문 매체 기사를 같이 보면 headline 뒤에 있는 자금 흐름과 심리 변화를 더 빨리 잡을 수 있습니다.
@@ -339,7 +339,7 @@ ETF나 규제 헤드라인 하나를 곧바로 매수 신호로 받아들이는 
 
 ## 출처 체크
 
-- 주요 참고 소스: CNBC Top News, Cointelegraph, Financial Times Home, Financial Times World, Reuters Markets via Google News RSS
+- 주요 참고 소스: CNBC Top News, Cointelegraph, Financial Times Home, Reuters Markets via Google News RSS
 - 발행 전 재확인: 나스닥/S&P/미국 증시 수치와 기준 시각 재확인
 - 발행 전 재확인: 지수 하락/상승 원인을 한 문장으로 단정하지 않기
 - 발행 전 재확인: 채권·달러·빅테크와의 연결 문장 교차 점검

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:43:12+00:00",
+  "generated_at": "2027-01-02T05:39:44+00:00",
   "status": "ok",
   "providers": {
     "binance_plugin": false,
@@ -9,68 +9,68 @@
   },
   "market": {
     "sentiment": "extreme_fear",
-    "average_change_percent_24h": 1.04,
-    "tracked_quote_volume_24h": 24312082027.0,
-    "signal_strength": 4
+    "average_change_percent_24h": -4.18,
+    "tracked_quote_volume_24h": 31535257561.0,
+    "signal_strength": 6
   },
   "fear_greed": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
     "source": "alternative.me",
-    "timestamp": "1798761600"
+    "timestamp": "1798848000"
   },
   "tickers": [
     {
       "symbol": "BTCUSDT",
       "keyword": "bitcoin",
-      "last_price": 49099.0,
-      "price_change_percent_24h": -0.47979,
-      "quote_volume_24h": 16160304284.0,
+      "last_price": 46790.0,
+      "price_change_percent_24h": -4.73889,
+      "quote_volume_24h": 20541870841.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "ETHUSDT",
       "keyword": "ethereum",
-      "last_price": 1613.3,
-      "price_change_percent_24h": 1.60251,
-      "quote_volume_24h": 5464275042.0,
+      "last_price": 1523.42,
+      "price_change_percent_24h": -4.30786,
+      "quote_volume_24h": 7354388940.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "SOLUSDT",
       "keyword": "crypto_etf",
-      "last_price": 60.83,
-      "price_change_percent_24h": 2.44745,
-      "quote_volume_24h": 1376825167.0,
+      "last_price": 57.32,
+      "price_change_percent_24h": -4.21163,
+      "quote_volume_24h": 1892509472.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "XRPUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.752162,
-      "price_change_percent_24h": 1.70215,
-      "quote_volume_24h": 683365869.0,
+      "last_price": 0.717068,
+      "price_change_percent_24h": -3.07375,
+      "quote_volume_24h": 937321266.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "BNBUSDT",
       "keyword": "crypto_etf",
-      "last_price": 463.75,
-      "price_change_percent_24h": 0.52531,
-      "quote_volume_24h": 406909105.0,
+      "last_price": 445.57,
+      "price_change_percent_24h": -3.57435,
+      "quote_volume_24h": 437501573.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     },
     {
       "symbol": "DOGEUSDT",
       "keyword": "crypto_etf",
-      "last_price": 0.04613732,
-      "price_change_percent_24h": 0.41448,
-      "quote_volume_24h": 220402560.0,
+      "last_price": 0.04365887,
+      "price_change_percent_24h": -5.16025,
+      "quote_volume_24h": 371665469.0,
       "trade_count_24h": 0,
       "provider": "coingecko_public_api"
     }
@@ -89,9 +89,10 @@
   },
   "keyword_signals": {
     "bitcoin": {
-      "signal_score_bonus": 3,
+      "signal_score_bonus": 5,
       "market_signal_notes": [
-        "Fear/Greed 19: Extreme Fear zone"
+        "BTCUSDT 24h change -4.74%",
+        "Fear/Greed 12: Extreme Fear zone"
       ],
       "tracked_symbols": [
         "BTCUSDT"
@@ -99,9 +100,10 @@
       "market_sentiment": "extreme_fear"
     },
     "ethereum": {
-      "signal_score_bonus": 3,
+      "signal_score_bonus": 5,
       "market_signal_notes": [
-        "Fear/Greed 19: Extreme Fear zone"
+        "ETHUSDT 24h change -4.31%",
+        "Fear/Greed 12: Extreme Fear zone"
       ],
       "tracked_symbols": [
         "ETHUSDT"
@@ -111,8 +113,11 @@
     "crypto_etf": {
       "signal_score_bonus": 8,
       "market_signal_notes": [
-        "SOLUSDT 24h change 2.45%",
-        "Fear/Greed 19: Extreme Fear zone"
+        "SOLUSDT 24h change -4.21%",
+        "XRPUSDT 24h change -3.07%",
+        "BNBUSDT 24h change -3.57%",
+        "DOGEUSDT 24h change -5.16%",
+        "Fear/Greed 12: Extreme Fear zone"
       ],
       "tracked_symbols": [
         "SOLUSDT",
